@@ -1,0 +1,13 @@
+{
+  "id": "bec5a509a15eef78",
+  "title": "Forecasting ROI-Local Sparse 3D Geometry with Rigid Annotation Proxies",
+  "link": "https://arxiv.org/abs/2612.03161",
+  "description": "arXiv:2612.03161v1 Announce Type: new \nAbstract: Trajectory forecasters typically reduce an object to future centers or boxes, whereas dense occupancy models predict substantially more than many object-centric interfaces require. We study the intervening problem of ROI-query local sparse 3D forecasting: given a tracked region of interest (ROI) and its current LiDAR points, predict the short-horizon future position of each point in that set. Because future scans do not preserve point identity, we introduce a reproducible rigid annotation proxy that transports current ROI-local points through future annotated box poses. The resulting nuScenes-derived benchmark spans the complete trainval split: 34,149 keyframes, 321,969 ROI groups, and 6,418,429 point samples. We also develop a 67,315-parameter residual-over-constant-velocity reference that learns geometric corrections through selective prediction and rigid-aware training. Across four seeds, rigid-aware weighting reduces ADE/FDE from 0.2639/0.4219 to $0.2076\\pm0.0003 / 0.3235\\pm0.0006$; geometry-consistency refinement reaches $0.2067\\pm0.0003 / 0.3219\\pm0.0005$. A same-protocol 11.75M-parameter MTP adaptation obtains 0.2417/0.3695. These results establish a measurable bridge between box-trajectory forecasting and dense 4D prediction, while retaining the explicit limitations of a rigid, annotation-defined target.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

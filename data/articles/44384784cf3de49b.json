@@ -1,0 +1,13 @@
+{
+  "id": "44384784cf3de49b",
+  "title": "PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval",
+  "link": "https://arxiv.org/abs/2612.03618",
+  "description": "arXiv:2612.03618v1 Announce Type: new \nAbstract: Video moment retrieval aims to localize the specific temporal segment in an untrimmed video described by a natural-language query. While recent multimodal large language models (MLLMs) generate intermediate reasoning steps prior to answering, their training objectives primarily reward the final predicted moment, leaving the reasoning indirectly supervised, hard to control, and weakly coupled to the prediction. To supervise it directly, we turn to learning using privileged information (LUPI), which suggests an ideal teacher: the world model behind the video, which knows why each answer is right and how it would change. In practice, however, real videos rarely support this ideal, as their events are neither precisely observable nor controllable at will. We therefore propose Privileged-Information Learning Over Textual Simulation (PILOT), which trains MLLMs on simulated textual videos rendered from LLM-generated event timelines. Each timeline provides two forms of supervision: (1) knowledge transfer, which supervises the supporting evidence and rewards predictions grounded in the model's reasoning; and (2) similarity control, which edits the timeline and rewards predictions that shift or remain invariant accordingly. Without additional training on real videos, PILOT improves general-purpose and dedicated moment retrieval models across three benchmarks, especially on queries involving event relations. Further analysis suggests that PILOT encourages predictions to rely more on the model's internal reasoning. Project page: https://www.khylon.wang/paper/pilot",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

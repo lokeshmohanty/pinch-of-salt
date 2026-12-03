@@ -1,0 +1,13 @@
+{
+  "id": "72ffbe3ec2b98766",
+  "title": "What Limits Thermal Infrared Object Detection? A Controlled Study across Five Benchmarks",
+  "link": "https://arxiv.org/abs/2612.03070",
+  "description": "arXiv:2612.03070v1 Announce Type: new \nAbstract: Detection methods for thermal infrared images in driver assistance and roadside monitoring are usually compared by an overall score from one training run. Such a score shows neither whether the margin between two methods exceeds the training variance nor which objects remain undetected. We examine both questions in a controlled study on five benchmarks. We train four detectors with three seeds, re-evaluate 40 published models under one protocol and stratify recall by object size and local contrast. On KAIST, we also train one detector with thermal, visible and fused input. The training variance can rival the margins between published methods, so such a margin from one training run cannot be attributed to the method. On LLVIP, three runs of one detector cover 12 of 21 published results. Recall is limited mainly by object size on FLIR, CVC-14 and SCUT-FIR but by local contrast on KAIST, where it rises with contrast at every object size. Pedestrians darker than their surroundings are missed most often by every examined model on KAIST, and part of this difficulty is specific to thermal input. Six modules that implement published mechanisms each improve the quantity they target in at most two of three repeated runs. The change in mean average precision does not reveal whether a module improves this quantity. Reliable comparisons therefore require the mean and range of at least three training runs and recall stratified by object size and local contrast. We release per-object attribute files with an evaluation tool at https://github.com/lengmo1996/thermal-limits.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}
