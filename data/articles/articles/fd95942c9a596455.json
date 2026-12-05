@@ -1,0 +1,13 @@
+{
+  "id": "fd95942c9a596455",
+  "title": "NegSplit: Learning to Match and Exclude for Negation-Aware Image-Text Matching",
+  "link": "https://arxiv.org/abs/2612.03892",
+  "description": "arXiv:2612.03892v1 Announce Type: new \nAbstract: Image-text models such as CLIP recognize the general content of a caption but struggle with conditions specifying what must be absent. This limitations makes it difficult to distinguish a correct match from an image that also contains an excluded object. Recent methods improve negation handling by adapting encoders, correcting text representations, or explicitly penalizing excluded content. We investigate whether jointly adapting matching and exclusion representations can support effective negation-aware matching without predefined exclusion-embedding targets, while keeping candidate scoring efficient. To this end, we introduce NegSplit, a compact adapter that learns complementary matching and exclusion representations from frozen CLIP features. Its score combines similarity to the complete caption with a gated, thresholded penalty for evidence of excluded content. Training requires no target embedding naming the excluded concept, and inference requires no external query parser. All adapter outputs are computed once per caption and reused across images, enabling the same score to serve multiple-choice matching and retrieval with two inner products per candidate. NegSplit achieves the highest mean overall accuracy among the compared methods on NegBench-COCO and NegBench-VOC.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

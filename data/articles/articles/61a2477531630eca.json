@@ -1,0 +1,15 @@
+{
+  "id": "61a2477531630eca",
+  "title": "Understanding Multi-View Transformers",
+  "link": "https://arxiv.org/abs/2510.24907",
+  "description": "arXiv:2510.24907v2 Announce Type: replace-cross \nAbstract: Multi-view transformers solve 3D vision tasks in a single feed-forward pass, yet their internal mechanisms remain poorly understood. We view their residual layers as progressively updating a latent state, and study how this state evolves during 3D reconstruction. To make the state geometrically interpretable, we train layer-wise probes that decode intermediate tokens into 3D pointmaps, yielding a 3D reconstruction at every layer of the network. We show that multi-view transformers reconstruct 3D scenes progressively, with most layers refining the reconstruction, even though they operate in a single forward pass. Reconstruction speed varies with sample difficulty: easy samples converge within a few layers, whereas difficult ones require more updates. We analyze these updates and find consistent, complementary roles for single-view and cross-view attention. We demonstrate that cross-view attention improves multi-view alignment, while single-view attention refines intra-view geometry. Finally, we identify cross-view attention heads that specialize in correspondence matching. We find that correspondences produced by these heads are refined jointly with the reconstructed geometry, and that encoder choice strongly affects correspondence accuracy. Overall, our analysis provides a direct view of the reconstruction process inside multi-view transformers, and suggests similarities between these feed-forward models and iterative Structure-from-Motion pipelines. Visualizations, code, and probe checkpoints are available at https://jgaubil.com/research/understanding-mvt",
+  "source_name": "arXiv AI",
+  "published": "2026-12-04T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

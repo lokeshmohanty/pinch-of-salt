@@ -1,0 +1,13 @@
+{
+  "id": "2918bc0f16924fcf",
+  "title": "Modeling Spatial Transformations Instead of Memorizing Transformed Appearances",
+  "link": "https://arxiv.org/abs/2612.03709",
+  "description": "arXiv:2612.03709v1 Announce Type: new \nAbstract: How difficult is it to learn appearance variation versus spatial variation? We systematically compare learning appearance versus spatial-transformations and measure their costs in data efficiency, parameter efficiency, and their generalization ability. We evaluate Vision Transformers, ConvNeXts, Spatial Transformer Networks, and C4 rotation-invariant CNNs. Even with spatial inductive biases and training-time augmentation, classifiers remain substantially less data-efficient than when the applied transformations are known and inverted. Increasing classifier capacity improves recognition but does not eliminate this gap, while reducing capacity does not automatically encourage transformation invariance. We further find a striking failure of compositional generalization: classifiers trained on affine-transformed even digits and aligned odd digits almost completely fail to recognize transformed odd digits, despite having encountered both the classes and the transformation distribution during training. To investigate whether explicitly representing transformations can mitigate these costs, we introduce Transform-Parameterized Implicit Neural Representations (TP-INR), which learn an appearance initialization and jointly fit appearance and six affine parameters to each observation through reconstruction. TP-INR preprocessing substantially improves data efficiency across architectures, benefits classifiers with limited capacity, and partially mitigates the failure to generalize to unseen class-transformation combinations. Together, these results expose the limitations of learning spatial robustness solely from transformed examples and demonstrate the potential of modeling transformation structure.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}
