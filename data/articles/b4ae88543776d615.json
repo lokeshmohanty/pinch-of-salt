@@ -1,0 +1,14 @@
+{
+  "id": "b4ae88543776d615",
+  "title": "Where local geometry matters: a curvature-gated neighbourhood switch for transformer neural operators on complex geometries",
+  "link": "https://arxiv.org/abs/2612.07394",
+  "description": "arXiv:2612.07394v1 Announce Type: cross \nAbstract: Geometry-aware transformer neural operators such as GeoTransolver, increasingly used as fast flow surrogates on complex geometries, encode local geometry at fixed radii, identically at every point, and so overlook where the prediction actually fails. We show that the error concentrates where the wall bends: on DrivAerNet++ cars, the 44% of surface points marked by a bending indicator carry 84-87% of the validation squared error, against 42% for point density. We therefore introduce the curvature switch, a new method for pointwise scale selection in multi-scale encoding. The switch uses local geometry alone to determine where a finer encoding scale is needed. A normal-based bending indicator on the full-resolution mesh, thresholded by Otsu's method, selects the bent points; there, small full-mesh neighbourhoods replace the redundant coarse scales of GeoTransolver or are added to the tokens of Transolver, while all other points keep their inputs. On four datasets of external and internal flows, cars (CarBench), aircraft (SHIFT-Wing, BlendedNet++) and an axial fan (faNN), against Transolver and AB-UPT trained identically, a switched model is the most accurate in 14 of 15 dataset-channel pairs. In GeoTransolver the switch lowers the relative L2 error by 7.8-31.4% for all six fields on faNN, by 1.4-11.7% for aircraft skin friction and by 3.4% on CarBench, the best result under the benchmark protocol for a full-geometry variant; in Transolver it lowers every error on BlendedNet++ by 20-25%. The switch thus offers a simple, transferable route to more efficient flow prediction for complex engineering design.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "physics.comp-ph",
+    "cs.CV"
+  ]
+}

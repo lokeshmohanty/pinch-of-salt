@@ -1,0 +1,13 @@
+{
+  "id": "dcdc481a2cfcec57",
+  "title": "GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting",
+  "link": "https://arxiv.org/abs/2612.06543",
+  "description": "arXiv:2612.06543v1 Announce Type: new \nAbstract: Dynamic 3D Gaussian Splatting (3DGS) enables high-quality reconstruction of time-varying scenes, but reliable extrapolation remains challenging. As one promising approach, LagrangeGS improves extrapolation by modeling Lagrangian dynamics of Gaussian particles to ensure physical consistency. between particles; LagrangeGS often shows low-quality reconstruction during extrapolation. However, the resulting dynamics may not strictly follow Lagrangian dynamics because it assumes independent-particle dynamics for computational tractability and applies post-hoc alignment to consider relationships between particles, leading to low-quality and physically-inconsistent extrapolation. To follow Lagrangian dynamics, we propose GraLagGS that exploits a Lagrangian graph neural network (L-GNN) to model Lagrangian dynamics of Gaussian particles while naturally considering the particle relationships via its graph structure. A naive approach exploiting a L-GNN is to assign each particle as a single node in a graph, but it is computational intractable due to the large number of particles ($\\sim$$10^4$ particles). Therefore, GraLagGS constructs a lightweight graph with $\\sim$$10^2$ control nodes through our graph initialization and topology optimization. Consequently, GraLagGS enables to follow Lagrangian dynamics well and improves extrapolation with a practical computational tractability. Experiments demonstrate that GraLagGS outperforms LagrangeGS in extrapolation across three benchmarks, while also supporting time reversal and counterfactual physics-based editing.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

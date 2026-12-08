@@ -1,0 +1,16 @@
+{
+  "id": "a42330905d150669",
+  "title": "AgriChrono: A Longitudinal Dataset and Benchmark for Novel-View Synthesis of Field-Grown Crops",
+  "link": "https://arxiv.org/abs/2508.18694",
+  "description": "arXiv:2508.18694v5 Announce Type: replace-cross \nAbstract: Reliable three-dimensional (3D) reconstruction of field-grown crops remains challenging due to thin and overlapping plant structures, wind-induced foliage motion, and variable natural illumination. Even for the same crop, changes in the arrangement and overlap of stems and leaves across growth stages can affect reconstruction quality. Yet longitudinal agricultural datasets and standardized novel-view synthesis (NVS) benchmarks for evaluating reconstruction across growth stages and lighting conditions remain limited. To address this gap, we develop AgriChrobot, a robotic platform designed for easy remote operation and repeated multi-view imaging along crop rows. Using this platform, we construct AgriChrono, a longitudinal canola dataset comprising 160 recording sessions spanning a key period of canola growth, with four RGB streams, two depth maps, and camera-pose estimates. We benchmark 15 NeRF- and Gaussian splatting-based methods independently in seven NVS scenarios covering four times of day and three acquisition dates. Beyond whole-image quality, we evaluate fine-detail reproduction within manually annotated canola regions using gradient- and edge-based metrics. The benchmark shows that methods with competitive whole-image scores can still lose fine detail in these regions. Motivated by this finding, we propose AgriSplat, a 3D Gaussian splatting method that combines contribution-guided anchor reallocation with asymmetric directional supervision. Compared with Octree-GS, AgriSplat improves the mean crop-region gradient-energy ratio from 0.506 to 0.847 and the mean edge F-score from 0.712 to 0.797 across the seven scenarios, while also improving whole-image PSNR, SSIM, and LPIPS. Together, these contributions support systematic research on scene-level crop reconstruction under field conditions.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.SY",
+    "eess.SY"
+  ]
+}

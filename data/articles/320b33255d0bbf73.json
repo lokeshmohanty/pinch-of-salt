@@ -1,0 +1,16 @@
+{
+  "id": "320b33255d0bbf73",
+  "title": "Spectral Collapse in Diffusion Inversion",
+  "link": "https://arxiv.org/abs/2602.13303",
+  "description": "arXiv:2602.13303v2 Announce Type: replace-cross \nAbstract: Conditional diffusion inversion enables unpaired image-to-image translation by mapping a source image to a Gaussian noise map used for conditional generation in a target domain. However, we show that standard DDIM inversion can produce noise maps that deviate from Gaussian-prior diagnostics: their spectra remain source-dependent, with diminished high-frequency content and insufficient independent variation for target-domain texture sampling. This issue is exacerbated on tasks with spectral imbalance: when the source specifies structure but the target domain contains richer texture, as in super-resolution, sketch-to-image, and mask-to-image translation. We show that this bias is associated with, and becomes more severe under, a spectral gap between source and target domains, that training with a clean-image prediction objective can mitigate it, and that existing inference-time stochastic corrections often improve high-frequency texture but can reduce source-structure fidelity. We propose Orthogonal Variance Guidance (OVG), a deterministic inference method for explicit structure-texture control. Experiments show standalone gains, and favorable trade-offs are often obtained by combining OVG with stochastic correction or clean-image prediction.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG",
+    "eess.IV"
+  ]
+}

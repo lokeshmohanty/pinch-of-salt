@@ -1,0 +1,13 @@
+{
+  "id": "c2f45dcb907f8912",
+  "title": "ReGMI: Refreshable Gradient-Matched Distilled Images for Class-Incremental Learning",
+  "link": "https://arxiv.org/abs/2612.06853",
+  "description": "arXiv:2612.06853v1 Announce Type: new \nAbstract: Class-incremental learning (CIL) requires acquiring new classes while retaining old knowledge. Real-image replay consumes substantial memory, whereas compact prototypes or historical gradients discard information useful for backbone adaptation. We propose ReGMI, a continual data distillation and gradient coordination framework that retains one trainable synthetic image per class. Continual Data Distillation (CDD) matches new-task classifier gradients to those induced by real images and refreshes historical images via cross-backbone gradient and feature matching. Gradient Coordination (GC) treats the gradients induced by the distilled memory as old-task proxies and combines a Pareto-guided preservation direction with the current gradient in the LoRA subspace. The refreshed memory also supports classifier retraining. Experiments on ImageNet-R, ImageNet-A, CUB-200, and CIFAR-100 demonstrate competitive or leading performance across task granularities with a compact replay memory. On ImageNet-R, ReGMI improves both final and average accuracy across 5-, 10-, and 20-task protocols while retaining a replay payload of 30.11 MB for all 200 classes.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}
