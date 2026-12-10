@@ -1,0 +1,16 @@
+{
+  "id": "c6c544994bca1be2",
+  "title": "Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror",
+  "link": "https://arxiv.org/abs/2612.13074",
+  "description": "arXiv:2612.13074v1 Announce Type: new \nAbstract: Bio-inspired event cameras offer unique sensing characteristics compared to traditional frame-based cameras, including asynchronous pixel-level sensing, sparse event representation, low latency, and high dynamic range. Among various perception tasks, detecting distant moving objects, such as drones, using a fast steering mirror (FSM) is an emerging research direction. FSM-based optical steering systems offer advantages such as high angular resolution, low jitter, and fast step response, enabling accurate target observation. However, FSM mirror motion with a stationary event camera is equivalent to the ego-motion of a virtual camera. This apparent motion generates events from both static background and independently moving objects. Existing ego-motion compensation methods are mainly based on optimization, which can be computationally expensive, or on sensor-aided approaches such as IMU measurements, which do not exploit the advantages of FSM-based optical steering. In this paper, we propose a real-time FSM-event pipeline for ego-motion compensation and moving object detection under active optical steering. Specifically, we design a nonlinear event warping function for a dual-axis tip-tilt FSM that removes ego-motion from the asynchronous event stream using measured FSM rotation angles. Moving objects are then segmented from the warped events via dynamic thresholding, and clustering. Experimental results on indoor FSM sequences demonstrate that the proposed method achieves pixel-event density and IWE variance comparable to event-only optimization-based methods under different FSM motion, while requiring substantially lower computation and supporting real-time operation. The compensated pipeline also improves moving object detection relative to using uncompensated events, with over 90% fewer background events wrongly classified as moving at higher FSM speeds on our sequences.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO",
+    "cs.SY",
+    "eess.SY"
+  ]
+}

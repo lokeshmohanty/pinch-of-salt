@@ -1,0 +1,13 @@
+{
+  "id": "b6cad1625d1fe882",
+  "title": "Looped Foundation Transformer for Video Geometry",
+  "link": "https://arxiv.org/abs/2612.12494",
+  "description": "arXiv:2612.12494v1 Announce Type: new \nAbstract: 3D reconstruction has benefited from recent advances in architecture and training scale, yielding substantial gains in both accuracy and generalization. We focus on video reconstruction because a large proportion of real-world visual data, particularly data from dynamic scenes, takes the form of continuous video. We propose LoFT, a transformer with a two-loop architecture. The first loop aggregates visual features over progressively wider temporal windows, alternating these local steps with attention over the full clip to exploit the temporal continuity prior. The second loop predicts a camera pose and field of view for each frame and explicitly feeds the updated camera state back into the next feature update. Each loop reuses its own weights across iterations, allowing a single model to run at different refinement depths. We train LoFT on a mixture of 80 public dataset sources. On the public reconstruction benchmark SpatialBench and two benchmarks we curated from both public and self-collected data (ClassicBench and VRBench), LoFT achieves strong results across depth, camera pose, and trajectory estimation, while scaling its initial local window radius with clip length at inference further suppresses long-horizon trajectory drift.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

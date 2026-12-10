@@ -1,0 +1,13 @@
+{
+  "id": "c571ee8ec5872944",
+  "title": "Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion",
+  "link": "https://arxiv.org/abs/2612.12569",
+  "description": "arXiv:2612.12569v1 Announce Type: new \nAbstract: Multi-view 3D object removal relies on inpainted views with varying reliability. Existing methods either propagate unreliable pseudo-supervision or discard useful observations through binary selection, resulting in inconsistent geometry and degraded cross-view reconstruction quality. In this work, we make an early attempt to propose a novel diffusion-based generative framework capable of learning continuous confidence distributions over inpainted regions, improving cross-view reliability and consistency. Concretely, we initialize view confidence from lightweight 3D Gaussian Splatting and employ NeRF to identify multiple trustworthy confidence distributions. These distributions are distilled into a generative conditional diffusion model; this leads to confidence refinement even on unseen scenes, thus enabling accurate and generalized multi-view object removal. To overcome the challenge of limited high-quality data, we further introduce a synthetic data generation engine for constructing a controlled multi-view object removal dataset that proves vital for improving removal performance. Experiments on synthetic and captured benchmarks demonstrate strong generalization to unseen scenes, with our method consistently outperforming the strongest competing approach on all three datasets and reducing Masked FID and warping error by an average of 20.3% and 20.5%, respectively. Our code and dataset will be released.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

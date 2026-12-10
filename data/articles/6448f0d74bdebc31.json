@@ -1,0 +1,13 @@
+{
+  "id": "6448f0d74bdebc31",
+  "title": "Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?",
+  "link": "https://arxiv.org/abs/2612.13061",
+  "description": "arXiv:2612.13061v1 Announce Type: new \nAbstract: Reported robustness gains of hyperbolic networks are credited to curvature, but hyperbolic layers also change how parameters are tied, scaled and initialized. In conditional generative adversarial networks (GANs) for chest-radiograph bone suppression and low-dose computed tomography (CT), a Poincar\\'e-ball U-Net generator withstood strong unseen Gaussian noise, whereas a matched Euclidean generator mostly collapsed (outputs worse than noisy inputs); noise-trained natural-image denoising showed no such advantage. We rewrite the hyperbolic generator exactly as an ordinary-convolution U-Net with a knob that removes curvature but keeps the hyperbolic parameterization and initialization. In an exploratory study, neither task needed curvature. On bone suppression, the flat network kept the hyperbolic generator's robustness (0.48 dB less PSNR lost to noise, within the prespecified margin) and never collapsed. A single retained property sufficed, a fixed down-scaling of the input and of the feature maps. Added alone to the Euclidean generator, it removed the collapse and left no detectable gap to the flat network in PSNR lost to noise, although the PSNR of this generator at the strongest noise level was lower (16.9 against 19.7 dB). A standard tuned U-Net avoided the collapse but was far less robust. On low-dose CT, a paired replication on new seeds, fixed in advance, agreed: the flat network kept the robustness of the hyperbolic generator trained the same way (0.43 dB less PSNR lost to noise, within the margin), and neither collapsed. The analysis thus yields a one-line Euclidean recipe, shown for layer-normalized U-Nets on bone suppression, with no added parameters or training changes. Where the noise type is known, augmentation protects more; the recipe remains untested on CT.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

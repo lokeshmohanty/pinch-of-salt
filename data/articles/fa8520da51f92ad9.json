@@ -1,0 +1,13 @@
+{
+  "id": "fa8520da51f92ad9",
+  "title": "Instruct2Alert: Decoupling Visual Verification from Temporal Alert Control in Video Safety Monitoring",
+  "link": "https://arxiv.org/abs/2612.12805",
+  "description": "arXiv:2612.12805v1 Announce Type: new \nAbstract: Video safety monitoring requirements are often expressed as natural-language scenario queries that cannot be verified from individual frames. Such queries entangle target entities, spatial relations, frame-observable conditions, and duration constraints. Frame-level vision-language model (VLM) responses, by contrast, provide only local and unstable evidence. We find that resolving the visual side of this entanglement worsens the temporal side. A planned frame-verifiable prompt improves coverage, but it also sharply increases spurious intervals. Intermittent negative responses within genuine events fragment the alerts that do fire. Better prompting alone therefore cannot produce reliable alerts. We propose Instruct2Alert, an executable instruction-to-alert workflow that decouples these concerns. A planner compiles each query into a specification of targets, frame-verifiable predicates, grounding modules, and temporal parameters. A grounded verifier executes only the specification's visual portion. A temporal controller then applies the instruction-derived activation threshold and a fixed clearing tolerance to form alert intervals. The workflow requires no task-specific VLM training. We evaluate on a new 100-scenario interval-level benchmark from 85 videos. On this benchmark, planned prompting alone raises segment recall from 0.745 to 0.940 but nearly doubles false-alert episodes, from 125.7 to 221.3. The complete workflow holds segment recall at 0.934 while reducing false-alert episodes to 66.3, at the cost of longer detection delay.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

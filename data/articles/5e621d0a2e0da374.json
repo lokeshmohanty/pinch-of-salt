@@ -1,0 +1,14 @@
+{
+  "id": "5e621d0a2e0da374",
+  "title": "Explicit Contact Fields: Cross-Sensor Tactile Representation without a Shared Latent Space",
+  "link": "https://arxiv.org/abs/2612.09141",
+  "description": "arXiv:2612.09141v2 Announce Type: replace-cross \nAbstract: Tactile sensors differ in transduction mechanism and output format, leaving perception models trained on one sensor unusable on another. Existing methods either learn a shared latent space or translate signals between sensors, and they often require paired presses or large-scale pretraining. Heterogeneous sensors, however, already share a physically defined quantity: contact geometry. We introduce Explicit Contact Fields (ECF), which represent contact geometry over a 2D domain shared by all sensors. Each sensor learns its own field estimator, which predicts the field from native signals, and its own renderer, which reconstructs those signals from the field. The contact field thus serves as a common interface: once a new sensor learns to predict it, the sensor directly reuses existing downstream models such as classifiers and translates to other sensors through their renderers, without paired data or large-scale pretraining. Across UniTac, Touch2Touch, and GenForce, covering camera-based sensors and taxel arrays, ECF outperforms prior methods in both adaptation to unseen sensors and cross-sensor translation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

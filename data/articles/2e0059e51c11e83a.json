@@ -1,0 +1,13 @@
+{
+  "id": "2e0059e51c11e83a",
+  "title": "AnchorFlowNet: Extreme Point Cloud Upsampling via Point-Anchored Completion and Distribution-Aware Flow Matching",
+  "link": "https://arxiv.org/abs/2612.12213",
+  "description": "arXiv:2612.12213v1 Announce Type: new \nAbstract: Most point cloud upsampling methods assume that sparse inputs retain reliable local neighborhoods. This assumption fails under long-range sensing, low-resolution scanning, and severe occlusion, where observations are scarce and locally corrupted. We study Extreme Point Cloud Upsampling (EPU), which aims to recover dense geometry from unreliable sparse anchors. We propose AnchorFlowNet, a two-stage framework that first reconstructs anchor-centered local support and then refines the resulting point distribution via flow matching. The completion stage encodes local patches, models cross-patch context with a masked Transformer, and predicts support slots for neighboring regions. The refinement stage learns a time-conditioned velocity field from Sinkhorn-aligned transport pairs, with costs combining geometric distance and distribution-gradient consistency. Rather than merely reducing shape-level error, this stage acts as a distribution-level corrector, improving point regularity around thin structures and sharp edges, where extreme upsampling often produces uneven or wiggly layouts. We further introduce GeoHard, a difficulty-aware sparse-input protocol that selectively degrades geometry-sensitive regions while preserving recoverable anchors. Experiments on synthetic sparse inputs and real scans demonstrate improved geometric fidelity, distribution quality, and robustness to structure-sensitive degradation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

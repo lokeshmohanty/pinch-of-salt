@@ -1,0 +1,13 @@
+{
+  "id": "4215403525d2ac62",
+  "title": "Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection",
+  "link": "https://arxiv.org/abs/2612.12120",
+  "description": "arXiv:2612.12120v1 Announce Type: new \nAbstract: Finding a specific object in a heavily cluttered scene can be difficult, even for humans. However, humans succeed at this challenging task, while the top vision-language models (VLMs) and object-detector models fall far behind. We introduce Lost in the Sauce, a benchmark of 1,551 image-object question pairs from 369 heavily cluttered real-world images across 14 scene types. Each question asks whether an object is present and, if so, where it is located in the image. We deliberately include objects that are expected but absent, as well as objects that are present in unexpected places, stress-testing both hallucinations and missed detections. Our results show that humans (88.26% F1) way outperform the strongest models - Gemini 4 Carbon High Thinking (50.76% F1), GPT-6 Astra High Thinking (31.14% F1), Qwen3.5-9B (26.85% F1), and SAM3 (30.52% F1). This reveals a significant gap in visual search capabilities of these models in cluttered scenes, where models get \"lost in the sauce\" of clutter.\n  To better understand these failures, we investigate how the vision encoders of VLMs and object detectors represent the same object under different surrounding clutter. We find that removing clutter substantially reduces object-feature variation across these encoders, with reductions ranging from 27.9% to 78.5%. In contrast, DINOv3 shows the smallest reduction at only 21.9%, indicating that its object features are much less dependent on surrounding clutter. These findings suggest that clutter-sensitive visual representations may contribute to the missed detections and hallucinations observed in our benchmark. More importantly, they highlight DINOv3 as a promising foundation for building VLMs that can recognize and locate objects more reliably in heavily cluttered scenes. Our benchmark is publicly available at https://huggingface.co/datasets/JiashengShi/Lost-in-the-Sauce-of-Clutter .",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

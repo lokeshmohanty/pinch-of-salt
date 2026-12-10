@@ -1,0 +1,13 @@
+{
+  "id": "14d507059e8cac81",
+  "title": "IAPure: Rethinking Purification-Resistant Personalization Defenses via Identity-Aware Diffusion Purification",
+  "link": "https://arxiv.org/abs/2612.12811",
+  "description": "arXiv:2612.12811v1 Announce Type: new \nAbstract: Text-to-image personalization raises concerns about unauthorized reproduction of personal identities, motivating protective perturbations that disrupt identity learning. Recent purification-resistant defenses further strengthen this protection by making perturbations harder to separate from meaningful image content. However, resistance to existing purifiers does not necessarily imply that the protected identity is unrecoverable. We find that protective perturbations substantially suppress person-token cross-attention within facial regions, while existing image-level purifiers fail to consistently restore these responses despite preserving recognizable appearance. This reveals a significant gap between image-level purification and the recovery of person-related semantics. To address this gap, we propose IAPure, an identity-aware diffusion purification method that combines person-token attention guidance with stepwise reconstruction anchoring to recover suppressed semantic responses while preserving identity-specific appearance. A post-purification image refinement module further mitigates denoising-induced blurring and improves visual clarity. Experiments on CelebA-HQ and VGGFace2 demonstrate that IAPure achieves the best identity recovery across all ten dataset-defense settings, improving average ISM by 10.4% over the strongest baseline while exhibiting strong robustness and generalization. Our findings expose remaining vulnerabilities in purification-resistant defenses and highlight the need to evaluate identity protection against semantic-aware purification. The code will be shared upon acceptance.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}
