@@ -1,0 +1,13 @@
+{
+  "id": "d309d3df3254257a",
+  "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+  "link": "https://arxiv.org/abs/2612.07933",
+  "description": "arXiv:2612.07933v1 Announce Type: new \nAbstract: Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The ontology defines shared clinical categories that provide consistent targets for vision-language pretraining. We introduce an ontology agent that constructs this ontology from bottom-up report observations and top-down clinical knowledge and guidelines. Report observations establish the range of clinical properties covered by the reports, while clinical knowledge guides their definitions and category boundaries. The ontology then guides joint alignment of image features with reports, anatomy, findings and attributes to learn a unified image representation. We present a chest CT FM pretrained on about 250K CT images with supervision from 1.7M findings, 1.8M attributes and 12.7M anatomical structures. We evaluate the model on three in-house benchmarks comprising about 41K CT images from lung cancer screening and diagnostic cohorts at multiple institutions, with radiologist annotations and report-derived labels. Our model substantially outperforms existing CT FMs in finding detection and clinical characterization. It also leads the public CT-RATE benchmark under frozen-encoder probing. These results highlight the value of principled ontology design for learning from routine reports and its potential to build medical FMs at scale.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

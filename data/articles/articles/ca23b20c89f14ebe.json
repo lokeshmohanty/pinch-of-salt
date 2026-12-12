@@ -1,0 +1,13 @@
+{
+  "id": "ca23b20c89f14ebe",
+  "title": "Beyond Phase Recognition: Hierarchy-Aware Surgical Process Model Recognition",
+  "link": "https://arxiv.org/abs/2612.03833",
+  "description": "arXiv:2612.03833v1 Announce Type: new \nAbstract: Purpose: Surgical phase recognition (SPR) provides broad procedural context but cannot capture fine-grained steps and actions. Surgical process models (SPMs) provide a clinically meaningful hierarchical representation, yet recognizing multiple SPM levels from video remains sparsely investigated. We identify promising architectures and extend them to enable fully online hierarchical recognition of SPM using a novel egocentric Total Hip Arthroplasty (THA) video dataset and publicly available datasets. Methods: We recorded 50 primary THA procedures from an egocentric view and annotated each video with phase, step, and action labels from a THA-specific SPM developed with expert surgeons. An initial comparison of fully online architectures, visual encoders, and temporal aggregators identified DINOv3-L with a causal GRU as the reference model. We extended this model with different hierarchy-aware strategies to predict the full three-level SPM on our THA dataset and the public DRF-MIPO dataset. Results: The best hierarchy-aware configurations reach 92.40% phase and 71.10% element accuracy on THA and 98.38% and 93.45% on DRF-MIPO, improving over independently trained single-level models across both hierarchy levels and datasets. Even without hierarchy-aware modeling, our reference model outperforms all eight reimplemented state-of-the-art SPR architectures. Conclusion: A strong pretrained encoder with a causal temporal model achieves state-of-the-art SPR benchmark performance and provides an effective foundation for fully online hierarchical SPM recognition. Modeling the SPM hierarchy improves recognition at both levels, although fine-grained element recognition remains the more challenging task. Our results establish hierarchical SPM recognition as a promising next step beyond phase recognition in surgical workflow analysis.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

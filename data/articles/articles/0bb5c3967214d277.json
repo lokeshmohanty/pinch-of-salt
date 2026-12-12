@@ -1,0 +1,13 @@
+{
+  "id": "0bb5c3967214d277",
+  "title": "Unified Continuous Filtered Backprojection by 2D Learnable Interpolation Network",
+  "link": "https://arxiv.org/abs/2612.12914",
+  "description": "arXiv:2612.12914v1 Announce Type: new \nAbstract: Filtered Backprojection (FBP) remains the most widely used analytic reconstruction method in computed tomography (CT) due to its computational efficiency and interpretability. However, its discrete implementation inevitably introduces reconstruction errors arising from detector sampling and discrete angular summation, which become particularly severe in sparse-view scenarios. While our previous work, LInFBP, mitigates backprojection interpolation errors through learnable continuous modeling, it still fails to address the angular summation discrepancy that mainly deteriorates the performance of sparse-view reconstructions. In this paper, we propose a unified continuous representation framework for CT reconstruction that systematically addresses both backprojection- and summation-induced discretization errors. First, we theoretically analyze the reconstruction error in traditional FBP due to the discretization. Second, we extend the learnable interpolation of LInFBP from the one-dimensional detector domain to a two-dimensional detector and projection-distance space, enabling a two-dimensional continuous representation that improves interpolation accuracy. Third, we introduce a rotation-consistent convolutional module that refines VVBP tensors with geometric consistency across projection angles. Integrating these components, we develop 2D-LInFBP, a unified and interpretable learnable FBP framework that bridges the gap between discrete approximation and continuous Radon inversion. We also give a theoretical analysis of reconstruction error bounds for both the traditional FBP and the new learnable methods. Extensive experiments on sparse-view CT datasets demonstrate that 2D-LInFBP achieves superior reconstruction quality over traditional FBP and existing learnable FBP methods, while maintaining strong theoretical grounding and generalization capability.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5a7190c54f200e85",
+  "title": "Topo-GS: Continuous Rendering of 3D Projections with Neighborhood-Fitted Gaussians",
+  "link": "https://arxiv.org/abs/2605.17011",
+  "description": "arXiv:2605.17011v2 Announce Type: replace-cross \nAbstract: Dimensionality reduction maps high-dimensional data into 2D or 3D spaces for visual inspection, but drawing each sample as a discrete point leaves gaps along sparsely sampled structures, and a point carries no information about the geometry of its neighborhood. We present Topo-GS, a representation layer that replaces each point of an existing 3D projection with a 3D Gaussian Splatting (3DGS) primitive fitted to the sample's neighborhood in the $n$-dimensional space, with no photometric loss and no differentiable rasterizer in the optimization. Orthogonal Procrustes targets enforce an As-Rigid-As-Possible-style prior on the centers, a covariance term scales and orients each primitive, and an orientation term aligns neighboring primitives. The covariance target and the loss weights depend on a regime chosen by the analyst. We describe and evaluate two regimes, for 1D trajectories and 2D surfaces. On a molecular-dynamics trajectory and a Swiss Roll initialized with UMAP, Topo-GS keeps the Trustworthiness and Continuity of the UMAP layout, and optimizing the trajectory under the surface regime breaks it, while Stress-1 barely changes.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.GR",
+    "cs.CV",
+    "cs.LG"
+  ]
+}

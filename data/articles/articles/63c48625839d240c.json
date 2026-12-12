@@ -1,0 +1,13 @@
+{
+  "id": "63c48625839d240c",
+  "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+  "link": "https://arxiv.org/abs/2612.16863",
+  "description": "arXiv:2612.16863v1 Announce Type: new \nAbstract: Camera-controlled image-to-video generation must follow a target camera trajectory while the objects in the scene keep moving. The most accurate methods render the first frame along the trajectory with depth from an external estimator. This depth is not in the units of the trajectory, so its scale has to be estimated for every clip, and it renders moving objects as if they were static. We show that the estimator is not needed: the adapters that steer the camera of a video diffusion transformer (DiT) already encode the geometry of the scene, so the DiT can predict the depth that controls its own camera. In Video Self-Rendered Conditioning (VideoSRC), a lightweight head reads depth through these adapters, the first frame is rendered along the trajectory with this depth, and the rendered frames return to the same DiT through its inpainting input. Camera control and depth share one representation. Compared to a depth head on the frozen DiT, reading depth through the adapters reduces the rotation error by 11% before they receive any depth supervision, and supervising depth through them reduces the depth error by 41%. The known cameras of the training videos fix the unit of depth, so no scale is estimated at inference, and both the camera's distance and the generated frames are closer to the real clip than with an external estimator. Moving objects are masked out of the rendered frames during training and inference, so that the DiT generates their motion. On four benchmarks, VideoSRC reduces the rotation error compared to SCoPE-14B by more than 65%, attains the best visual quality and a higher consistency with the target cameras than every baseline, and holds a static camera while the objects keep moving.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

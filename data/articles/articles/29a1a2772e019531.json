@@ -1,0 +1,13 @@
+{
+  "id": "29a1a2772e019531",
+  "title": "OmniVol: Cross-Modal Budget Allocation for Omni-LLMs",
+  "link": "https://arxiv.org/abs/2612.12505",
+  "description": "arXiv:2612.12505v1 Announce Type: new \nAbstract: Keyframe selection has been actively studied in Video-LLMs as a means of efficient inference, but its extension to Omni-LLMs, which additionally consume an audio stream, remains largely unexplored. A naive extension falls short, since the two streams cost different numbers of tokens for the same time span and their relative importance shifts from clip to clip. We propose OmniVol, a two-stage input selection method operating before the modality encoders, so that discarded input incurs neither encoding latency nor memory cost. Speech-priority selection first detects and reserves budget for speech regions, after which audio-visual (AV) max-volume selection greedily picks segments from either stream, whichever adds the most volume in a shared AV space. Because both modalities draw on a single budget, the split between them emerges per video rather than being fixed in advance. OmniVol is training-free and query-agnostic, and extends naturally to causal, online selection. On three representative Omni-LLMs across three AV benchmarks, it outperforms existing input selection methods, with the margin widening as the budget tightens.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

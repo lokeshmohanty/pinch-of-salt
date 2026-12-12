@@ -1,0 +1,13 @@
+{
+  "id": "843b91c620bc98d5",
+  "title": "Orthogonal Negative Guidance in Attention Feature Space for Text-to-Image Generation",
+  "link": "https://arxiv.org/abs/2605.29390",
+  "description": "arXiv:2605.29390v2 Announce Type: replace \nAbstract: Text-to-image (T2I) models can generate high-quality images, but they often struggle to follow instructions about what should not appear. This limits fine-grained controllability, especially when an unwanted object or attribute is strongly associated with the prompt context and is therefore likely to be generated despite negative instructions. Existing concept suppression approaches, including prompt negation, post-hoc editing, and prior negative guidance methods, often either fail to remove the target concept or degrade prompt alignment and image quality. To address this problem, we propose Orthogonal Negative Guidance, a training-free method for explicit concept suppression in MM-DiT-based T2I transformers. Our method operates in the attention feature space by subtracting only the component of negative-prompt features that is orthogonal to positive-prompt features, thereby suppressing information specific to the unwanted concept while preserving prompt-relevant semantics. We also introduce the Diverse Concept Suppression Benchmark (DCS-Bench), which evaluates concept suppression across six diverse categories of suppression targets beyond generic quality-related attributes such as blur or low quality. Experiments on FLUX-dev and FLUX-schnell show that Orthogonal Negative Guidance achieves the strongest concept suppression while maintaining high prompt alignment and image quality, and further supports multi-concept suppression and controllable suppression strength.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

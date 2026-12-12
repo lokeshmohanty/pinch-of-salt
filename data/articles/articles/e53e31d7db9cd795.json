@@ -1,0 +1,14 @@
+{
+  "id": "e53e31d7db9cd795",
+  "title": "ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation",
+  "link": "https://arxiv.org/abs/2612.13049",
+  "description": "arXiv:2612.13049v1 Announce Type: new \nAbstract: Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding third-person videos, potentially supporting world models and robotics that require first-person perception. This task remains challenging because the two views differ drastically in visual perspective and interaction focus, resulting in weak spatial correspondence. Existing methods commonly build an explicit spatial bridge to the target view: some rely on direct target-view cues (e.g., camera pose or seed frames) that are often unavailable in practical settings; others estimate structural proxies (e.g., hand pose or layout) whose cross-view estimation errors propagate directly into generation. We instead exploit a fundamental cross-view invariance: the viewpoint gap changes how the activity appears, not the underlying activity itself. To this end, we propose ExoRoute, which uses this shared activity context as the cross-view bridge, bypassing the need for a target-view structural proxy. This bridge is realized through three complementary signals: (i) semantic context provides a global understanding of the activity and scene; (ii) directive anchors aggregate cues from interaction-relevant exocentric regions, limiting reliance on static backgrounds; and (iii) dense appearance adds patch-level visual detail. Together, these signals condition a pretrained video diffusion generator through temporally aligned cross-attention with LoRA adaptation. Experiments on EgoExo4D and Assembly101 show that our approach achieves the best performance in both video realism and egocentric fidelity.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.MM"
+  ]
+}

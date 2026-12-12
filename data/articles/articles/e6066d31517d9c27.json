@@ -1,0 +1,13 @@
+{
+  "id": "e6066d31517d9c27",
+  "title": "MedKAD: Knowledge-Aligned On-Policy Distillation for Medical Visual Question Answering",
+  "link": "https://arxiv.org/abs/2612.07145",
+  "description": "arXiv:2612.07145v1 Announce Type: new \nAbstract: On-policy distillation (OPD) transfers model capabilities through token-level teacher supervision on student-generated responses. In medical visual question answering, however, providing the teacher with a ground-truth answer does not guarantee a correct medical explanation, and medically flawed reasoning may still be passed to the student through distillation. We refer to this problem as the \"medical grounding gap in distillation\". To address it, we supplement an answer-conditioned teacher with question-relevant medical knowledge and analyze its effect on teacher predictions. We find that medical knowledge affects teacher predictions disproportionately at a subset of positions, but substantial prediction changes need not provide a useful learning direction. Positions with high medical-knowledge alignment carry more consequential distillation signals than positions with large prediction shifts. Building on this finding, we propose MedKAD, which uses positive alignment between knowledge-induced prediction shifts and the student's learning direction to identify knowledge support consistent with the student's learning objective. MedKAD assigns additional distillation weight to these positions while retaining uniform supervision across all positions. Experiments on OmniMedVQA across eight imaging modalities, five question types, and three Qwen3-VL teacher-student configurations show that MedKAD consistently outperforms standard OPD. The mean accuracy across eight modalities improves by more than 10 percentage points in each configuration, demonstrating broad applicability and consistent performance advantages across medical tasks and model scales. Our code and data are available at https://github.com/yunhang8658/MedKAD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

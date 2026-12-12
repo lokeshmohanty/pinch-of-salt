@@ -1,0 +1,13 @@
+{
+  "id": "3a35f6dce92c33f6",
+  "title": "Hidden evaluation choices in high-resolution anomaly localization",
+  "link": "https://arxiv.org/abs/2612.13523",
+  "description": "arXiv:2612.13523v1 Announce Type: new \nAbstract: Fabric inspection cameras record frames thousands of pixels wide, while anomaly detectors take inputs of a few hundred pixels, so every system decides how to cut frames and what to fit the detector's memory bank on. We show that these choices change measured defect localization by amounts comparable to the choice of detector, and give cheap checks that expose them. The main case is RAW-FABRID, a whole-roll dataset that releases original frames, masks and crop positions. Its released crops leave 7.39% of the marked defect pixels outside every crop; restoring that coverage raised pixel average precision (AP) by 0.022 to 0.032 for three detectors, on each of seven held-out rolls. Cutting frames into 256-pixel tiles lowered the AP of a Wide-ResNet-50 PatchCore-style detector by 0.024 (95% interval 0.016 to 0.035), on every roll and across five bank refits; the loss concentrated where tile edges crossed defects and fell to 0.010 with 512-pixel tiles. On 21 OLP fabric categories, tiling lowered AP by 0.011 on average, on 17 of 21 fabrics (interval including zero). Fitting each pipeline's bank on its own layout removed a DINOv2 detector's apparent tiling gain of about 0.2 AP, and the remaining difference changed sign with how the bank was built. Tiling saved time only for DINOv2; for Wide-ResNet-50 it took as long or 10% longer. On AITEX and TSFabrics the effect was small or unstable. We provide a label-only coverage audit, rules for when to tile, and a reporting checklist for crop, tiling and memory-bank choices.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

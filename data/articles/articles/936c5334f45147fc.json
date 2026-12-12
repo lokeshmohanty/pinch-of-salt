@@ -1,0 +1,14 @@
+{
+  "id": "936c5334f45147fc",
+  "title": "loopxDINO: Dense Visual Prediction via Iterative Latent Reasoning",
+  "link": "https://arxiv.org/abs/2611.29180",
+  "description": "arXiv:2611.29180v2 Announce Type: replace-cross \nAbstract: Standard dense visual prediction architectures scale representation capacity by stacking deep feedforward decoders, often 6 to 16 transformer layers with 50M-200M parameters. This explicit stacking brings high activation memory overhead during backpropagation, large off-chip bandwidth demand, and static computation that cannot adapt to spatial image complexity. We present loopxDINO, replacing physical decoder depth with iterative latent reasoning.\n  The model has two decoupled parts: a frozen DINOv2-Base backbone extracting spatial features and caching static key-value representations, and a compact weight-tied Looped Cross-Attention Decoder (7.96M core, 14.85M total trainable parameters) that updates queries recurrently over T iterations. Recurrence is stabilized by step-conditioned adaLN, manifold regularization, and residual damping. Intermediate mask predictions feed back as spatial attention biases to guide queries toward ambiguous object contours with no extra parameters.\n  On Pascal VOC 2012 with a single RTX 5060 Ti 16GB GPU, loopxDINO (T=2, T_train=4) reaches 87.62% mIoU and 68.95% Boundary IoU, outperforming a 6-layer baseline by +1.45% mIoU while cutting parameters by 72.5%. It improves boundary quality and occlusion robustness against lightweight convolutional probes. With entropy-guided Adaptive Computation Time, it runs at 90.9 FPS with O(1) inference activation memory. The code, pretrained weights and evaluation suites are released under Apache 2.0 at [https://github.com/loopxDINO/loopxDINO](https://github.com/loopxDINO/loopxDINO).",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

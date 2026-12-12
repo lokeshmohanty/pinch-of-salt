@@ -1,0 +1,13 @@
+{
+  "id": "b87b64d1003e55e7",
+  "title": "Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection",
+  "link": "https://arxiv.org/abs/2612.05826",
+  "description": "arXiv:2612.05826v2 Announce Type: replace \nAbstract: As video generation models produce increasingly realistic frames, temporal relationships provide important forensic evidence beyond individual-frame appearance. Existing temporal detectors primarily characterize feature variations and similarities across frames, overlooking an important distinction: a strong visual match does not necessarily establish distinctive or self-consistent correspondence. We reveal a counterintuitive phenomenon: generated videos often exhibit higher local matching similarities than real videos, yet their matching probabilities are more diffuse and their bidirectional correspondence is less consistent. These differences persist even at comparable matching similarities, suggesting that the structure of visual correspondence provides forensic evidence beyond matching strength alone. Motivated by this insight, we propose Visual Token Cycle (VTC), a lightweight framework that models bidirectional probabilistic correspondence between learnable visual tokens. Rather than reducing correspondence to matching similarity, VTC jointly characterizes four complementary aspects: bidirectional consistency through round-trip return, matching ambiguity through transport entropy, matching strength through match similarity, and relative spatial displacement through motion residual. These properties are aggregated across multiple temporal strides to capture correspondence dynamics at different temporal scales. We further introduce GenVideo-SN, a shot-consistent, native-frame-rate evaluation protocol that mitigates sampling-related shortcuts. Extensive experiments demonstrate that VTC achieves mean AUROCs of 94.46%, 94.37%, and 95.28% on GenVideo-SN, AI-Artist, and degraded videos, respectively, outperforming the strongest competing methods by 4.93, 1.84, and 6.49 percentage points with only 1.007M parameters and 0.487 GFLOPs per video.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

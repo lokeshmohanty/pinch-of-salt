@@ -1,0 +1,13 @@
+{
+  "id": "36c0e1b1b4d49458",
+  "title": "Prefix-Aligned Self-Training for Streaming Video Question Answering",
+  "link": "https://arxiv.org/abs/2612.16794",
+  "description": "arXiv:2612.16794v1 Announce Type: new \nAbstract: In streaming video question answering, a model may answer confidently before the frames it needs have arrived. We teach the model to recognize when the observed frames support an answer. Prefix-Aligned Self-Training (PAST) pairs videos that share identical frames until they reveal different object colors, retaining only pairs for which a teacher viewing the full videos correctly identifies both colors. Verified object visibility marks when training targets switch from waiting to answering. At inference, a threshold calibrated on held-out videos converts the learned waiting probability into a response decision. Compared with the corresponding frozen models, PAST lowers the premature response rate from 4.53% to 0.20% and raises the timely correct response rate from 74.73% to 98.90% on a CATER-based test with Qwen2.5-VL-3B, while improving overall OVO-Bench scores by 20.5-24.1 percentage points across three backbones. A single decoder learns both when to respond and which answer to give.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "fee9a90f82a8d0ae",
+  "title": "Generalist VLMs Are (Almost) Natural Earth Observers",
+  "link": "https://arxiv.org/abs/2612.06651",
+  "description": "arXiv:2612.06651v1 Announce Type: new \nAbstract: Vision-Language Models (VLMs) promise to replace fragmented, task-specific remote sensing pipelines with a single framework that aligns diverse sensors and image sequences to language. However, because each new geospatial VLM changes the encoder, dataset, and training recipe all at once, it is difficult to ascertain which design choices actually matter. We study this through a controlled analysis with $\\approx$10M training instructions, distributed over 28 evaluation tracks and six downstream use cases, where we fix the VLM backbone and training setup, isolating the contribution of bespoke geospatial encoders. Surprisingly, we find that an off-the-shelf VLM, without dedicated encoder for geospatial data, already establishes a strong baseline for Earth observation. The frustratingly simple trick is to render non-RGB bands as additional three-channel images and process them within the same multi-image context. Fine-tuning a generic VLM with this RGB re-projection and LoRA matches or surpasses custom multi-modal architectures, both at million-sample scale and in few-shot settings with as few as 128 labels. Moreover, while fine-tuning to a specific geospatial domain does not guarantee zero-shot transfer, the associated adapters are highly reusable and straightforward to update for a new domain.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

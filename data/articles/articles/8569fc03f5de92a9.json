@@ -1,0 +1,13 @@
+{
+  "id": "8569fc03f5de92a9",
+  "title": "FOCUS: Fixation from Omnidirectional Capture of Unconstrained Subjects",
+  "link": "https://arxiv.org/abs/2612.06670",
+  "description": "arXiv:2612.06670v1 Announce Type: new \nAbstract: Many high-fidelity multi-view datasets of people have been recorded for 3D reconstruction, avatars, and motion research. Their cameras resolve the eyes in detail, but the datasets lack gaze labels. We present FOCUS, a multi-view gaze estimation method that needs no target-based calibration of the recorded subject, which makes it possible to annotate such corpora with gaze after capture. Modern iris detectors are accurate enough that triangulated iris keypoints already approximate each eye's optical axis. To calibrate this estimate, FOCUS uses fixation anchors: known 3D points such as camera centers or points on calibrated surfaces. Assuming that enough stable fixations, in different directions, land near anchors, FOCUS softly matches each fixation to a nearby anchor without knowing which one was fixated, and fits an effective offset between the optical and visual axes of each subject, together with a 3D fixation point for each retained group. A learned refinement model, pretrained on eye-tracker recordings from VR headsets and fine-tuned on $36$ labeled AVA-256 training subjects, then refines these noisy, detection-based rays, with larger angular-error reductions at higher head-relative gaze eccentricities. On eligible reference frames with shared output support across three capture rigs, FOCUS achieves the lowest measured mean angular error among the evaluated geometric and pretrained appearance-based baselines. By combining calibrated geometry with learned refinement, FOCUS makes existing multi-view recordings a practical source of per-eye 3D gaze annotations.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

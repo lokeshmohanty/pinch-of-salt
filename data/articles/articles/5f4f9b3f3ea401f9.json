@@ -1,0 +1,14 @@
+{
+  "id": "5f4f9b3f3ea401f9",
+  "title": "Tolerance-Aware Reservoir Property Prediction from Wireline Logs: Representation Complementarity, Decision Sensitivity, and Offline Transfer",
+  "link": "https://arxiv.org/abs/2612.10411",
+  "description": "arXiv:2612.10411v2 Announce Type: replace-cross \nAbstract: Predicting petrophysical properties from wireline logs requires handling continuous regression targets and discrete default-state intervals under operational tolerance metrics that diverge from squared-error loss. We evaluate a modular framework combining target-specific gradient-boosted trees, whole-well deep sequence networks, conditional distribution estimation, and metric-aligned action decoding across two field benchmarks: the public North Sea Volve/PDDA dataset (nine training wells and four test wells) and an internal industrial dataset (80 development wells and ten blind test wells; 94 evaluated boreholes in total). On Volve, a target-specific tree model with a joint water-saturation (SW) gate achieves a pooled RMSE of 0.10619, outperforming the five-log random-forest baseline (0.11082) and a from-scratch 18-stage dual-backbone sequence pipeline (0.14695). On the internal dataset, hierarchical tree-sequence fusion increases the five-fold well-grouped score from 80.88 to 81.63. Controlled leave-one-module-out ablations, 2x2 interaction tests, and parameter sweeps across fusion weights, gating thresholds, external gating weights, and permeability quantile bins (K in {30, 60, 120}) with frozen base learners show strong target dependence: sequence distributions improve SW estimation but are not selected for porosity, while the high-capacity sequence pipeline fails to transfer to the nine-well public set. Overall, representation-specific fusion paired with metric-aligned decoding yields target-selective gains matched to data scale while defining transfer limits for deep sequence models.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

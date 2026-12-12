@@ -1,0 +1,13 @@
+{
+  "id": "2149aca4b6077149",
+  "title": "Geometry-Guided Relational Reasoning for Open-Vocabulary Scene Graph Generation",
+  "link": "https://arxiv.org/abs/2612.07312",
+  "description": "arXiv:2612.07312v1 Announce Type: new \nAbstract: Scene graph generation (SGG), the task of representing an image as a graph of objects and their pairwise relationships, is dominated by models that are trained or fine-tuned on task-specific annotations. Such models generalize poorly beyond the vocabulary and the conventions of their training data, which limits their use in new domains. We present an approach for open-vocabulary SGG that needs no task specific training. It combines frozen foundation models with explicit geometry-guided relational reasoning and logical derivation. A multimodal large language model (MLLM) first identifies visible thing and stuff categories, which a vision foundation model segments and deterministic rules canonicalize into disjoint scene nodes. To guide single-pass relational inference, the approach pairs Set-of-Mark prompting with image-plane geometry, suggesting pairs from pixel-level contact and size-relative gaps. Finally, deterministic graph assembly retains one predicate per ordered pair and applies answer set programming for symmetry closure. We evaluate on the full PSG test split in both PredCls and SGDet using open-weight and commercial MLLMs, and on a VG150 subset in SGDet with open-weight MLLMs. With GPT-6.1 Sol, we achieve 27.8 R@100 and 26.0 mR@100 in SGDet on PSG. This exceeds the best previous training-free results by 12.1 and 8.6 points and establishes a new state of the art for approaches that require no task-specific training, while even outperforming two recent approaches that fine-tune MLLMs on scene graphs.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

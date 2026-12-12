@@ -1,0 +1,15 @@
+{
+  "id": "33d99a617af4a2f3",
+  "title": "$Z^2$-ACT: End-to-End Verifiable Agentic Intent Control for Open 6G RAN",
+  "link": "https://arxiv.org/abs/2608.21049",
+  "description": "arXiv:2608.21049v2 Announce Type: replace-cross \nAbstract: Open, disaggregated 6G radio access networks (RANs) host concurrent multiple vendor applications, requiring artificial intelligence (AI)-assisted control loops that remain safe, verifiable, and auditable under competing operator intents and untrusted inputs. The existing studies address agentic coordination, formal intent constraints, zero-trust prompt verification, and cryptographic accountability in isolation, which leaves the end-to-end intent-to-audit chain incomplete. In this regard, we propose a zero-knowledge auditable control and zero-trust verifiable agentic intent architecture ($Z^2$-ACT), a runtime-assurance layer that integrates all four of the aforementioned primitives across the non-real-time and near-real-time RAN intelligent controllers (RICs). We encode the operator goals as typed intent contracts, while LLM-mediated inputs are only admitted after an adversarial intent check. We formalize the threat model and prove release soundness, conflict serialization, and audit soundness under explicit assumptions, stating precisely what the proof does and does not attest. Our experimental evaluation is an open-loop replay of public ColO-RAN measurements that compares the full architecture against targeted ablations and a conventional reinforcement-learning baseline. An LLM (Llama 2 7B) is used in the non-real-time path to translate operator intents into intent contracts accordingly. We report the translation accuracy, the rate of invalid or hallucinated contracts, non-real-time latency, and behavior under adversarial or misleading intents. Experimental Results, i.e., SLA consistency 0.91 vs 0.81 for RL, AMR 0.95, mean decision-path latency 18 ms, indicate improved actuation filtering and attack resilience on the evaluated threat classes at modest decision-path latency and signaling cost.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI",
+    "cs.NI"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "757b6b148ec8747f",
+  "title": "SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing",
+  "link": "https://arxiv.org/abs/2612.02857",
+  "description": "arXiv:2612.02857v1 Announce Type: new \nAbstract: Real-time video assistants must understand ongoing events while recalling distant history under a fixed memory budget. Existing approaches retain or prune historical tokens, or compress them into a single evolving state, limiting either storage efficiency or selective access to past states. We present SnapRecall, a streaming VLM that preserves recent visual details through local attention and accumulates evicted tokens into a bounded bank of compact memory snapshots, each summarizing the stream up to its corresponding time. Each incoming token selectively reads these snapshots, and a learned gate fuses the resulting historical context with local attention. We further introduce a compact axis-aligned variant to reduce memory storage. SnapRecall matches or exceeds leading streaming VLMs in real-time perception and historical recall in OVO-Bench, using a smaller token budget, fewer training instructions, and substantially lower peak memory that remains constant over long streams. It also achieves strong results on StreamingBench, ProactiveVideoQA, and SPOT-Bench with promising proactive capabilities. All resources will be released on our project page.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}
