@@ -1,0 +1,13 @@
+{
+  "id": "aca07001fee73cde",
+  "title": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
+  "link": "https://arxiv.org/abs/2612.16979",
+  "description": "arXiv:2612.16979v1 Announce Type: new \nAbstract: Scientific figures should accurately convey concepts, equations, data, and their relationships in a form that readers can understand and authors can revise. Constructing such figures requires choosing how to draw each component and revising it while keeping the surrounding layout and relationships coherent. Common generate-then-reconstruct pipelines produce whole-figure raster drafts with text-to-image models before recovering editable objects, making scientific detail and cross-stage consistency difficult to preserve. We introduce FigArchitect, a harness in which a general-purpose multimodal model constructs and revises a persistent graphical scene. A hierarchical contract links scientific requirements to regions, components, and relationships. Using the current scene, rendered previews, and runtime diagnostics, the model selects native drawing, Python charts, or optional asset tools and decides whether to patch objects or rebuild components. The scene directly yields a native editable figure without whole-image generation or raster-to-vector reconstruction. We complement benchmark scores with publication-form and readability assessments to identify practical barriers to paper use. With Qwen3.8 Flash, FigArchitect improves Overall scores over direct SVG generation by 11.7% and 14.1% on CraftBench and FigureBench. It also outperforms the flagship Codex--Astra agent on both benchmarks while cutting estimated API cost by approximately 93%, from \\$1.852 to \\$0.121 per figure. DeepSeek also improves over direct generation. In a blinded study of 120 tasks, three reviewers give FigArchitect the best mean rank among six systems. These results show how state-dependent tool use and rendered feedback enable low-cost multimodal models to construct high-quality, editable scientific figures.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

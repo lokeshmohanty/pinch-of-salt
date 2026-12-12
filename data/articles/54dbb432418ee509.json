@@ -1,0 +1,13 @@
+{
+  "id": "54dbb432418ee509",
+  "title": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning",
+  "link": "https://arxiv.org/abs/2612.16930",
+  "description": "arXiv:2612.16930v1 Announce Type: new \nAbstract: External tools extend the problem-solving capabilities of multimodal large language models (MLLMs) on complex visual tasks. However, we identify two forms of tool overuse that undermine the efficiency of agentic visual reasoning: Unnecessary Tool Invocation, where models invoke tools despite sufficient internal reasoning capabilities, and Redundant Tool Interaction, where excessive, low-yield calls inflate the cost of a reasoning trajectory. Our empirical analysis shows that both inefficiencies lead to avoidable interaction costs in existing visual agents. To address them, we propose Capability-Aware Reinforcement for Tool-Efficient visual Reasoning (CARTER), a reinforcement learning framework for selective tool invocation and efficient tool interaction. To reduce unnecessary tool invocation, we use a lightweight internal probe to estimate tool necessity from pre-generation hidden states and allocate direct-reasoning guidance during training while keeping tools accessible. A correctness-conditioned adherence advantage reinforces successful direct completions under guidance. To reduce redundant tool interaction, a relative efficiency advantage favors lower-cost correct trajectories during unguided exploration, using the lowest observed cost of verified correct solutions to the same query as a reference. Together, these mechanisms translate capability-guided exploration into learned preferences for direct completion and improve the efficiency of tool-assisted reasoning without additional guidance at inference time. Extensive evaluations on 12 benchmarks spanning high-resolution visual search, perceptual reasoning, and visual mathematics demonstrate that CARTER improves average task accuracy by $2.21$--$2.31$ percentage points and reduces average tool calls per query by $76.38\\%$--$90.89\\%$ compared with baseline methods.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

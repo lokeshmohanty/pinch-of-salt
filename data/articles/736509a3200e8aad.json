@@ -1,0 +1,14 @@
+{
+  "id": "736509a3200e8aad",
+  "title": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+  "link": "https://arxiv.org/abs/2605.29009",
+  "description": "arXiv:2605.29009v2 Announce Type: replace-cross \nAbstract: Label-free reinforcement learning for language models replaces ground-truth rewards with signals computed by models, such as the policy's own confidence, majority votes, or another model's likelihood. When these methods help, it is rarely clear why. We study one simple approach in open-ended instruction following: rewarding a generator for producing responses that a frozen verifier model finds unsurprising, which we call cross-model entropy (CME).\n  This reward is equivalent to on-policy reverse-KL distillation without the entropy term. Changing only the source of the reward therefore places several label-free signals on a common scale. Holding a 0.5B generator, GRPO, and 5K UltraFeedback prompts fixed, we identify three levels of performance. First, a randomly initialized verifier already wins 56% of pairwise comparisons against the untrained model, indicating that some gains come from reinforcement learning pressure alone. Second, signals without external knowledge, including the generator's own entropy and a frozen copy of the generator, reach 58-63%, roughly matching supervised distillation from a 4B teacher trained on five times more data. Third, only a dense, token-level reward from a different and more capable model exceeds this level, reaching 70-76%. This requires aligning tokens across mismatched tokenizers.\n  Across six generators from four model families, the reward benefits pretrained and supervised fine-tuned models but has little effect on instruction-tuned models, which reach only 52-53%. These results suggest that label-free gains should be evaluated against random-signal and self-signal baselines, and that the most useful component of a supposedly label-free reward is often an external teacher.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

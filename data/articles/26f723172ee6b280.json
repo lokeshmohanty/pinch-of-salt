@@ -1,0 +1,14 @@
+{
+  "id": "26f723172ee6b280",
+  "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
+  "link": "https://arxiv.org/abs/2612.17229",
+  "description": "arXiv:2612.17229v1 Announce Type: new \nAbstract: Modern image-editing models produce high-quality results from source images and text prompts, but text alone provides limited control over properties like lighting or pose. Adding such controls typically means training on paired source and edited images, which may not exist or may require expensive, task-specific pipelines. We propose a general framework for adding new control modalities to pre-trained image editing models without paired data. Our key insight is to replace supervision from ground-truth edits with two complementary objectives: a judge that measures whether a generated edit satisfies the target condition, and a distribution-matching regularizer that preserves the pre-trained model's realism. We build our judges on off-the-shelf models (e.g., a pose estimator) and use their predictions to provide differentiable feedback for fine-tuning the editing model. We demonstrate this framework across four distinct control modalities: mask-localized editing, lighting, human pose, and camera viewpoint. On in-the-wild images, our method outperforms task-specific models trained with paired data; applied zero-shot, it performs on par on specialized datasets. A user study confirms that our edits are on par with or preferred over those of task-specific and general-purpose editing baselines.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.GR"
+  ]
+}

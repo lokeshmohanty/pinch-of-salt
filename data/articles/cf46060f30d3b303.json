@@ -1,0 +1,13 @@
+{
+  "id": "cf46060f30d3b303",
+  "title": "Deciding Sets and Exact Tests for Comparing Long-Video Frame Selectors",
+  "link": "https://arxiv.org/abs/2612.15692",
+  "description": "arXiv:2612.15692v1 Announce Type: new \nAbstract: Long-video QA models see a few dozen frames out of thousands, and new frame selectors often lead by only a few accuracy points. Yet comparisons rarely report how many questions produce these gaps or whether they survive rewording. We trace each gap to its deciding set, the questions one selector answers correctly and the other misses. Within a selector family, we derive bounds on accuracy gaps and their item-sampling standard errors from the share of questions whose model answers vary across that family. Across eight selectors with LLaVA-Video-7B at 64 frames, deciding sets contain only 9-21% of questions on LongVideoBench (LVB) and Video-MME long. After Holm correction, no pair of query-aware selectors differs significantly on either benchmark. The only significant gaps occur in three of 28 pairs on LVB, all favouring FOCUS over query-blind baselines. Rewording changes 9-12% of answers even with fixed frames, but item resampling affects rankings more than rewording. On LVB, gaps exceed combined item-and-wording uncertainty for over half the pairs when answers depend on a single video moment, but for none on general questions. For unresolved comparisons, we assess individual selectors using an exact random-frame test against frames drawn from the same parts of the video. On LVB, only FOCUS narrowly passes this test. We recommend that selector papers report deciding-set sizes, paired uncertainty and wording controls.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

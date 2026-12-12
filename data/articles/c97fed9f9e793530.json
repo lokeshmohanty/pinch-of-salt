@@ -1,0 +1,13 @@
+{
+  "id": "c97fed9f9e793530",
+  "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA",
+  "link": "https://arxiv.org/abs/2612.16608",
+  "description": "arXiv:2612.16608v1 Announce Type: new \nAbstract: For multimodal large language models (MLLMs), visual question answering on ultra-high-resolution (UHR) remote sensing images is a challenge not only of resolution but also of how a fixed token budget is allocated, as resizing leaves only a few tokens for tiny evidence and a crop drops the scene around it. A pilot study suggests that the MLLM already knows much of where the evidence lies, yet attention sinks mask this signal, as raw attention peaks in the evidence for only 1.6% of held-out questions against 55.5% for relative attention. Inspired by human perception, which resolves fine detail where the eye fixates while peripheral vision keeps the surrounding scene in view, this work presents an Attention-Guided Geospatial Focusing framework (GeoFocus), which reallocates the token budget toward where the model looks. In GeoFocus, sink-suppressed relative attention divides the question attention by its question-independent default and averages the middle layers into a fixation map of where the model looks. Context-preserving focus warping then gives the fixated regions more of the same budget through a continuous warp that keeps the whole scene in view and its objects in order, and scene-anchored native zoom anchors native detail to its place in this focused view, with confidence arbitrating between their answers. Spending a fixed budget where the model looks, GeoFocus resolves small evidence in fine detail while keeping its geospatial context. Training-free and plug-and-play, GeoFocus achieves leading average accuracy among the compared methods on four UHR remote sensing benchmarks and improves a variety of MLLMs. Code and models will be released at https://github.com/YZCU/GeoFocus.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

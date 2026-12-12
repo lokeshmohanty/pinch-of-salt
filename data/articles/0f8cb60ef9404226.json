@@ -1,0 +1,15 @@
+{
+  "id": "0f8cb60ef9404226",
+  "title": "C$^3$ache: Accelerating World Action Models with Cross Inference Chunk Cache",
+  "link": "https://arxiv.org/abs/2606.08962",
+  "description": "arXiv:2606.08962v2 Announce Type: replace-cross \nAbstract: World Action Models (WAMs) generalize better than standard Vision-Language-Action (VLA) policies to novel motions and environments, because a video-modeling objective lets them learn from abundant unlabeled video rather than scarce labeled robot demonstrations. This generalization is computationally expensive. To complete a task, a WAM runs over multiple inference chunks, and each chunk requires a costly denoising process. Existing acceleration methods reduce this cost by caching and reusing computation within a single chunk's denoising trajectory. Our empirical analysis reveals a substantial source of redundancy they overlook: redundancy across chunks. When a robot executes a smooth behavior, the residuals computed at a given denoising step are strongly correlated from one chunk to the next. We introduce C$^3$ache, a training-free method that caches and reuses these residuals across inference chunks at the same denoising step. Experiments on the LIBERO and RoboTwin 2.0 benchmarks show that C$^3$ache achieves up to a $2.86\\times$ speedup in total wall-clock inference time, with negligible degradation in task success rate. In addition, C$^3$ache transfers across three distinct WAM architectures: Fast-WAM, DreamZero, and StarWAM.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.CV",
+    "cs.RO"
+  ]
+}
