@@ -1,0 +1,13 @@
+{
+  "id": "0e9e3b291f4a622d",
+  "title": "World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation",
+  "link": "https://arxiv.org/abs/2612.24587",
+  "description": "arXiv:2612.24587v1 Announce Type: new \nAbstract: Visual fusion seeks to recover a coherent physical scene from complementary sensors for dependable open-world perception. Existing methods fuse raw observations directly, causing dynamic degradations and multi-frame blackouts to entangle transient sensor faults with scene structure. Because physical scenes evolve under continuous causal dynamics while corruptions fluctuate locally, modeling the underlying world state offers a natural way to decouple reliability from scene representation. From this perspective, we present OmniSpec-World, a visual fusion world model that reframes registered image and video fusion as persistent causal scene estimation. A 2.54B-parameter 3D block-causal world model pairs Continuous Noise-Bridged Diffusion Forcing (CN-BDF) with six-block latent memory, mapping per-sensor reliability into adaptive noise phases to track scene dynamics across videos and stills while predicting missing modalities across blind outages without future frames. Guided by this world state, a modality-asymmetric zero-phase cascade passes clean streams through an exact bypass and restores degraded streams by clearing local interference before global scattering and illumination recovery, followed by signed band-bounded detail readout within source envelopes. Across clean stills, compound corruptions, full-length videos, sensor blackouts, and downstream perception, one unified checkpoint delivers strong fidelity, outage recovery, and semantic utility, while its frozen world encoder with lightweight readouts transfers across multi-focus, multi-exposure, and medical imaging.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ad693ba38d5c0512",
+  "title": "IntervalSup-PB: Reliability-Aware Learning from Coarse Temporal Annotations for Online Colonoscopy Inspection Assessment",
+  "link": "https://arxiv.org/abs/2612.24677",
+  "description": "arXiv:2612.24677v1 Announce Type: new \nAbstract: Colonoscopy withdrawal time is an important quality indicator, yet elapsed time alone does not distinguish effective mucosal inspection from visual degradation and procedural interruptions. Estimating inspection opportunity from clinical videos presents three interconnected challenges: uncertain temporal supervision, heterogeneous visual and temporal evidence, and the accumulation of local prediction errors into procedure-level measurements. We propose IntervalSup-PB, a causal framework that addresses these challenges through reliability-aware interval learning, context-adaptive multi-expert prediction, and prototype-guided bounded decoding. Evaluation on 96 clinical colonoscopy procedures, with auxiliary supervision from 100 InfoColon procedures, showed consistent mean improvements in temporal segmentation, edit, and reason-ranking scores across four temporal architectures. On 24 patient-disjoint test procedures, IntervalSup-PB achieved a segmental F1@50 of 61.13% and a reason mean average precision of 62.3%. The full framework achieved a lower point estimate of inspection-valid-time mean absolute error than IntervalSup-GRU (10.34 versus 13.01 s). Under matched calibration protocols, fused predictions retained lower near-endpoint negative log likelihood in descriptive comparisons. With identical fused inputs, bounded decoding recovered 78 of 134 short events compared with 74 for the reference decoder, while limiting cumulative deviation from the reference trajectory to 1.8 s at every prefix. The incremental decoder benefits remained statistically uncertain. Software replay supported causal assessment at 5 Hz. These findings highlight the importance of annotation-aware learning and explicit cumulative-time constraints for temporal clinical measurement.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

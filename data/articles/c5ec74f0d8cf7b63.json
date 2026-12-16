@@ -1,0 +1,13 @@
+{
+  "id": "c5ec74f0d8cf7b63",
+  "title": "Rate-Constrained Edge Metadata for Sender-Receiver Generative Video Super-Resolution",
+  "link": "https://arxiv.org/abs/2612.23313",
+  "description": "arXiv:2612.23313v1 Announce Type: new \nAbstract: Real-world television and streaming pipelines often deliver compressed HD video to increasingly capable displays, making video super-resolution (VSR) both practically important and fundamentally ambiguous. Many generative VSR methods are formulated as receiver-only reconstruction, requiring the model to infer missing high-frequency structures from degraded pixels alone. We propose MetaVSR, a rate-accounted sender--receiver collaborative framework that transmits compact structural edge metadata as bitrate-constrained side information for generative VSR. MetaVSR builds on a one-step video diffusion transformer and encodes both the low-quality video and transmitted metadata through the native 3D VAE, enabling token-level fusion within the original DiT attention blocks without additional control branches. We further introduce a rate-aware Canny edge metadata selection strategy that allocates metadata bits to structurally challenging regions, and evaluate reconstruction quality under matched total transmission budgets that include both compressed video and metadata. Across five public VSR benchmarks, MetaVSR shows that budgeted sender-side structural metadata can improve reconstruction over the receiver-only DOVE-5B baseline, increasing PSNR by 1.03 dB and SSIM by 0.055 on average while using a smaller 2B backbone. On MetaSPS, our rate--distortion evaluation shows approximately 20\\% rate saving under light-noise degradation and more than 50\\% under heavy-noise degradation compared with a no-metadata generative baseline. These results support bitrate-efficient VSR with Canny edge metadata within the evaluated DOVE/CogVideoX receiver family; the allocation benefit depends on the total budget and degradation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

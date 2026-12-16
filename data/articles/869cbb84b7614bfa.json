@@ -1,0 +1,14 @@
+{
+  "id": "869cbb84b7614bfa",
+  "title": "From Carrot to Soup: Tracing Ingredients Across Long Procedural Videos",
+  "link": "https://arxiv.org/abs/2612.08147",
+  "description": "arXiv:2612.08147v2 Announce Type: replace-cross \nAbstract: Cooking is a long procedure that progressively transforms ingredients. Knowing where an ingredient is and in what state at any moment is essential for procedural understanding and food safety, e.g., determining whether an allergen has ended up in a dish. This requires tracing its presence and state through visual evidence, even when it becomes part of a mixture or loses its recognizable appearance. We formalize ingredient tracing as Video Object Segmentation and Tracing (VOSTRA). Given a long, untrimmed video and a target ingredient (e.g., carrot), a model must segment all regions containing it in every frame and recognize their states, e.g., intact, pieces, mixture or soup. VOSTRA poses two vision challenges: sparse visibility, as the ingredient may be absent from many frames, and insufficient visual cues, as it may become unrecognizable once blended or dissolved. To study VOSTRA, we introduce EPIC-VOSTRA, the first benchmark for this task, re-annotating an existing short-clip segmentation dataset into state-annotated ingredient tracks across 158 full-length videos. We also propose MemTrace, a baseline for state-aware ingredient segmentation in long videos, with two dedicated components, each addressing a vision challenge. State-aware sampling balances target-present and target-absent frames while covering all ingredient states, while state-guided memory retains reliable regions from earlier states to localize the ingredient under appearance changes. Experiments on EPIC-VOSTRA show that existing methods struggle with VOSTRA, while MemTrace achieves better target-present and state-level segmentation. Nevertheless, its absolute performance highlights that VOSTRA remains far from solved. Project page: https://intelligolabs.github.io/epic-vostra.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

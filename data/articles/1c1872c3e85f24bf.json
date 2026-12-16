@@ -1,0 +1,13 @@
+{
+  "id": "1c1872c3e85f24bf",
+  "title": "Whitened-Core Adaptation: Reinvesting Compression Savings as Trainable Capacity",
+  "link": "https://arxiv.org/abs/2605.02829",
+  "description": "arXiv:2605.02829v2 Announce Type: replace \nAbstract: Large-model adaptation typically treats the frozen backbone as a fixed memory cost. Parameter-efficient fine-tuning (PEFT) trains only a small set of added parameters, yet the full backbone still dominates memory during training and deployment. Low-rank compression reduces this memory, but compress-then-adapt pipelines generally select the retained subspace to minimize compression distortion rather than to facilitate downstream fine-tuning. We propose Whitened-Core Adaptation (WCA), in which the compressed representation itself serves as the adapted model, rather than relying on a frozen backbone equipped with external updates. WCA constructs a task-sensitive low-rank subspace using input activations and output gradients, and adapts the core matrix that maps between its retained input and output directions. Depending on the available memory, WCA directly optimizes either the full k $\\times$ k core or a low-rank core update. It thereby reinvests memory released by backbone compression as trainable capacity, while the deployed model remains low rank and adapter-free. Under the memory budget of a dense Llama2-7B backbone with rank-8 LoRA, the best WCA configuration reaches 81.2% average commonsense accuracy while deploying 5.05B parameters, 25.0% fewer than the dense backbone. It also exceeds the strongest evaluated dense PEFT baseline. In separate retention-matched evaluations across language and vision, WCA-full reinvests compression savings in the full retained core and attains higher accuracy than the compress-then-adapt pipelines. These results show that memory released by backbone compression can be reinvested in adaptation while preserving a compact model. The code will be released.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

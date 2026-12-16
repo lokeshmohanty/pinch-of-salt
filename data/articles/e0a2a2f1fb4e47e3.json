@@ -1,0 +1,13 @@
+{
+  "id": "e0a2a2f1fb4e47e3",
+  "title": "Tunable Tool-Call Rates in LLM Agents via Representation Steering",
+  "link": "https://arxiv.org/abs/2608.25198",
+  "description": "arXiv:2608.25198v2 Announce Type: replace \nAbstract: Deciding whether to call a tool is a core competence of an LLM agent, and a costly one to get wrong: needless calls add latency, accrue cost, and may trigger irreversible side effects, while missing calls leave the model confidently wrong on questions it could only answer through tool-calls. Models manage this balance poorly, both over-using and under-using tools. Existing methods rely on post-training, which is expensive, or on prompt engineering, which is sensitive to wording and often fails to reduce tool use. We show that whether an instruction-tuned model calls a tool can be controlled by a single linear direction in its residual stream, extracted for each model without any training from the model's own tool-use preference signal and turned into an inference-time intervention with no prompt change. Adding the direction with strength $\\alpha$ moves the call rate monotonically from near $0\\% $ to over $90\\%$ while keeping calls well-formed within the operating range. The steering works in both directions: dialing it down suppresses calls even in over-calling models that discouraging prompts fail to restrain, and dialing it up induces new calls that favor questions the model answers incorrectly on its own. We also show that the direction generalizes to unseen tools with strength comparable to each tool's own direction and without favoring any specific tool choice. With live tool execution, suppressing needless calls improves task accuracy by up to 13 points on reasoning tasks; the same recipe transfers across a diverse range of models spanning dense, MoE, and multimodal architectures without any training.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

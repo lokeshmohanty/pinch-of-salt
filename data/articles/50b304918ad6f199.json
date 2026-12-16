@@ -1,0 +1,13 @@
+{
+  "id": "50b304918ad6f199",
+  "title": "StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos",
+  "link": "https://arxiv.org/abs/2612.24275",
+  "description": "arXiv:2612.24275v1 Announce Type: new \nAbstract: Reconstructing evolving 3D scenes from egocentric videos remains challenging, as frequent human-object interactions under rapid camera motion not only introduce transient dynamics, but also continuously alter the surrounding environment. Foreground-background decomposition methods tackle unannotated monocular videos by decoupling transient motion into a deformable foreground and assigning persistent geometry to a 3D background, enabling both distractor-free scene reconstruction and coherent dynamic modeling. However, existing decomposition methods assume a single time-invariant background shared across the entire video, overlooking how the 3D scene evolves as objects are rearranged. Because a time-invariant background cannot reconcile conflicting states of an evolving scene across different timestamps, geometry from distinct moments simultaneously lingers in the background, compromising accurate scene reconstruction and foreground-background motion separation. To this end, we propose StepGauss, which reconstructs evolving 3D scenes within a unified foreground-background decomposition framework by modeling a temporally fine-grained 3D background. Building on the observation that human interactions transition an evolving environment between discrete static states, StepGauss pairs a camera-frame deformable foreground with a temporally fine-grained background that captures each static state. Each background Gaussian retains time-independent geometry and color to maintain multi-view consistency, modulating only its opacity across globally shared adaptive step boundaries. Extensive experiments on egocentric videos from HOI4D and EPIC-KITCHENS demonstrate that StepGauss outperforms state-of-the-art methods in held-out scene reconstruction, temporally fine-grained background fidelity, and foreground-background decomposition.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

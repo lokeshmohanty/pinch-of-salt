@@ -1,0 +1,14 @@
+{
+  "id": "373e62446cc19719",
+  "title": "Coefficient-Specific Communication Trees for Consensus ADMM in Decentralized Imaging",
+  "link": "https://arxiv.org/abs/2612.24824",
+  "description": "arXiv:2612.24824v1 Announce Type: new \nAbstract: In distributed aperture imaging, spatially separated sensors observe a shared scene \\(x\\in\\C^n\\) through linear measurements \\(y_i=P_iFG_ix+\\eta_i\\) combining spatial frequency sampling \\(P_i\\) and spatial sensitivity gains \\(G_i\\), and collaborate via neighbor-only consensus ADMM while keeping raw measurements local. Conventional implementations exchange all image coefficients over one shared spanning tree, forcing coefficients measured by sensors near omitted physical links to traverse multi-hop detours. Assigning a separate shortest-path tree to each coefficient eliminates these detours without increasing the per-iteration payload of \\(4n(N-1)\\) real scalars. When the reconstruction decouples across scalar coefficients and each coefficient is measured by a single sensor, we derive the exact node-wise error trajectory of over-relaxed ADMM on trees under a subtree-curvature penalty rule, proving that shortest-path trees with Peaceman--Rachford relaxation (\\(\\omega=2\\)) attain the exact minimum scalar communication budget over all supports, penalties, and relaxations. For overlapping and coupled sensing operators, we construct coefficient-specific trees in polynomial time from local sensing profiles while retaining exact operators in node updates. Across 300 simulated distributed-radar configurations, the proposed trees reduce scalar communication by approximately \\(50\\%\\) on average against tuned scalar-penalty common graphs and outperform common graphs with per-edge, per-coefficient optimized penalties in 85 percent of comparisons.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "math.OC"
+  ]
+}
