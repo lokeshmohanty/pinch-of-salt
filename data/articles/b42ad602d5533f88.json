@@ -1,0 +1,15 @@
+{
+  "id": "b42ad602d5533f88",
+  "title": "S-SURE: Recovering Multiple Forgotten Samples from Noisy Machine Unlearning",
+  "link": "https://arxiv.org/abs/2612.20490",
+  "description": "arXiv:2612.20490v2 Announce Type: replace-cross \nAbstract: Machine unlearning supports the right to be forgotten by removing the influence of sensitive training data from a deployed model upon request. However, adversaries can exploit unlearning artifacts, including checkpoint updates in approximate unlearning and aggregated gradient-derived signals in an exact-oracle setting, to reconstruct forgotten data. Existing unlearning inversion attacks struggle with batched deletions because per-sample contributions are aggregated, while approximation error and representation drift further degrade recovery. We propose S-SURE, an unlearning inversion attack that formulates multi-sample recovery as a noisy Blind Source Separation problem. S-SURE applies ICA to separate per-sample feature contributions and uses a Frobenius regularizer on the effective unmixing operator to empirically stabilize optimization, as reflected in more consistent downstream reconstruction in both the evaluated approximate-checkpoint and exact-oracle regimes. Across the CIFAR10, CIFAR100, and STL10 benchmark datasets, with FC, ConvNet, and ResNet18 architectures, S-SURE enables source-wise recovery for deletion batch sizes up to 32, although pixel fidelity is limited for ConvNet and ResNet18. It achieves average relative PSNR improvements over the strongest baseline of 77.6%, 33.3%, and 14.7% for FC, ConvNet, and ResNet18 under the exact-oracle regime, and 75.3%, 23.5%, and 10.0%, respectively, under approximate unlearning. Frobenius regularization yields an absolute PSNR gain of up to 6.72 dB in our experiments.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.CR",
+    "cs.CV"
+  ]
+}

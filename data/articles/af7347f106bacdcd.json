@@ -1,0 +1,13 @@
+{
+  "id": "af7347f106bacdcd",
+  "title": "Beyond the Edited Patches: Cross-Token Recovery after Gradient-Selected Edits in Two Vision Transformers",
+  "link": "https://arxiv.org/abs/2612.29129",
+  "description": "arXiv:2612.29129v1 Announce Type: new \nAbstract: How much of the classification margin lost to local edits can the class token recover from unedited patches? I deleted mid-layer neuron contributions at 16 patches in a supervised ViT-B/16 and a zero-shot CLIP ViT-B/16. Selection used clean gradients that credit indirect paths through other patches. In an exploratory analysis of 200 ImageNet images, these edits reduced the mean classification margin by 0.47 and 0.88 logits, respectively. Holding class-token attention at its post-deletion weights in the last five blocks, I restored clean values from the 180 unedited patches alone. This recovered 49.9% of the loss in ViT and 28.4% in CLIP. Nearly all of this recovery persisted when patches received clean class-token feedback. Patches with large attention-weighted value changes tended to lie near the edited sites. Equating update lengths reduced the advantage of edited sites over attention-matched controls. For updates from edited positions, the final multilayer perceptron made a positive first-order correction to the classifier's readout on 194 of 200 images in ViT and 107 in CLIP. Thus, both models recovered margin away from the edits, but the last step raised the predicted margin more consistently in the supervised model.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

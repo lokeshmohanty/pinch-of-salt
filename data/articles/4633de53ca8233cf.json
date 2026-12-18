@@ -1,0 +1,13 @@
+{
+  "id": "4633de53ca8233cf",
+  "title": "Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation",
+  "link": "https://arxiv.org/abs/2612.29075",
+  "description": "arXiv:2612.29075v1 Announce Type: new \nAbstract: The Segment Anything Model (SAM) has demonstrated strong zero-shot promptable segmentation, but remains vulnerable to white-box adversarial perturbations. Full-model adversarial training is computationally expensive and may degrade the general representation that makes SAM broadly useful. Low-rank adaptation offers a parameter-efficient alternative, yet conventional LoRA assigns the same rank to every adapted layer and ignores the non-uniform vulnerability of SAM's image encoder. We propose \\textbf{Robuster SAM}, a parameter-efficient defense that allocates LoRA capacity according to the adversarial sensitivity of different encoder pathways. Given adversarial examples, we estimate each pathway's contribution to the segmentation loss through the interaction between its activation and loss gradient. Pathways with higher contribution receive larger LoRA ranks, while the remaining pathways use smaller ranks. The original SAM is kept frozen, and only the resulting mixed-rank adapters are optimized through adversarial training. Experiments across three segmentation datasets and multiple adaptive attacks show that Robuster SAM improves white-box robustness while maintaining a favorable trainable-parameter budget. Evaluation on 14 clean zero-shot benchmarks {indicates competitive clean box-prompt segmentation performance}. Comparisons with uniform-rank LoRA and controlled pathway ablations validate that the identified vulnerability hierarchy provides an effective basis for allocating robust adaptation capacity. The code is available on https://github.com/qsong2001/robuter-sam.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

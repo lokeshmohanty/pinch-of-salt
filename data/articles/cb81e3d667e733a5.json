@@ -1,0 +1,13 @@
+{
+  "id": "cb81e3d667e733a5",
+  "title": "Variational Neural Networks: A Unified Framework to Turn Variational Models into Deep Neural Networks",
+  "link": "https://arxiv.org/abs/2612.28323",
+  "description": "arXiv:2612.28323v1 Announce Type: new \nAbstract: We propose VNNs (Variational Neural Networks), a principled framework for converting variational models into deep neural network architectures. Starting from a variational formulation with a data-fidelity term, regularizer, and feasibility constraint, we associate it with a gradient-flow-style optimal control problem augmented with learnable linear control variables and, optionally, data-adaptive parameters in any term of the model. We then derive an operator-splitting algorithm to solve the resulting controlled gradient flow. A central contribution is the regularizer-induced activation principle: after time-discretization by operator splitting, each nonlinear substep's activation is not a free choice but is fully determined by the nonlinear model gradient (typically from the regularizer and constraint), while linear layers encode the linear gradient and learnable controls. This principle establishes an explicit and interpretable correspondence between variational models and deep neural network design, and recovers several existing interpretable networks as special instances of VNNs. The framework is general and modular: different variational models, splitting strategies, and spatial discretizations yield distinct but mathematically interpretable architectures from the same underlying continuous formulation. To demonstrate its flexibility, we instantiate VNNs for image denoising under three regularization schemes, including total variation, nonlocal total variation, and cosine-transform-based regularization, each yielding a distinct network where the activation is a small, structured optimization subroutine. Numerical experiments show that VNNs are competitive with, and often outperform, representative state-of-the-art networks.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

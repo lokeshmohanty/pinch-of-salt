@@ -1,0 +1,13 @@
+{
+  "id": "0f525672fc51aba0",
+  "title": "Reinforcement Learning with Decision Models",
+  "link": "https://arxiv.org/abs/2611.27068",
+  "description": "arXiv:2611.27068v4 Announce Type: replace \nAbstract: Reinforcement learning (RL) from verifiable outcomes gives a language agent one reward per episode: every step is credited alike, and nothing about the task is learned when all rollouts fail. The last mile, step-level credit, usually requires step labels, a learned critic, costly LLM judges or hand-written rules. We propose reinforcement learning with decision models (RLDM): as RLHF, RLAIF and RL with verifiable rewards take the reward from human feedback, AI feedback and outcome checkers, it takes process-level rewards from a general-purpose decision model -- one answering yes/no questions with probabilities -- used zero-shot: no step labels, no fine-tuning, no separately trained critic or process reward model (PRM). RLDM asks one question per step and adds the standardised answers to the advantage, so it works with any advantage estimator; one model, with one question text per environment, serves household tasks, web shopping and multiple RL methods. With Qwen2.5-1.5B it lifts GRPO by over twenty points on ALFWorld and over ten on WebShop, overtakes GiGPO on ALFWorld and learns in far fewer iterations; it also improves GiGPO and GraphGPO on both benchmarks and reaches the highest success of our comparison, ahead of critic-based PPO and of state-of-the-art GiGPO, HGPO and GraphGPO. Its scores locate useful steps in failed rollouts, and trained agents drop idle actions and explore instead of circling. With decision models, step credit need not be learned: it can be asked for.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

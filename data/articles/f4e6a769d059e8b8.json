@@ -1,0 +1,14 @@
+{
+  "id": "f4e6a769d059e8b8",
+  "title": "Multi-Class Fault Diagnosis of Hydraulic Rock Drills",
+  "link": "https://arxiv.org/abs/2612.28137",
+  "description": "arXiv:2612.28137v1 Announce Type: cross \nAbstract: This report presents a fault diagnosis system for hydraulic rock drills, addressing the 11-class classification task on the PHM 2022 Conference Data Challenge. A gradient-boosted tree classifier using only the 30 most informative hand-crafted features achieves a mean leave-one-individual-out accuracy of 96.78%. To mitigate the domain shift between machines, we add two lightweight stages: a reference-based calibration that aligns each test machine's healthy baseline using the 20 healthy reference cycles provided by the benchmark, and two pair-specific MMD-regularized classifiers targeting the dominant F6/F7 and NF/F4 confusion pairs. These stages raise the accuracy to 99.02% and reduce errors associated with the four dominant misclassification directions by 82%. With Optuna-tuned base hyper-parameters the full system reaches 99.17%. Beyond average accuracy, the proposed approach reduces cross-machine variability from 1.50 to 0.58 percentage points and improves the worst-performing machine from 94.28% to 99.03%. These results demonstrate that compact feature engineering, lightweight distribution adaptation, and targeted specialist classifiers can provide accurate, stable, and interpretable cross-machine fault diagnosis without requiring a complex deep neural architecture.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.CV"
+  ]
+}
