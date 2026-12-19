@@ -1,0 +1,14 @@
+{
+  "id": "160816d7fa71f338",
+  "title": "DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation",
+  "link": "https://arxiv.org/abs/2612.09639",
+  "description": "arXiv:2612.09639v2 Announce Type: replace-cross \nAbstract: Event cameras capture fast robot contact at microsecond speed without the motion blur of frame cameras. Yet event counts depend just as much on camera sensitivity as on object speed: changing room light, surface glare, or the camera contrast threshold C turns the exact same robot push into either a faint outline or a dense cloud of events. Existing event world models break in two opposite ways. Models that predict raw event counts from one hidden state mistake camera changes for faster or slower motion, drifting on unseen thresholds and misjudging actions, while models that drop reconstruction altogether collapse toward constant predictions. We introduce EventManip, a manipulation dataset pairing five thresholds on the same robot motions at 100 and 1600 Hz alongside same-history action forks, and the Disentangled Event World Model (DEWM). DEWM scales counts using only pixels that actually fire, trains on paired thresholds by swapping camera factors during count decoding so the motion state stops carrying camera settings, and predicts future steps without the camera factor by splitting travel distance from direction. Across synthetic manipulation benchmarks, real Prophesee Gen3 (EVIMO2) recordings, and closed-loop ManiSkill3 pushing, DEWM cuts unseen-threshold drift by 2.3-3.4x (to 0.29 cm on held-out 100 Hz tests), lowers action-branch trajectory error to 8.15 cm with 0.22 cm threshold shift, cuts event-thinning and noise drift on real EVIMO2 streams to 1.31-1.67 cm (0.3% latent shift), and reduces closed-loop MPC cross-threshold drift by 23%-27% against baselines (92.2% success). Our project page can be found here: https://fateaxs.github.io/DEWM/.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

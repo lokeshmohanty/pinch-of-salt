@@ -1,0 +1,13 @@
+{
+  "id": "86d8df4a6ccf7025",
+  "title": "DuoRAE: Bridging Semantics and Reconstruction for Image Generation",
+  "link": "https://arxiv.org/abs/2612.09643",
+  "description": "arXiv:2612.09643v2 Announce Type: replace \nAbstract: Representation autoencoders (RAEs) train generators in the feature space of frozen pretrained encoders, but semantic features may not retain the fine-grained details needed for faithful reconstruction. Most prior methods draw these details from intermediate layers of the same encoder, whose pretraining objective does not involve pixel reconstruction. We introduce DuoRAE, which supplements frozen DINOv3 features with features from a frozen MAE encoder pretrained to reconstruct masked pixels. To address the generation degradation caused by directly fusing MAE features, Residual-Capped Fusion (RCF) retrieves them through cross-attention and bounds the resulting update relative to the DINOv3 features, and Relation Matching (RM) aligns the fused latent with their coarse spatial relations. The fused latent keeps the shape of the DINOv3 features, so the generator architecture is unchanged. On ImageNet-256, DuoRAE reduces rFID from 0.299 to 0.168 relative to RAEv2 and improves guided gFID from 1.060 to 1.012. For text-to-image generation, it improves GenEval, DPG-Bench, and GenAI-Bench over RAEv2 before and after supervised fine-tuning, raising post-fine-tuning GenEval from 84.86 to 88.68.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

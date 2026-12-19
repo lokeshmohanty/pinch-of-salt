@@ -1,0 +1,13 @@
+{
+  "id": "52977465259945ed",
+  "title": "Control-Aware Tokenization for Video World Models of Physical Interaction",
+  "link": "https://arxiv.org/abs/2612.28335",
+  "description": "arXiv:2612.28335v1 Announce Type: new \nAbstract: Latent video world models typically rely on a frozen image autoencoder pretrained solely for per-frame pixel reconstruction. Yet a latent space optimized to compress static appearance does not automatically make future states easy to forecast under control inputs. We introduce Control-Aware Tokenization (CAT), a dynamics-aware tokenizer adaptation recipe tailored to each subcategory of physical dynamics. Before training the world model, CAT fine-tunes the autoencoder with an action-conditioned latent prediction loss (backpropagating into the encoder through both input and target frames) alongside SIGReg regularization, then refits the decoder with the encoder frozen to restore sharpness. Under a controlled protocol that fixes the causal diffusion transformer, dataset, and compute budget, whitens every adapted latent space via channel-wise ZCA, and gives a reconstruction-only control matching decoder refinement, reconstruction fidelity and rollout predictability decouple across five ACWM-Phys regimes. Domain adaptation alone drives the largest jump over a frozen SD-VAE and is the necessary baseline. Over this budget-matched control, CAT consistently improves rollouts on articulated arm, deformable cloth, and rope pushing while matching it on passive fluid and granular scenes, despite reconstructing static frames less accurately. Finally, we show that predictive training aligns latent speed with visual motion and straightens latent trajectories, and we identify a temporal motion-collapse failure mode on rigid scenes with a simple diagnostic and mitigation. Project website in https://xavihart.github.io/CAT/.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

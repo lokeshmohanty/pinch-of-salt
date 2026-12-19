@@ -1,0 +1,13 @@
+{
+  "id": "1acc2b2732812c7b",
+  "title": "AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming",
+  "link": "https://arxiv.org/abs/2612.21586",
+  "description": "arXiv:2612.21586v2 Announce Type: replace \nAbstract: Weight-space programming enables large language models (LLMs) to write the weights of neural control policies directly from task specifications. However, one-shot synthesis leaves open how to refine a shared policy from experience, as weight edits that improve one task can impair performance on others. To address this challenge, we propose AstraForge, a gradient-free framework that combines Specification-Driven Weight Construction with Behavior-Guided Iterative Weight Repair. Specifically, the LLM first constructs a compact shared policy from task descriptions and environment code without observing any rollouts. Then in each repair round, it examines one episode per task and tests how candidate weight edits change the policy's outputs on recorded observations. We retain an edit only if it raises the mean score across tasks on a fixed set of initial conditions. Finally, the policy acts without the LLM. In the experiments, our method raises the mean capped human-normalized score from 12.08% to 54.22% on held-out resets on Atari10. While the strongest baseline achieves 17.01% with the same settings. Across ten robotic manipulation tasks in Continual World (CW10), our method achieves 94.13% mean success with a single action head and no task identifiers.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-17T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

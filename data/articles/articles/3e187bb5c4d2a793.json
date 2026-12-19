@@ -1,0 +1,14 @@
+{
+  "id": "3e187bb5c4d2a793",
+  "title": "AdaGRPO: A Capability-Aware Adaptive Enhancement for Flow-based GRPO",
+  "link": "https://arxiv.org/abs/2606.06828",
+  "description": "arXiv:2606.06828v2 Announce Type: replace \nAbstract: Group Relative Policy Optimization (GRPO) has demonstrated remarkable success in aligning text-to-image (T2I) flow models with human preferences. However, we have identified that the learning loop of current flow-based GRPO is fundamentally decoupled from model's current capability, suffering from critical blind spots at both prompt selection and advantage estimation: (i) existing methods usually sample prompts randomly, overlooking the substantial impact of data selection on reinforcement learning (RL) efficacy, which serves as a key factor in GRPO for language models; and (ii) they evaluate sample quality solely relying on intra-group statistics, lacking a global perspective to reliably assess policy progress. To address these issues, we propose Adaptive GRPO (AdaGRPO), a novel capability-aware RL algorithm tailored for flow models. Specifically, AdaGRPO consists of two principal components: (i) Online Curriculum Filtering Strategy dynamically tracks the model's proficiency and adaptively selects prompts that best match its current learning boundary; (ii) Cross-Level Advantage Fusion synergistically integrates fine-grained intra-group advantages with global advantages, providing a comprehensive and globally calibrated sample-level evaluation. As a lightweight, plug-and-play module, AdaGRPO can be seamlessly integrated with existing frameworks such as Flow-GRPO, DanceGRPO, and Flow-CPS. Extensive experiments demonstrate that AdaGRPO consistently drives performance gains while significantly stabilizing GRPO training for flow models.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ]
+}

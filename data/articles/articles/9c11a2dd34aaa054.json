@@ -1,0 +1,13 @@
+{
+  "id": "9c11a2dd34aaa054",
+  "title": "PreFeR: Preservation-aware Feature Refinement for Partially Relevant Video Retrieval",
+  "link": "https://arxiv.org/abs/2612.06996",
+  "description": "arXiv:2612.06996v1 Announce Type: new \nAbstract: Partially relevant video retrieval (PRVR) aims to retrieve untrimmed videos that contain a moment matching a text query. Existing methods built on CLIP frame features face a granularity mismatch: CLIP aligns one image with one caption, whereas a PRVR query describes a moment that unfolds across frames. However, conventional temporal modeling matches queries solely against adapted features, causing video-level supervision to distort original frame-level semantics and weaken cross-domain generalization versus frozen CLIP. To bridge this mismatch, we propose PreFeR, which injects temporal context into pretrained frame features while retaining them for final similarity scoring. Specifically, a detail-preserving branch refines frame features with local temporal context via a bounded residual update to align with token-pooled content queries. Meanwhile, complementary temporal branches learn residual updates at frame and clip scales for sentence-level query matching. We further introduce a balanced contrastive objective to decouple multiple positive queries and equalize negative video weights. Experiments on four benchmarks demonstrate competitive in-domain retrieval performance and strong cross-domain transfer, with substantial gains over baseline methods in limited-data settings.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2caa4e973268a5b3",
+  "title": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+  "link": "https://arxiv.org/abs/2612.28907",
+  "description": "arXiv:2612.28907v1 Announce Type: new \nAbstract: Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a budget for each input while keeping the compressor and task model frozen. We define harm as a drop in task utility beyond a specified tolerance relative to full-context inference. DiffContext uses offline task feedback to estimate harm and token cost across budgets and construct candidate policies. It then tests the policies in a fixed order on independent calibration data, reverting to full context if none passes. When calibration inputs are sampled i.i.d. from the deployment distribution, this procedure provides a finite-sample guarantee on the population harm rate. At deployment, each input requires at most one compressor call and one task-model call. Across twelve configurations spanning three datasets and five compressors, mean task-model token savings on the original budget grid increase from 3.61% for certified fixed budgets to 12.14% for DiffContext under the same 10% limit on the harm rate.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ]
+}

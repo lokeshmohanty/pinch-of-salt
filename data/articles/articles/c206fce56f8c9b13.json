@@ -1,0 +1,15 @@
+{
+  "id": "c206fce56f8c9b13",
+  "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+  "link": "https://arxiv.org/abs/2612.15958",
+  "description": "arXiv:2612.15958v1 Announce Type: new \nAbstract: Video is the most direct record of human activity, but cameras are often unwelcome in private spaces. We ask whether wearable sensors can produce video of a person in their own room with no camera at run time. Existing wearable methods either drift or cannot place the person in the room. We present AnchorPoser, which reads six body-worn tags, each recording inertial (IMU) motion and distances to fixed ultra-wideband (UWB) anchors. A physics-grounded denoiser keeps the sensor physics and corrects each tag's readings with a predicted uncertainty, and a per-tag tracker combines the corrected distances with the IMU's motion. A recurrent network then predicts the full-body pose and places the body around the waist tag's track, and the pose drives a 3D Gaussian avatar in a scan of the room. We collect W2V, a dataset of 264 sessions (1.6 h) from 13 subjects with wearable sensors, RGB-D video and a 3D scan of the room. AnchorPoser places the body 7.6 cm from the reference on W2V, against 11.6 cm for the best baseline, and processes each 30 Hz tick in 27.5 ms. It has the lowest placement and body-floor contact error on W2V and three public datasets with simulated anchors, and the lowest pose error in most cases. Its avatar matches the person in the real camera as closely as a render of the reference does. As the avatar shows none of the wearer's appearance, such video could support home rehabilitation and elder care.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.GR",
+    "cs.HC"
+  ]
+}

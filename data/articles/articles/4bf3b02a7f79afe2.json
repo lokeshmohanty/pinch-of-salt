@@ -1,0 +1,13 @@
+{
+  "id": "4bf3b02a7f79afe2",
+  "title": "OmniSG: Omni-modal Scene Graph Parser",
+  "link": "https://arxiv.org/abs/2612.16466",
+  "description": "arXiv:2612.16466v1 Announce Type: new \nAbstract: Scene graphs represent a scene as object instances and their relations. Existing parsers are trained for a single modality on a fixed vocabulary, and asking a vision-language model (VLM) to generate a scene graph directly yields few objects, without grounded and persistent instances. We present OmniSG, a training-free parser that produces grounded, open-vocabulary scene graphs for images, videos, and 3D scenes, and also accepts text and RGB-D input. In its Node-First parsing, a VLM discovers the objects, a segmentation model grounds them as instances, and the VLM then judges relations pair by pair; videos and 3D scenes reuse this image core and link instances across frames and views. Because neither recall against fixed-vocabulary annotations nor image-text similarity can assess open-vocabulary outputs, humans judge every predicted object and relation. On VG150 images, PVSG videos, and 3DSSG and ScanNet++ scenes, OmniSG finds the most correct end-to-end triples in all three modalities, about 1.8 times as many as triple-first generation on images and 6.4 times as many as direct generation on videos, at the cost of lower relation precision. The project page: https://github.com/scene-graph/OmniSG.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

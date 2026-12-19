@@ -1,0 +1,14 @@
+{
+  "id": "2133b1e8e0cd82fa",
+  "title": "WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation",
+  "link": "https://arxiv.org/abs/2608.09298",
+  "description": "arXiv:2608.09298v2 Announce Type: replace-cross \nAbstract: When can a generative video model replace a physics simulator? We set out to investigate which simulator capabilities action-conditioned world models (ACWMs) preserve, under which conditions, and whether errors matter downstream. Drawing on operational validation, we formalize the Observable Simulator Contract (linking controls to robot motion and environmental responses) and probe it through five controlled suites of interventions on six ACWMs and three platforms (RoboTwin, ManiSkill, LIBERO). We find that simulator fidelity is local, carrying over only weakly from robot motion to the environment's response, from task-typical controls to other executable ones, and from one repaired capability to the next. For interaction response, faithful arm motion fails to ensure faithful object dynamics. Models move objects without supported contact under grasp-like trajectories, yet dampen motion during genuine contact. For action realization, models are miscalibrated to control changes and degrade under trajectory-task mismatch and human-teleoperated controls. In one case, two models' outcome transitions require 7.5 and 35.6 times the reference magnitude. Targeted augmentations at fixed training-set size act as narrow fixes. Gains concentrate on the targeted capability, except for control calibration, and no other capability degrades. Downstream, policies trained on synthetic ACWM data reach 76-83% standard success but diverge to 14-51% out of distribution. Interactive rollout comparisons, evaluation code, and sample data are available at https://evophys.com/WorldSimProbe/.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.AI"
+  ]
+}

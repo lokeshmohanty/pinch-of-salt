@@ -1,0 +1,16 @@
+{
+  "id": "7b9dd6406f6c7123",
+  "title": "DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection",
+  "link": "https://arxiv.org/abs/2612.15572",
+  "description": "arXiv:2612.15572v1 Announce Type: cross \nAbstract: Differentiating Alzheimer's disease (AD) from frontotemporal dementia (FTD) is a clinical priority because their long-term prognoses and pharmacological interventions differ, yet their early cognitive and electrophysiological signatures overlap. Electroencephalography (EEG) is a non-invasive, low-cost modality well suited to support differential screening, but most deep architectures for EEG either operate in the temporal or the spectral domain, not both. We propose the Dual-Stream Time-Frequency Transformer (DSTFT), a compact architecture that processes raw EEG and its logarithmic magnitude spectrum through two parallel convolutional branches, fuses the resulting features with a learned multiplicative gating mechanism, and refines the joint representation with a two-layer pre-norm Transformer encoder. Training-time band-specific spectral noise injection perturbs FFT-bin-fraction-defined partitions of the EEG spectrum with magnitudes scaled by cumulative-FFT-bin fraction, encouraging representations that are invariant to plausible spectral variation. We evaluate DSTFT against EEGNet, ShallowFBCSPNet, and EEGConformer under strict subject-independent 5-fold cross-validation on the public ADFTD dataset across four binary classification tasks. DSTFT, with 9,762 parameters, attains the highest accuracy on the two clinically most demanding tasks: AD vs FTD (59.68 +- 4.82%) and Dementia vs Control screening (73.32 +- 4.96%), while being 3 to 9 times smaller than the CNN and Transformer baselines, respectively.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.SP",
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+  ]
+}

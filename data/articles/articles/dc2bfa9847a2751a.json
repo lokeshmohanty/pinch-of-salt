@@ -1,0 +1,14 @@
+{
+  "id": "dc2bfa9847a2751a",
+  "title": "Cross-Resolution Attention Network for High-Resolution PM2.5 Prediction",
+  "link": "https://arxiv.org/abs/2603.11725",
+  "description": "arXiv:2603.11725v2 Announce Type: replace \nAbstract: Predicting daily fine particulate matter (PM2.5) at 1 km resolution across an entire continent is difficult to scale because a single European grid contains 29 million pixels, making dense self-attention intractable. We introduce CRAN-PM, a dual-branch Vision Transformer built around an asymmetric fine-queries-coarse cross-resolution attention bridge. A global encoder runs once per day on 25 km meteorological and chemical fields to produce a shared continental key-value context, while independent local encoders extract 1 km tile queries that attend to that global representation. Because attention cost grows linearly with the number of local tiles rather than quadratically with continental pixel count, the model generates a full 29-million-pixel forecast in 1.4 to 2.0 s on a single AMD MI250X GPU while preserving native 1 km spatial detail. Within the bridge, a directional wind-alignment bias acts as an exact exponential reweighting of learned attention scores without altering the encoder backbone. In controlled fusion ablations, fine-queries-coarse cross-attention consistently improves over non-attentive fusion, concatenated self-attention, and coarse-queries-fine attention. Evaluated across 362 European test days in 2022 and 2,971 stations, CRAN-PM lowers 1 km grid RMSE by 4.7% at T+1 and 10.7% at T+3 versus the best single-scale baseline, and cuts complex-terrain station bias by 36% below TopoFlow and 14% below Earthformer.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ]
+}

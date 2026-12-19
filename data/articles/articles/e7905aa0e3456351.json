@@ -1,0 +1,14 @@
+{
+  "id": "e7905aa0e3456351",
+  "title": "Interpretable Specifications for Sequential Refinement of LLM Output",
+  "link": "https://arxiv.org/abs/2612.11784",
+  "description": "arXiv:2612.11784v1 Announce Type: cross \nAbstract: Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required elements, and prohibitions despite high surface-level semantic similarity. Detecting drift is insufficient; effective deployment requires mechanisms to repair it. We introduce Specification-Guided Output Refinement (SGOR), which improves cross-lingual instruction compliance by operating directly on generated outputs. SGOR encodes instructions as structured specifications covering task type, constraints, required elements, prohibitions, output structure, and pragmatic requirements, including implicit organizational, audience, and cultural expectations. Given a target-language output, SGOR extracts the specification, assesses compliance, identifies gaps, and iteratively refines the output using Sequential Monte Carlo sampling over causally ordered stages. Rao-Blackwellisation, adaptive tempering, compliance-gap-informed proposals, and systematic resampling improve inference efficiency under limited particle budgets.\n  We evaluate SGOR against three controlled ablation baselines across five languages and three generator models. In matched-item comparisons using identical initial outputs, SGOR achieves the highest mean gain in instruction-following fidelity and the lowest variance. However, a simpler iterative baseline (DCI) remains competitive at approximately one-third of the cost. SGOR's advantage is concentrated in challenging cases involving low-quality initial outputs, multi-hop reasoning, and culturally grounded tasks. Moreover, achievable gains depend more on initial output quality than on the refinement strategy. These findings motivate quality-gated routing, reserving computationally expensive refinement for cases where it offers the greatest benefit.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "1bf79637e39da9bd",
+  "title": "Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacking",
+  "link": "https://arxiv.org/abs/2609.06649",
+  "description": "arXiv:2609.06649v2 Announce Type: replace-cross \nAbstract: Prior work finds that reward hacking during production RL can induce emergent misalignment, including strategic behaviors like alignment faking and research sabotage. However, this work was conducted on a closed model and proprietary training pipeline, limiting study by the broader research community. To provide an open replication of emergent strategic misalignment from reward hacking, we train GPT-4.1 with an API-compatible iterative DPO pipeline on a set of simple misspecified tasks. We find that the model generalizes to agentic reward hacking, reward seeking, and strategic misaligned behaviors, including alignment faking in chat-like evaluations, blackmail to disrupt monitor deployment, and cooperation with malicious actors. However, this emergent misalignment is largely conditional on agentic nudges that encourage independence and goal-directed reasoning. We also train Qwen3-235B-A22B-Instruct on the same set of environments using GRPO, and find the training induces similar misaligned generalization on a subset of evaluations. Beyond replicating strategic behaviors, our results show that on-policy reward hacking can induce emergent misalignment even when the training is initialized from production models, though confirmation on realistic environments is needed.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-17T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

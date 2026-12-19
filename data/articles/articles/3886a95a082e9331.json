@@ -1,0 +1,13 @@
+{
+  "id": "3886a95a082e9331",
+  "title": "Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images",
+  "link": "https://arxiv.org/abs/2612.24041",
+  "description": "arXiv:2612.24041v1 Announce Type: new \nAbstract: Feature Pyramid Networks (FPNs) are widely used for multi-scale oriented object detection in remote sensing images. In the top-down pathway of FPN, deep semantic features are upsampled and fused with shallow features. This design propagates semantic information, but fine object-boundary cues in deep features can be weakened after repeated downsampling. Shallow features retain rich high-frequency boundary details, yet simply injecting them into the pyramid is not reliable in complex aerial scenes. The main difficulty lies in two aspects: object-boundary details from shallow features can be spatially misaligned with deep semantic responses, and background edges or textures can produce strong high-frequency responses that interfere with object localization. To address these problems, we propose Frequency-Aware Spatial Alignment (FASA), which serves as a plug-in enhancement for FPN. FASA first extracts shallow high-frequency details and uses Deformable Wavelet Alignment to align them under deep semantic guidance. It then applies Semantic Gating to suppress background high-frequency responses without object-level support. Finally, Wavelet-Guided Feature Reconstruction generates enhanced pyramid features from the aligned and filtered high-frequency components. Experiments on DOTA-v1.0, DOTA-v1.5, DIOR-R, and HRSC2016 show that our FASA can consistently improve representative detectors under different settings, validating the efficacy of our approach. The code is made publicly available at https://github.com/gcy0423/FASA",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

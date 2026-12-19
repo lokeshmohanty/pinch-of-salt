@@ -1,0 +1,13 @@
+{
+  "id": "05b1a845b787d29b",
+  "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
+  "link": "https://arxiv.org/abs/2612.02014",
+  "description": "arXiv:2612.02014v2 Announce Type: replace \nAbstract: Adaptation of reasoning models is dominated by data-driven post-training: parameter reweighting tunes existing values and harness adaptation tunes the surrounding scaffold, but neither changes what the model computes. We propose Architectural Post-Training (APT), whose primary free variable is the architecture rather than the data: APT rewires the pretrained graph in place, freezes the backbone, and trains only inserted modules, preserving pretrained knowledge and behavioral conventions at orders of magnitude less data and compute than training a new architecture from scratch. We validate it on two model families usually trained from scratch. Attaching a decision head turns a long-context reasoning model into an instant decision model emitting explicit probabilities over a small action set in one step, replacing verbose chain-of-thought with committed decisions. Splitting the Transformer into three stages and iterating a frozen middle core turns it into a looped reasoner, trading explicit reasoning tokens for latent computation. Each conversion runs in two stages - a free-train stage that builds a zero-training operator on the rewired graph, and a train stage that optimizes only the inserted modules - and the measurements distill into six design rules. We separate work circulating under the \"System One\" and \"Recursive Language Model\" labels, formulate APT as constrained adaptation of new modules, specify evaluation on a public leaderboard and SWE-bench Verified in wall-clock time and token consumption, and provide a reference implementation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

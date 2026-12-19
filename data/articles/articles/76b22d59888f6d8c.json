@@ -1,0 +1,16 @@
+{
+  "id": "76b22d59888f6d8c",
+  "title": "Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models",
+  "link": "https://arxiv.org/abs/2612.11920",
+  "description": "arXiv:2612.11920v1 Announce Type: new \nAbstract: Diffusion language models are emerging as a compelling alternative to autoregressive models, and their multimodal variants now address visual understanding and image generation. At inference time, however, each denoising step works in isolation, discarding the continuous representations it has just computed. Existing remedies either learn a channel across steps on text-only models, or intervene within the current step without reusing past computation. In this work, we propose Denoising Residuals, a training-free mechanism built on a simple principle: keep what the model has computed, drop when it was computed. Denoising Residuals carries each attention output to the next denoising step after subtracting the denoising progress it encodes. We show that this temporal signal differs between masked and decoded tokens, and estimate it with one clock per token state, leaving weights and architecture untouched. On five multimodal diffusion models, Denoising Residuals improves mathematical and scientific reasoning by up to 7.2 points on average and instruction following for every model, consistently improves reasoning when decoding multiple tokens per step, and can also be applied to image generation. Source code will be made publicly available.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL",
+    "cs.MM"
+  ]
+}

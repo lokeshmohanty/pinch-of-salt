@@ -1,0 +1,14 @@
+{
+  "id": "1098ab07a94715e6",
+  "title": "SieveVL: Dual-Granularity Evidence Selection with Calibrated Abstention for Multimodal RAG",
+  "link": "https://arxiv.org/abs/2611.40413",
+  "description": "arXiv:2611.40413v2 Announce Type: replace-cross \nAbstract: Multimodal retrieval-augmented generation (MRAG) faces a dual-granularity fusion bottleneck: coarse retrievers admit irrelevant distractors on empty pools, while unpruned multi-page documents and dense forms overwhelm downstream readers with redundant visual tokens. Existing 2B-8B rerankers score whole candidates without calibrated abstention, whereas document grounding models target documents alone or rely on autoregressive decoding. We introduce SieveVL-0.8B, a unified 0.873B evidence sieve (52.03M trainable parameters across top-4 vision transformer blocks, cross-modal merger, low-rank adaptation, and dual scoring/pointer heads) that executes item/page reranking, intra-page localization, and zero-threshold abstention ($\\tau=0$) in one non-autoregressive pass ahead of a frozen 27B reader. To resolve a synthetic-template trade-off (-5.29 pp retrieval vs. calibration), we propose zero-training cross-stage weight-space ensembling (WiSE-FT) across 432 aligned tensors, yielding one unified checkpoint. Across five public benchmarks and one internal suite, SieveVL-0.8B + 27B ranks Global #1 on the ICDAR RRC MP-DocVQA hidden test (0.9165 average normalized Levenshtein similarity (ANLS), 87.05% 0.873B page accuracy, -66.7% pages), beats 2.44x larger Utility-VES on 5/6 Visual-RAG metrics (70.32% Hit@10, matching 10x 8B), reaches 0.8775 ANLS (-88.0% tokens) on zero-shot English FUNSD and 98.94% exact localization on XFUND-zh, and lifts empty-pool area under the receiver operating characteristic curve (AUROC) to 0.7455 (+2.11 pp vs. unmerged Stage-2, 95% CI [+0.91, +3.29] pp, $p_{\\mathrm{Holm}}=0.0068$; -48.3% MRAG-Bench tokens at $\\tau=0$). Compact, decoupled evidence selection with weight-space calibration thus improves accuracy and token efficiency without fine-tuning readers.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

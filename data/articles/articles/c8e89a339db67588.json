@@ -1,0 +1,13 @@
+{
+  "id": "c8e89a339db67588",
+  "title": "Which Tokens Matter? Adaptive Token Selection for RLVR with the Relative Surprisal Index",
+  "link": "https://arxiv.org/abs/2606.31575",
+  "description": "arXiv:2606.31575v2 Announce Type: replace \nAbstract: Which tokens should guide policy updates in reinforcement learning with verifiable rewards (RLVR)? Recent studies on large language models report gains both from prioritizing high-entropy positions and from limiting the influence of low-probability tokens. These findings appear to conflict because tokens sampled at high-entropy positions tend to have lower probabilities. We reconcile these findings by comparing the surprisal of each sampled token with the expected surprisal in its context. We introduce the Relative Surprisal Index (RSI), defined as one minus the ratio of the sampled token's surprisal to the predictive entropy. We prove that, under mild conditions, RSI equals the ratio of the first-order relative changes in predictive entropy and logit-gradient norm induced by a perturbation of the sampled token's logit. We also derive bounds on gradient magnitude and the sensitivity of the log importance ratio at both tails of the RSI distribution. These results motivate RSI Selection (RSI-S), which retains tokens whose RSI falls within a fixed interval. The corresponding probability thresholds adapt to the predictive entropy at each position, filtering out both overly predictable tokens and highly surprising tokens that can destabilize training. Across Qwen2.5 models with 1.5B, 3B, and 7B parameters, RSI-S consistently improves training performance and raises avg@32 accuracy on mathematical reasoning benchmarks by approximately 1.75 to 2.75 percentage points over GRPO.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

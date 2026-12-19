@@ -1,0 +1,14 @@
+{
+  "id": "47f801ce4697ba71",
+  "title": "Query Budget and Feedback Reliability in Active Test-Time Adaptation Under Natural Domain Shift",
+  "link": "https://arxiv.org/abs/2612.03514",
+  "description": "arXiv:2612.03514v1 Announce Type: new \nAbstract: Active test-time adaptation (TTA) methods that incorporate binary human feedback, such as BiTTA, are typically evaluated on controlled benchmarks built from synthetic corruptions. We study how such methods behave under a real, naturally occurring domain shift using cassava leaf images collected in two annual surveys in Uganda, where feedback is both limited and potentially unreliable. We first show that aggregate accuracy can be misleading: on the target survey, accuracy stays close to source held-out accuracy (78.8% vs 81.1%), yet macro-F1 is only 0.690 and 8.6% of diseased leaves are classified as healthy, more than the number of genuinely healthy leaves in the stream. We then compare BiTTA with seven published TTA baselines under an identical feedback budget over five seeds. Only BiTTA improves macro-F1 over not adapting at all, by approximately 4 percentage points, while every other method, including free batch-normalization recalibration, falls below the unadapted model. Finally, we examine how feedback reliability and query quantity affect BiTTA's adaptation. Both factors have large, significant main effects: increasing feedback noise from clean to highly noisy reduces macro-F1 by 4.7 percentage points, while increasing the query budget from minimal to generous improves it by 4.9 percentage points. Performance is not strictly monotonic across intermediate budgets, though the specific location of non-monotonicity is itself unstable across experiments, consistent with sampling variability rather than a fixed effect. A monotonic relationship between larger budgets and smaller noise costs is statistically supported (Spearman rho=-0.52, p=0.004), but a formal noise-by-budget interaction test does not reach significance (p=0.07), so we treat the interaction as suggestive rather than established.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "317a6cf26a0208c1",
+  "title": "What Do Additional Model Responses Contribute to LLM Cascades?",
+  "link": "https://arxiv.org/abs/2602.19509",
+  "description": "arXiv:2602.19509v4 Announce Type: replace-cross \nAbstract: What does a language-model cascade gain by asking three small models to answer a question instead of one? We studied this retrospectively in Pyramid MoA, a mixture-of-agents system we designed. Three small models answer independently. Pyramid selects one answer, then decides whether to return it or escalate the question to a stronger model. Its selector sometimes recovered answers a designated small model missed, but it also passed over correct answers and gave no consistent accuracy advantage. Could the other two responses still help decide when to escalate? We fitted two rules. For each question, both would return the designated model's answer if they stopped and the same strong-model answer if they escalated. One requested only the designated model's response. The other requested all three on every question. Across matched strong-call rates, the rule that consulted the peers was more accurate on average by 1.19 percentage points on GSM8K and 0.74 on MMLU. At the study's token prices, we also compared the rules at equal modeled generation cost. Averaged over the cost range both rules could reach, the one-response rule led by 1.60 points on GSM8K and 1.67 on MMLU. Both comparisons were inconclusive on the restricted MBPP programming tasks.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "cdfc992e2bd95c67",
+  "title": "Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning",
+  "link": "https://arxiv.org/abs/2612.23932",
+  "description": "arXiv:2612.23932v1 Announce Type: new \nAbstract: Multi-view spatial reasoning requires integrating partial observations of a scene and interpreting spatial relationships across viewpoints. Recent work has explored using unified multimodal models (UMMs) to interleave textual reasoning with generated views. However, intermediate views generated directly from partial observations may distort scene geometry or fail to reveal the spatial relationships needed to answer the question, especially when the relevant evidence is spread across input views. We propose METHOD, a geometrically grounded reasoning paradigm that couples progressive scene fusion with task-adaptive viewpoint imagination in UMMs. The model integrates complementary observations into fused scene views, using earlier fused views as context for subsequent fusion steps. When the question calls for a specific viewpoint, the model uses the scene context to imagine a target view from that perspective. It interleaves these visual states with textual planning and interpretation to derive the answer. To internalize this paradigm into UMMs, we construct approximately 31K interleaved reasoning trajectories using a pipeline that plans task-specific camera poses and uses reconstructed 3D geometry to guide view synthesis and verify candidate views. Fine-tuned on these trajectories, BAGEL-7B-MoT achieves a mean accuracy of 47.9 across multiple spatial reasoning benchmarks, an 18.9 relative improvement over the strongest baseline, demonstrating the effectiveness of our paradigm for robust multi-view spatial reasoning.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

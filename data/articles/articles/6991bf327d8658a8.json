@@ -1,0 +1,13 @@
+{
+  "id": "6991bf327d8658a8",
+  "title": "Echo-Forcing: Lifecycle-Aware KV Memory Management for Interactive Autoregressive Long-Video Generation",
+  "link": "https://arxiv.org/abs/2605.16003",
+  "description": "arXiv:2605.16003v2 Announce Type: replace \nAbstract: Autoregressive video diffusion models enable open-ended generation through local attention and KV caching. However, existing training-free long-video methods primarily target stable extension under a single prompt, leaving prompt switching, historical scene recall, and old-scene forgetting largely unaddressed. We argue that the key challenge is not video length alone, but lifecycle-aware KV memory management: a flat cache cannot distinguish memories that should be updated during ongoing generation, retrieved at scene transitions, or decayed afterwards, causing stale-scene contamination, delayed responses to new prompts, and loss of long-range scene priors. To address this issue, we propose Echo-Forcing, a training-free framework that models interactive autoregressive video generation as KV memory evolution. It contains three coordinated mechanisms: (1)Hierarchical Temporal Memory, which organizes and updates stable anchors, compressed history, and recent windows under relative RoPE; (2)Scene Recall Frames, which construct compact spatially structured KV memories from historical scenes for transition-time retrieval; and (3)Difference-aware Memory Decay, which selectively attenuates conflicting old KV tokens according to old--new scene discrepancies. Together, these modules implement an update--retrieve--decay lifecycle under a bounded cache budget, supporting stable long-video generation, smooth transitions, hard cuts, and long-range scene recall. Extensive evaluations on VBench-Long and interactive generation settings demonstrate that Echo-Forcing achieves the strongest overall performance in both long-video quality and interactive controllability.Our code is released in https://github.com/mingqiangWu/Echo-Forcing.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

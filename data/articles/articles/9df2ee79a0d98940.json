@@ -1,0 +1,13 @@
+{
+  "id": "9df2ee79a0d98940",
+  "title": "Time Flies: Preserving Temporal Information in Video LLMs at Ultra-Low Token Budgets",
+  "link": "https://arxiv.org/abs/2612.12221",
+  "description": "arXiv:2612.12221v1 Announce Type: new \nAbstract: Video large language models (Video-LLMs) excel at video understanding, yet processing dense visual-token sequences remains a major computational bottleneck, motivating compression methods that balance efficiency and accuracy. Existing training-free and lightweight learned methods are nearly lossless at 10-30% token retention. However, under extreme compression (1.5-5% retention), fine-grained temporal understanding deteriorates disproportionately. We attribute this to their design, which prunes or merges away the per-frame deviations that we argue carry key temporal information. We instead reformulate video token compression as a self-supervised latent reconstruction problem, in which a lightweight 39M-parameter compressor, trained in only 6 single-GPU hours, learns a compact representation that reconstructs the full visual feature set. We further factorize this latent space into time-invariant (TIV) tokens, capturing semantic content shared across the video, and per-frame time-variant (TV) tokens, preserving frame-specific temporal residuals. On LLaVA-OneVision-7B and LLaVA-Video-7B at 1.5-5% token retention, our reusable compressor achieves state-of-the-art results on temporal benchmarks, outperforming the second-best method by up to 9.2 points and retaining over 96% of the full model's temporal accuracy, while remaining competitive on general benchmarks. It also speeds up time-to-first-token by up to 2.4x on an A100 GPU and reduces prefill FLOPs to 2.5%. This offers a new perspective on temporally aware token compression.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

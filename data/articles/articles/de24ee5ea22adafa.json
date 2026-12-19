@@ -1,0 +1,13 @@
+{
+  "id": "de24ee5ea22adafa",
+  "title": "Bee: Budget-Constrained Execution for Multimodal Agents",
+  "link": "https://arxiv.org/abs/2612.24218",
+  "description": "arXiv:2612.24218v1 Announce Type: new \nAbstract: Multimodal agent workflows can use different models, tools, and configurations to execute the same operations. A choice at one step affects both the evidence available downstream and the budget left for execution. We present Bee, a budget-aware framework that separates planned operations and dependencies from execution choices, allowing those choices to change as intermediate outputs and actual charges become available. Capability Cells (C-Cells) organize compatible implementations and configurations under common input-output contracts. The Economical Decision Engine (EDE) scores these options using task requirements and stored quality, cost, and reliability estimates. It selects the highest-utility affordable option for one unfinished step and uses dynamic programming to allocate options across multiple steps under a shared budget for capability calls, using estimated charges. Meanwhile execution memory retains strategy experience for planning and observations for updating candidate estimates. We evaluate Bee on BeeBench, covering both capability selection and end-to-end multimodal workflows. The results demonstrate that Bee achieves a favorable balance between task performance and cost through adaptive execution selection. Comparisons with existing systems and component ablations further support the effectiveness of joint model and configuration selection and the use of execution experience.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

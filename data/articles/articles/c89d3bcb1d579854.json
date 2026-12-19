@@ -1,0 +1,14 @@
+{
+  "id": "c89d3bcb1d579854",
+  "title": "Learning as You Compress: Neural Lossless Video Coding with Little or No Pretraining",
+  "link": "https://arxiv.org/abs/2612.24811",
+  "description": "arXiv:2612.24811v1 Announce Type: cross \nAbstract: Learned lossless video coders use a probability model that is trained once and then frozen, so they lose efficiency when the video differs from the training data. We study a simple alternative. The encoder and the decoder keep training the same pixel-domain model on the frames they have already coded, so no weights are sent or stored. The model is a small multilayer perceptron with 1.03 million parameters. On 13 full-resolution 1080p sequences, online adaptation makes the output smaller than the frozen model on every sequence. The average size falls by 7.1% on the seven UVG sequences and by 14.3% on six animation and game sequences. The adapted model is smaller than FFV1 on all 13 sequences, and on UVG it comes within 0.23 points of a published frozen model that is 29 times larger. Pretraining turns out to be optional. Started from random weights, the per-frame code length drops below that of the frozen pretrained model at frame 4 on camera content and at frame 13 on animation and game content. Real bitstreams decode bit-exactly on the encoding machine but not on a different CPU, so this paper is a measurement study, not a deployable codec.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "6ae84e8de925bc3b",
+  "title": "Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications",
+  "link": "https://arxiv.org/abs/2612.24881",
+  "description": "arXiv:2612.24881v1 Announce Type: new \nAbstract: Low-field (LF) MRI could expand neuroimaging access through reduced costs and infrastructure requirements, including portable bedside systems. Learning-based analysis can help overcome limited resolution and signal-to-noise ratio, but supervised training often requires aligned high-field references. Geometric distortions compromise this alignment and confound morphometry. Machine learning has the potential to disentangle these effects but requires representative training data (distortion fields) beyond generic deformation augmentation. Here we introduce a fast, data-driven distortion simulator informed by phantom measurements across LF systems and sites. Empirical radial profiles of distortion based on bending energy define a spatially weighted Gaussian prior over B-spline coefficients, enabling on-the-fly GPU generation of dense fields in 0.86 $\\pm$ 0.08 ms without repeated factorization. Coupling this model with anatomy-conditioned synthesis generates distorted-undistorted training pairs with known correspondences across contrasts and resolutions. We evaluate the simulator for high- to low-field registration to obtain aligned references for supervised LF learning. Across two independent cohorts, distortion simulation reduces average symmetric surface distance (ASSD) along the external anatomical surface by 9-13% relative to training without it, while our registration model achieves 16-39% lower ASSD and 30-40$\\times$ lower bending energy than pretrained SynthMorph. Potential applications include longitudinal registration separating biological change from distortion, segmentation, quantitative morphometry, and cross-scanner generalization.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

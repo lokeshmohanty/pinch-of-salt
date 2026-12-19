@@ -1,0 +1,15 @@
+{
+  "id": "bd9ed53b8052edf8",
+  "title": "Not to Break, but to Attest: Adversarial-style Probes for Privacy-Preserving LLM Verification",
+  "link": "https://arxiv.org/abs/2608.27954",
+  "description": "arXiv:2608.27954v3 Announce Type: replace-cross \nAbstract: Post-deployment changes to large language models (LLMs) can alter their behavior while leaving their responses to routine queries largely unchanged. Detecting such changes poses a challenge for AI governance, particularly when the model weights are proprietary. In this work, we present a privacy-preserving audit framework based on zk-SNARKs. In the spirit of adversarial examples, we design probes that amplify the logit drift between the approved and modified models. For each selected probe, we compute the hash of the quantized logits obtained from the deployed model. We use Groth16 to prove that the resulting private hash values reconstruct the approved baseline commitment. We construct token-based probes in a black-box setting using only the input interface, tokenizer, and vocabulary. Our embedding-based probes require gray-box access to the embedding interface. Stress probes require additional interface capabilities, but do not require full white-box access to the model weights or architecture. We evaluate our probe constructions across different LLM architectures, model-tampering scenarios representative of post-deployment attacks, and GPU platforms. Our results show that Groth16-based audit remains practical as the number of probes increases from 1 to 50. Specifically, the proving time increases from 1.02 to 1.78 seconds, whereas the verification time remains close to 0.84 seconds. The proof size remains constant at three group elements.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

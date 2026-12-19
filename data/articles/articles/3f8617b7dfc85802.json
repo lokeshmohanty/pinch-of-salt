@@ -1,0 +1,14 @@
+{
+  "id": "3f8617b7dfc85802",
+  "title": "DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving",
+  "link": "https://arxiv.org/abs/2611.01283",
+  "description": "arXiv:2611.01283v2 Announce Type: replace \nAbstract: Driving logs provide a single ground-truth (GT) trajectory per scene, yet generate-and-select planners need a diverse set of candidate trajectories. Winner-takes-all (WTA) training supervises only the candidate closest to the GT trajectory and gives the remaining outputs no direct target. We introduce DriftingPlanner, which learns the whole trajectory set jointly through scene-isolated drifting. Each generated trajectory receives a stop-gradient target that attracts it toward the GT trajectory of the same scene and repels it from the other generated trajectories, without WTA assignment or direct regression to GT coordinates. A local analysis of this field shows how nearly identical trajectories separate, and evaluations of the generated sets measure the resulting trade-off between quality and coverage. Because these interactions exist only during training, DriftingPlanner generates the whole trajectory set in one decoder pass at inference. GT trajectories resampled over several horizons serve as additional positive samples, so the set covers different speed profiles. Such a set brings a second benefit beyond a higher planning score: changing only the selection criterion over the same trajectories switches the driving style, from progress-oriented to comfort-oriented, without retraining. DriftingPlanner reaches 94.71 PDMS on NAVSIM navtest and a driving score of 95.66 on the closed-loop Bench2Drive benchmark. These results support trajectory-set supervision as a practical route to one-step planning with switchable driving styles.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

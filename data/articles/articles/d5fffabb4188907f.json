@@ -1,0 +1,13 @@
+{
+  "id": "d5fffabb4188907f",
+  "title": "ReSwap: Do Image Editing Judges Match Changes to the Request?",
+  "link": "https://arxiv.org/abs/2612.16052",
+  "description": "arXiv:2612.16052v1 Announce Type: new \nAbstract: Vision-language judges rank and train image editors. Since a good edit makes the requested changes and no others, a judge must match each change in the output to the request. ReSwap tests this by holding the output fixed and swapping the request, which turns the same change from requested to unrequested. Preservation scores built on one open base model meet four to twelve of ReSwap's twelve conditions. The one that meets all twelve agrees with experts less often than a count of changed pixels. The failure lies in the question and the labels, not the model. Asked about one change at a time, six open models pass the tests that their own ratings fail. An 8B judge trained on a larger model's ratings inherits their response to requested changes, whereas the same model trained on labels that count changed pixels outside the located request meets all twelve conditions. So does a judge that adds per-change verdicts to this count. Two public checkpoints trained with a reward that ignores unrequested changes alter nearly twice as much outside the request as before training. A second change inside the requested object remains open. We release the benchmark and all scores.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

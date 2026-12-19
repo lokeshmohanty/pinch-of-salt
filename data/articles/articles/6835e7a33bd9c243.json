@@ -1,0 +1,13 @@
+{
+  "id": "6835e7a33bd9c243",
+  "title": "GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling",
+  "link": "https://arxiv.org/abs/2612.24557",
+  "description": "arXiv:2612.24557v1 Announce Type: new \nAbstract: Diffusion models excel at plausible video generation and restoration, offering a promising approach for space-time video super-resolution (STVSR). However, extending these methods to arbitrary spatiotemporal resolutions remains challenging, as larger upscaling factors require denser target sampling grids, substantially increasing diffusion inference costs. This paper presents GaMEnhancer, a novel diffusion framework for efficient continuous STVSR with content-adaptive Gaussian modeling. Our key insight is to decode dense diffusion latents into a temporally continuous 2D Gaussian representation, enabling rendering at arbitrary spatiotemporal resolutions from shared latents with a fixed diffusion inference cost for a given canonical grid. Specifically, we propose a four-quadrant Gaussian construction mechanism that selects directional slots on a canonical spatiotemporal grid to adapt representation capacity to local content. Within this mechanism, directional offsets enable the adaptive placement of Gaussian centers, while a log-symmetric parameterization regularizes the covariance space for stable Gaussian modeling. To this end, we devise a specialized Gaussian decoder with a time-conditioned motion module that aligns neighboring features according to the relative query time, alongside lightweight branches for Gaussian slot activation and attribute prediction, supporting continuous STVSR. Extensive experiments across diverse benchmarks demonstrate the superiority of GaMEnhancer over state-of-the-art methods, with an inference speedup of over $47\\times$ compared with VEnhancer.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

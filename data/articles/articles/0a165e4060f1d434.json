@@ -1,0 +1,13 @@
+{
+  "id": "0a165e4060f1d434",
+  "title": "Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection",
+  "link": "https://arxiv.org/abs/2612.28083",
+  "description": "arXiv:2612.28083v1 Announce Type: new \nAbstract: Event-based tiny object detection is challenged by sparse, intermittent target responses amid overwhelming background activity. Existing methods incorporate motion and structural relationships into learned representations or training objectives, but final recognition typically relies on predicted classification scores. Weak target events may consequently remain undetected despite their compatibility with coherent target trajectories. We present TraCE (Trajectory-Centric Evidence Modeling), which addresses this ambiguity by making trajectory geometry an explicit part of event assignment. Its key principle is to separate the events that define a trajectory from those that may be assigned to it. Motion-Constrained History Retrieval (MCHR) uses motion-guided backtracing to retrieve historical features and aggregates them chronologically to enhance current event representations. A history-enhanced head proposes recovery candidates, while only events on which it confidently agrees with a reference head serve as trajectory anchors. Trajectory-Constrained Decoding (TCD) links these anchors into local trajectories, assigns geometrically consistent candidates to them, and suppresses spurious fragments through spatiotemporal filtering. Candidates can thus enter the final detection without shaping the trajectories that admit them. On EV-UAV, TraCE achieves 89.61% IoU, exceeding the best competing method by 10.59 percentage points. When trained on EV-UAV's original test set (24 sequences) and evaluated on its original training set (99 sequences), TraCE achieves 77.86% IoU, outperforming the next-best method by 21.87 percentage points. These results suggest that event-based tiny object detection benefits from our trajectory-centric formulation. Code will be released.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

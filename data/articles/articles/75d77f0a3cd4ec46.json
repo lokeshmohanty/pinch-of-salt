@@ -1,0 +1,13 @@
+{
+  "id": "75d77f0a3cd4ec46",
+  "title": "Cross-Model Circuit Discovery",
+  "link": "https://arxiv.org/abs/2612.06811",
+  "description": "arXiv:2612.06811v1 Announce Type: new \nAbstract: Consider two large vision models. They process the same image and both correctly predict the class \"rabbit.\" How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) across both layers and models, with losses that encourage sparsity for interpretability and output fidelity for faithfulness. We train UCs between pairs of large pretrained vision models. We find that a compact cross-model intersection of pruned class circuits, typically a few hundred universal (shared) features per class, recovers most of the full-circuit classification accuracy in most cases, while a complementary set of universal features (hundreds per class) is kept by only one model's circuit, reflecting how each model weights shared concepts differently in its own representations. To demonstrate a downstream use of UC, we transfer linear probes for held-out classes from one model to another through the shared concept space, with no gradient steps in the new model. More broadly, our work demonstrates that large vision models leverage shared multi-layer algorithms for downstream performance, and that these algorithms can be discovered, compared, and reused across models. Code: https://github.com/YorkUCVIL/UniversalCircuits",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

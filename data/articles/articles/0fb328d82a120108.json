@@ -1,0 +1,13 @@
+{
+  "id": "0fb328d82a120108",
+  "title": "Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation",
+  "link": "https://arxiv.org/abs/2612.28754",
+  "description": "arXiv:2612.28754v1 Announce Type: new \nAbstract: EEG-to-image retrieval encoders generalise poorly to unseen subjects, which motivates calibrating the encoder to each new subject, the user, with labelled recordings or unlabelled test-time adaptation. We show that such calibration leaves a systematic retrieval bias, as the user's predictions remain concentrated on a small set of gallery images, known as hubs. These hubs are partly specific to the user and stable across recording sessions. The bias they cause persists after fine-tuning, and averaging more repeated EEG responses makes the errors more systematic. To address this residual bias, we introduce Brain-Guided Personalized Calibration (BrainPC), which takes a short unlabelled recording of the user, made before use, as the bank of an existing hubness correction. BrainPC estimates a penalty for each gallery image from the user's own responses, so that each query is then scored on its own, without updating the encoder. On THINGS-EEG2, BrainPC improves each of 13 EEG encoders, including the five most recent published ones. With 627 labels, it adds 2.5 to 2.7 points of top-1 accuracy, 17 to 21% more, on top of every encoder calibration chosen without test data, from a linear head to full fine-tuning. Its gain grows with the label budget, reaching 8.5 points on four encoders fully fine-tuned on all the user's labels, so that half the labelled data with BrainPC outperforms all of it without. Transductive corrections fitted on the test batch gain more when that batch is balanced or well averaged, as on the benchmark, but BrainPC needs no batch and its gain does not depend on one. BrainPC also improves fMRI retrieval for all eight people in NSD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

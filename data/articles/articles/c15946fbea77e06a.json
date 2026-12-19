@@ -1,0 +1,14 @@
+{
+  "id": "c15946fbea77e06a",
+  "title": "PaiMonitor: An End-to-End IoT and Deep-Learning Platform for Species-Level Insect Counting and Density Monitoring on Sticky Traps in Tomato Fields",
+  "link": "https://arxiv.org/abs/2612.23794",
+  "description": "arXiv:2612.23794v1 Announce Type: new \nAbstract: Sticky traps are the cheapest, most widely used tool for monitoring flying insect pests, but manual counting and identification is slow, error-prone and too infrequent to catch outbreaks early, weakening Integrated Pest Management (IPM) in Indian farms. We present PaiMonitor, a low-cost, end-to-end smart trap. A solar-charged device in a rugged ABS/3D-printed housing photographs a yellow or blue pheromone sticky trap every hour with a Raspberry Pi camera, logs environmental sensor data, and uses a servo actuator to replace the trap sheet every 48\\,h. Images are uploaded to AWS S3, analysed by a deep-learning detector for five tomato pests (whitefly, thrips, aphid, jassid/leafhopper and moth), and shown on a role-based web dashboard for farmers and administrators. The detector is a YOLO11n network (2.6M parameters) run on overlapping $640\\times640$ tiles at ${\\approx}10$\\,px/mm, essential for 1--2\\,mm insects. Lacking labelled field images, we train on a procedurally generated, domain-randomised sticky-trap dataset with explicit insect morphology, non-target distractors and camera artefacts. On held-out synthetic data it reaches mAP@50 of 0.976 and 98.5\\% per-species count accuracy on full-size trap images, up from 13.5\\% (whole image at 640\\,px) and 83.8\\% (1280\\,px) without tiling. Because traps accumulate insects, a segmentation-and-monotone-smoothing method converts noisy cumulative hourly counts into daily new catches and automatically detects unannounced sheet replacements. In a simulation of three devices over six days (219 images), it cuts daily per-species absolute error to 0.33 insects, versus 0.46 for naive differencing. The pipeline processes an image in 1.37\\,s on two CPU cores. The key remaining step before field deployment is validation on real labelled PaiMonitor images.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

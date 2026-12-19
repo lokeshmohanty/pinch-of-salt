@@ -1,0 +1,13 @@
+{
+  "id": "000da31527ea97f3",
+  "title": "Motion-Dependent Uncertainty for Asynchronous Stereo Human Pose Reconstruction: A Controlled Reliability Study",
+  "link": "https://arxiv.org/abs/2612.17057",
+  "description": "arXiv:2612.17057v1 Announce Type: new \nAbstract: Conventional multi-view triangulation assumes simultaneous cross-camera detections. In consumer asynchronous stereo systems operating under unequal frame rates, residual clock offsets, fast athletic motion, and multi-person crossings, this assumption fails and leaves velocity-dependent timing errors. We present AST-Cov, an analytical, training-free reliability framework propagating first-order image-plane velocity uncertainty alongside spatial detector and calibration covariances through Huber-whitened triangulation, observability-aware abstention, and association-gated interpolation (maximum 85 ms gap). Under a matched-coordinate isolation protocol sharing identical 3D coordinates with spatial isotropic baselines across 152 synthetic trajectories spanning 19 regimes and eight seed clusters, AST-Cov reduces Area Under the Risk-Coverage Curve by 16.84% (-6.394 mm, 95% confidence interval [-10.050, -2.963] mm) on primary asynchronous regimes, 13.82% overall, and 7.22% on unseen chirps. All eight clusters favor AST-Cov (unadjusted $p = 0.00391$), whereas 18-test Holm-Bonferroni correction gives $p_{\\mathrm{Holm}} = 0.07031$, so multiplicity-corrected significance at $\\alpha = 0.05$ is not claimed. Rank-one directionality adds 3.90% on primary curved trajectories but narrows to 0.73% ($p = 0.17188$) on unseen chirps, covariance-weighted optimization yields no accuracy gain (0.45%), and nominal 95% ellipsoids remain uncalibrated (53.06%--100.00% coverage). On four collegiate tennis stereo intervals without 3D ground truth, association gating eliminates bridged identity switches and curbs multi-person bone-length variation from 37.03% (107.64% un-gated) to 7.81% at 46.85% coverage, with 1.27--1.86 ms/frame CPU overhead.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "883c2c47b7f0f114",
+  "title": "Trade-off Experiments in Efficient Blind Video Quality Assessment: An Analysis on Sampling Strategies across CPU and GPU",
+  "link": "https://arxiv.org/abs/2612.07235",
+  "description": "arXiv:2612.07235v1 Announce Type: cross \nAbstract: Video dominates mobile internet traffic, and blind video quality assessment (BVQA) based on convolutional neural networks (CNNs) evaluates received video without the original. CNN-based BVQA methods such as VSFA feed every frame to the CNN, so prediction on a CPU can take longer than the video itself. This paper measures the trade-off between accuracy and prediction time when VSFA takes only every n-th frame, on both a CPU and a GPU. We introduce the Efficient BVQA coefficient, which weighs the reduction in prediction time against the loss in SROCC. On KoNViD-1k, the coefficient peaks at an interval of 4 on both devices. At this interval the SROCC drops by only 0.20% (0.7553 to 0.7538). The prediction time falls from 44.73 s to 13.68 s on an Intel Xeon CPU and from 5.70 s to 4.02 s on an NVIDIA A100 GPU. When the prediction must finish within the 8 s playback time, an interval of 16 brings the CPU time to 6.07 s at an SROCC loss of 0.77%. Frame sampling thus makes CNN-based BVQA practical for real-time quality assessment on CPU-only and low-spec GPU devices.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV",
+    "cs.MM"
+  ]
+}

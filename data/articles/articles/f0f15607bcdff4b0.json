@@ -1,0 +1,13 @@
+{
+  "id": "f0f15607bcdff4b0",
+  "title": "RAGC: Resolution-Adaptive Global Convolution via Coordinate-Generated Kernels",
+  "link": "https://arxiv.org/abs/2612.19907",
+  "description": "arXiv:2612.19907v2 Announce Type: replace \nAbstract: Large 2D and cascaded axial kernels retain sliding execution: cost grows with length and support remains fixed; specialized acceleration has a narrow regime. We introduce \\emph{Resolution-Adaptive Global Convolution} (RAGC), separating representation from execution. Along each axis of length $N$, an MLP generates $2N{-}1$ full-support taps from normalized offsets; a static table adds local detail. The input-independent block-Toeplitz weights admit exact per-resolution caching and execute as two residual batched matrix multiplications. Each axial pass exactly implements a full-length grouped 1D convolution; the width pass followed by the height pass yields separable full-grid coverage. Existing 1D kernels convert losslessly and run at cost independent of their original length. Trained at $224^2$, RAGC retains $81.8\\%$ ImageNet-1K top-1 at $560^2$ versus $72.4\\%$ for its fixed-kernel host. RAGC-T attains $49.3$ single-scale ADE20K mIoU ($+0.7$ over UniRepLKNet-T). In A800 operator tests at a $56^2$ feature map and $B{=}128$, RAGC with cached matrices delivers $4.50\\times$/$13.40\\times$ the throughput of native depthwise $13{\\times}13$ (DW13) in FP32/FP16. The advantage extends to cascaded 1D convolution and grows with kernel length in FP32/TF32/FP16/BF16. At $224^2$ and $B{=}1$, RAGC reaches $17.1\\times$ in FP16. Tests on a consumer GPU and a CPU reproduce the trend. Across scales, RAGC classifiers train $1.27$--$1.80\\times$ faster on ImageNet-1K than the native and implicit-GEMM baselines.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

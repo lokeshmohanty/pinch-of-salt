@@ -1,0 +1,13 @@
+{
+  "id": "6864fd1fd5662b60",
+  "title": "FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI",
+  "link": "https://arxiv.org/abs/2612.24425",
+  "description": "arXiv:2612.24425v1 Announce Type: new \nAbstract: Magnetic Resonance Fingerprinting (MRF) enables fast multi-parametric tissue mapping from a single, highly undersampled acquisition. However, its aggressive undersampling introduces severe aliasing artefacts into the reconstructed images. While learned image priors suppress this aliasing more effectively than classical methods, task-specific learning frameworks entangle the forward operator with the image prior within their network weights, requiring costly retraining for different acquisition settings. To address this, we present FlowQmap, a generative framework based on a flow-matching network trained to model patch-wise 3D MRF image priors decoupled from the downstream reconstruction task. Reconstruction is formulated via an operator-splitting scheme that allows training-free adaptation to different acceleration factors within one trajectory design. During inference, this task agnostic prior is integrated with nonlinear Bloch constraints and subject-specific k-space data consistency. Evaluated on in-vivo 3D MRF healthy brain scans with different acceleration factors, FlowQmap outperforms established MRF baselines in quantitative mapping accuracy. Furthermore, it demonstrates significant improvements over generic flow-based solvers in both reconstruction fidelity and runtime efficiency, underscoring the benefit of tailoring generative models to specialised MRF physics.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

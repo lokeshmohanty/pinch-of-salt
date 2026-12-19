@@ -1,0 +1,17 @@
+{
+  "id": "a03a71d8be777de7",
+  "title": "FPGA-Based Wi-Fi Channel Estimation with a Reliability-Gated Binary Residual Network",
+  "link": "https://arxiv.org/abs/2611.38734",
+  "description": "arXiv:2611.38734v2 Announce Type: replace-cross \nAbstract: Wi-Fi receivers require accurate channel estimates in a few microseconds, imposing a tight latency budget on learning-based channel estimation. We present a reliability-gated binary residual network (RG-BRN) and a co-designed FPGA accelerator for Wi-Fi channel estimation. In RG-BRN, a 1-bit convolutional backbone is combined with a closed-form, phase-invariant signal-to-noise-ratio (SNR) proxy that gates the residual correction. At low SNR, RG-BRN achieves up to 6.8 dB lower normalized mean-square error (NMSE) compared to openwifi implementation. It also removes 20.2% of the openwifi receiver's packet errors at 9-11 dB SNR with modulation and coding scheme (MCS) 3 and at 20-22 dB with MCS 7. To meet the real-time requirement with low hardware overhead, the accelerator combines a channel-first memory layout that enables all feature channels of a subcarrier to be read in a single clock cycle. All weights and feature maps are stored on-chip, eliminating off-chip memory accesses during inference. The accelerator achieves an isolated inference latency of 7.09 microseconds and a saturated output interval of 3.37 microseconds, meeting the openwifi receiver's real-time requirement. Implemented on a ZCU102 FPGA, the complete baseband-replay receiver achieves an average measured programmable-logic power of 2.67 W.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AR",
+    "cs.AI",
+    "cs.IT",
+    "eess.SP",
+    "math.IT"
+  ]
+}

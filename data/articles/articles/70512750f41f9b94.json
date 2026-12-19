@@ -1,0 +1,13 @@
+{
+  "id": "70512750f41f9b94",
+  "title": "What Does It Cost to Go Online? Depth-Scale Consistency in Causal 3D Point Tracking",
+  "link": "https://arxiv.org/abs/2612.12897",
+  "description": "arXiv:2612.12897v1 Announce Type: new \nAbstract: While recent years have shown the emergence of strong, offline 3D Tracking-Any-Point (TAP) methods, real-world applications such as robotics require causal, online estimation. Currently, the literature lacks a proper analysis of online 3D TAP performance. To close this gap, we perform a detailed evaluation to answer what it costs to track in 3D strictly online, using only frames up to the current one. Lifting an online 2D tracker with a monocular depth model serves as a natural causal baseline, and our oracle analysis on TAPVid-3D reveals that its error is dominated by depth. Specifically, we decompose depth error into a per-frame scale that drifts over the clip across all tested online depth models while remaining constant for offline ones. To resolve this, we propose a training-free, model-agnostic approach: World Anchored Scale Optimization (WASO). WASO tracks a sparse grid of anchor points alongside queries, registers them causally against a static map via PnP with RANSAC, and computes the median log-ratio between map and predicted depths to rescale each new frame. WASO raises the lifted baseline by up to 6 AJ points on TAPVid-3D minival, making a fully online system competitive with the best offline methods on both minival and full splits. Because it operates purely on scale, our registration also enhances video-depth consistency and camera pose estimation for the underlying depth models. Project page: https://letchke.github.io/waso/",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

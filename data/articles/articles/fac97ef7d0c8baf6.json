@@ -1,0 +1,13 @@
+{
+  "id": "fac97ef7d0c8baf6",
+  "title": "LC-Flow: Learning Local Continuous Optical Flow and Confidence from events",
+  "link": "https://arxiv.org/abs/2605.24604",
+  "description": "arXiv:2605.24604v3 Announce Type: replace \nAbstract: Event cameras capture brightness changes with microsecond resolution, yet existing optical flow methods fail to fully exploit this temporal detail. Frame-based approaches accumulate events over a fixed window long enough to be densely populated, then regress a global flow field; they are accurate but tie their output to this training-time window and overfit to global scene priors that transfer poorly across domains, while model-based local methods operate statelessly, discarding temporal history between predictions and yielding inaccurate flows. We propose LC-Flow, a local recurrent framework that incrementally processes event streams while maintaining independent hidden states for spatially localized regions. Unlike fixed-window processing, the persistent recurrent states accumulate temporal information across inference intervals, enabling flow estimation at arbitrary query timestamps. To address local motion ambiguity, LC-Flow jointly estimates flow and confidence, which enables filtering unreliable predictions and guides multi-scale aggregation into a dense flow field. By avoiding globally aggregated scene features, LC-Flow reduces reliance on scene-specific spatial priors. Trained on a single outdoor sequence, LC-Flow achieves state-of-the-art performance on MVSEC, including unseen indoor scenes, while additional zero-shot experiments on DSEC demonstrate the transferability of flow structure under scale-aligned evaluation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "d6f8be6cb8ce232b",
+  "title": "HamBR: Active Boundary Repulsion via Virtual Outliers for Noisy-Label Learning",
+  "link": "https://arxiv.org/abs/2605.11383",
+  "description": "arXiv:2605.11383v2 Announce Type: replace \nAbstract: Sample selection in learning with noisy labels (LNL) is only as reliable as the feature space it operates on. Contrastive LNL methods separate classes only implicitly, through instance-level negatives or noisy class labels, and place no explicit constraint on the transition regions between classes. Hard clean samples and mislabeled samples therefore end up in these regions, where loss-based selectors such as Gaussian mixture models cannot tell them apart. We propose HamBR, a plug-in regularizer that synthesizes virtual outliers in these regions and trains features to move away from them. HamBR (i) estimates class prototypes from a feature bank that admits only samples judged clean over several consecutive epochs, (ii) places the outliers by spherical Hamiltonian probing that starts from prototype midpoints and is bounded by a relative support cap, which keeps them between classes rather than inside them, and (iii) applies a prototype-outlier contrastive loss that pulls each reliable feature toward its prototype and away from every outlier. We show that the cap bounds the support of each outlier relative to its starting midpoint and that the loss lower-bounds the margin between a feature and every outlier. Added to four existing methods on CIFAR-10, HamBR raises average accuracy by 3.3-10.4 points, and when at most 1% of mislabeled samples are accepted, it raises hard-clean recall from 35.8% to 64.1% under 20% symmetric noise.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

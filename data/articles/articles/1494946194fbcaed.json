@@ -1,0 +1,13 @@
+{
+  "id": "1494946194fbcaed",
+  "title": "PhySpark: Physics-Aligned Post-Training for Video World Models",
+  "link": "https://arxiv.org/abs/2612.08573",
+  "description": "arXiv:2612.08573v2 Announce Type: replace \nAbstract: While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. To address this limitation, we propose PhySpark, a novel post-training framework that leverages simple, idealized rigid-body simulations, analogous to physicists' thought experiments, to improve physical understanding in video world models. PhySpark jointly predicts video and 3D motion through a shared diffusion transformer, allowing physical constraints on 3D outputs to improve the physical accuracy of generated videos. Video generation at inference requires neither explicit physical parameters nor a dedicated 3D branch; when physical parameters are available, parameter-conditioned PhySpark uses them to guide generation. Our training pipeline uses 11.29 hours of simulated physical events captured from different viewpoints. Evaluations on held-out simulated episodes demonstrate improved physical understanding across diverse scenarios, reflected in more accurate motion predictions. Across three video backbones, PhySpark achieves relative gains of up to 10.8% over video-only fine-tuning on Physics-IQ Solid Mechanics. PhySpark-tuned Cosmos 3 Nano (16B) matches Cosmos 3 Super (64B) on this benchmark, with parameter conditioning and scale selection further increasing its relative gain to 27.1%. On seven RoboTwin 2.0 tasks, a PhySpark-tuned policy improves mean success from 81.6% to 89.9% over the pretrained-model policy.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

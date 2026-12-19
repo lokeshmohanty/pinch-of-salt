@@ -1,0 +1,15 @@
+{
+  "id": "e71f45207c7f526f",
+  "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA",
+  "link": "https://arxiv.org/abs/2612.05650",
+  "description": "arXiv:2612.05650v2 Announce Type: replace \nAbstract: Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). On a second task with rendered 3D scenes (ALOHA transfer cube), the frozen recipe matches the task-specific ACT, even when the images are reduced to PushT's resolution, so whether to adapt the encoder depends on the target images rather than on the VLA. There, simply blurring the input in training and evaluation raises the frozen recipe from 74% to 89%: its full-resolution features are dominated by fine pixel detail. We release code, configurations and per-episode results.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.LG",
+    "cs.RO"
+  ]
+}

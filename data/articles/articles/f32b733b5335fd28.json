@@ -1,0 +1,14 @@
+{
+  "id": "f32b733b5335fd28",
+  "title": "Failure is a Process: The Anatomy of CLI Coding Agent Trajectories",
+  "link": "https://arxiv.org/abs/2607.09510",
+  "description": "arXiv:2607.09510v2 Announce Type: replace-cross \nAbstract: Large language model (LLM) coding agents increasingly perform software engineering tasks autonomously in a terminal, which makes their reliability a growing concern. Existing empirical studies investigate why coding agents fail, yet they largely treat failure as a single event rather than a process, and provide limited insight into how a failure begins, develops, and is left uncorrected. We present, to our knowledge, the first large-scale empirical study of failure as a process in CLI coding agents. We follow each failure through three steps of its trajectory: the step where the agent makes the decisive error, the step after which it abandons correcting that error, and the step where the error first becomes visible. We collect 3,843 execution trajectories from seven frontier models across three agent scaffolds (OpenHands, MiniSWE, and Terminus2) on Terminal-Bench, and analyze the 1,794 trajectories that have a recorded outcome (more than 63,000 execution steps). An LLM labels every trajectory under a fixed protocol, and we validate the labels by measuring their agreement with two human re-labelers on a sample and by replaying failed trajectories in their task environments. Most decisive errors come from misusing information that is already available, and they typically occur early (median step 7). In two thirds of failed runs, the error is not yet visible when the agent abandons correcting it, and in 85% of replayed failed runs the task is still solvable at that point. Improving the reliability of CLI coding agents therefore requires earlier validation and intervention, not only final-outcome evaluation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.SE",
+    "cs.AI"
+  ]
+}

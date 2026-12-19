@@ -1,0 +1,13 @@
+{
+  "id": "7c9f22250fa71830",
+  "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+  "link": "https://arxiv.org/abs/2612.11925",
+  "description": "arXiv:2612.11925v1 Announce Type: new \nAbstract: Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone. We introduce PhotoPeel, which adapts a pretrained diffusion transformer for multi-layer decomposition while keeping its original RGB-VAE frozen. Representing each foreground alpha matte as a grayscale image allows the same VAE to encode and decode color and alpha separately. Given an image and per-layer masks, PhotoPeel jointly generates an inpainted RGB background and multiple RGBA foreground layers. To train PhotoPeel, we introduce PhotoPeel-170k, a synthetic dataset of 170k photorealistic scenes with clean backgrounds and 396k RGBA foreground layers. The same RGBA representation and dataset support the complementary task of layer fusion. We empirically demonstrate that PhotoPeel achieves strong decomposition performance on real image benchmarks.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

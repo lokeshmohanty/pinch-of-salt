@@ -1,0 +1,15 @@
+{
+  "id": "bf87e0a74a0aab47",
+  "title": "Optimization in Sparse 2D to Dense 3D Weakly Supervised Learning: Application to Multi-Label Segmentation of Large ex vivo MRI Data",
+  "link": "https://arxiv.org/abs/2605.12753",
+  "description": "arXiv:2605.12753v2 Announce Type: replace-cross \nAbstract: INTRODUCTION | Fully supervised segmentation of high-resolution ex vivo MRI is limited by the cost of volumetric annotation, so researchers often annotate only sparse 2D slices. A weakly supervised Sparse-to-Dense framework can add across-slice context, but guidelines for training such models remain ambiguous regarding human-centric visual enhancements and the transfer of optimization strategies from 2D to 3D. We analyze divergent regularization needs for multi-class segmentation of ex vivo spinal cord MRI. METHODS | We used 9.4T MRI of 15 ex vivo spinal cord samples from donors with Multiple Sclerosis or Progressive Multifocal Leukoencephalopathy, with sparse manual annotations (428 slices), drawn from a dataset of 102,936 axial slices. A 2D Teacher trained on the sparse annotations generated dense pseudo-labels to train a 3D Student. We evaluated image preprocessing, spatial augmentation and soft-label regularization on both networks. RESULTS | The 2D Teacher and the 3D Student responded differently to the same regularization. Spatial augmentation significantly improved the 2D Teacher, by about 11% Dice score on White Matter Lesions, and soft labels gave a smaller, non-significant gain. The same techniques failed to improve or degraded the 3D Student. Preprocessing designed to enhance contrast for human raters (e.g., CLAHE) degraded Gray Matter Lesion segmentation by 20% Dice score. DISCUSSION | This preprocessing harmed the models by distorting global intensity statistics. Because the Student differs from the Teacher not only in dimensionality but also in supervision density, label source and training configuration, regularization tuned for the Teacher should not be transferred to the Student by default. In this pipeline, the Student was best served by conservative regularization. Code and model: https://github.com/ivadomed/model_seg_sc-gm-lesion_human_ms_exvivo_t2star",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV",
+    "cs.LG"
+  ]
+}
