@@ -1,0 +1,15 @@
+{
+  "id": "28a1af58f1c0be3d",
+  "title": "Filter-Guided Evolutionary Gene Selection with a Regularized Neural Network for Colon Cancer under Unbiased Nested Evaluation",
+  "link": "https://arxiv.org/abs/2411.13326",
+  "description": "arXiv:2411.13326v2 Announce Type: replace-cross \nAbstract: Hybrids of a genetic algorithm (GA) and a multilayer perceptron (MLP) neural network have been proposed for classifying colon tissue as tumor or normal from microarray gene-expression data. This paper proposes an improved GA-MLP model with three components: a minimum redundancy-maximum relevance (mRMR) filter that restricts the GA to 50 candidate genes, a fitness function based on repeated inner cross-validation with a penalty on the number of selected genes, and a regularized, tuned MLP. We evaluate the improved model, a standard GA-MLP and ten other methods on the colon cancer dataset of Alon et al. (2,000 genes, 62 samples) using 5x5 repeated nested cross-validation, in which every data-dependent step is repeated inside each training fold. The improved GA-MLP reached a balanced accuracy of 0.760 (accuracy 0.785, AUC 0.834) using 6.7 genes on average, compared with 0.716 for a standard GA-MLP without the filter with 20.4 genes, and its gene selection was about 11 times more stable across folds. Sparse linear models achieved the highest balanced accuracy (elastic net, 0.838) but used hundreds of genes, and after correction for multiple comparisons no method differed significantly from the improved GA-MLP. On two independent colon cancer cohorts (GSE44076, 246 samples; GSE23878, 59 samples), all methods were close to perfect; the improved GA-MLP reached balanced accuracies of 0.991 and 0.975 with only 1.5 and 1.3 genes on average, the smallest gene panels of all methods, and its gene selection was again much more stable than that of the standard GA-MLP. We also show that selecting genes on the full dataset before cross-validation inflates the estimated accuracy by 13.1 percentage points, showing how easily accuracy estimates on this dataset can be overstated. The code is released to support reproducible evaluation on other colon cancer cohorts.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.NE",
+    "cs.AI",
+    "q-bio.GN"
+  ]
+}

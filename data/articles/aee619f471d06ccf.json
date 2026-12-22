@@ -1,0 +1,14 @@
+{
+  "id": "aee619f471d06ccf",
+  "title": "SimPhysQA: Evidence-Bound Language Annotation of Physical Simulations for Grounded Scientific Question Answering",
+  "link": "https://arxiv.org/abs/2612.30746",
+  "description": "arXiv:2612.30746v1 Announce Type: cross \nAbstract: Simulator-grounded question answering is not new: physical-reasoning benchmarks already pair simulated videos and driving scenes with generated questions. What remains scarce is a reusable language layer that describes dynamical rollouts at trajectory and timestamp level while preserving explicit links to simulator evidence. We introduce SimPhysQA, a resource and annotation pipeline that adds this layer to physics-simulator trajectories from four domains: robotic arm, driving, object pushing/stacking, and tethered loads. An LLM writes trajectory summaries and per-timestamp descriptions from a projection that contains only permitted public evidence. Each sentence carries JSON-pointer bindings to source fields, deterministic code adds event and controller descriptions, and validators check bindings, numerical fidelity, units, frames, timestamps, and specified unsupported-assertion patterns. In a focused audit, three reviewers independently judged 100%, 83%, and 87% of 140 annotation packets acceptable. On these records, SimPhysQA builds five question families, each with its own public/private evidence contract: direct observation, prediction, counterfactual intervention backed by matched re-simulation, explanation of a supplied comparison, and clarification of under-specified queries. We evaluate nine local, tool-free LLM configurations of five models, plus two matched language ablations, on a balanced 200-item core. End-to-end success reaches 92.5% on direct readout but at most 12.5% on prediction and 35.0% on counterfactuals. These failures split into abstentions, output-contract violations, and incorrect values. Removing only the generated language lowers Qwen3-8B's direct-readout success by 20.0 points. We document every executed prompt, schema, and setting so that the annotation and the evaluation can be reproduced.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ]
+}

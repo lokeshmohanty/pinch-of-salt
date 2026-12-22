@@ -1,0 +1,13 @@
+{
+  "id": "e9e3797d7f494758",
+  "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
+  "link": "https://arxiv.org/abs/2612.30512",
+  "description": "arXiv:2612.30512v1 Announce Type: new \nAbstract: A product image often forms a shopper's first impression, and a defective one turns the shopper away, so e-commerce platforms check each image against fine-grained visual rules before displaying it. The audit must assess multiple visual dimensions quickly and cheaply, yet both natural designs fall short: one call per rule multiplies inference cost, and one joint call over-reports, flagging every suspected violation and rejecting benign images. Supervision adds a second obstacle: annotators label only the failed rule, so labels arrive one rule at a time while the deployed decision is joint. We present \\mbox{FlyAudit}, which audits every rule in one structured call: it lists suspected violations, verifies each with visual evidence, and emits a fixed-key JSON, while a decoy reward credits verifying and clearing benign suspects. A data flywheel stratifies rollout uncertainty into SFT and GRPO layers, anchors the joint task on a fixed set, and mines per-rule badcases. We formalize when such badcases transfer via a risk decomposition and two conditions that isolate where transfer holds. On \\mbox{EMIA-Fine} and \\mbox{EMIA-Coarse}, \\mbox{FlyAudit} reaches reject F1 of 0.9166 and 0.9090, outperforming baselines across model sizes; ablations confirm that the decoy term and on-policy updates each add measurable gain.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

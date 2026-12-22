@@ -1,0 +1,14 @@
+{
+  "id": "7bbaf6ce5340534d",
+  "title": "LLM2VM: Constrained Distillation of LLM Recommenders into Value Models",
+  "link": "https://arxiv.org/abs/2612.30726",
+  "description": "arXiv:2612.30726v1 Announce Type: cross \nAbstract: Industrial recommendation systems usually rely on a lightweight value model to combine dozens of predictions and signals into a single score that ranks candidates, so every trade-off between competing objectives is made there. This model is often a hand-tuned formula, manually re-calibrated whenever user behavior or upstream predictions drift. Large language models, which learn jointly from user, item, and context signals, produce the holistic ranking judgments that such tuning approximates, but their long chains of thought are too expensive to serve in an industrial ranker, which must respond within milliseconds at millions of queries per second.\n  We present LLM2VM, an end-to-end framework that trains a strong LLM recommender as a teacher and distills it into a lightweight online value model. The teacher is post-trained in two stages: supervised fine-tuning teaches it to rank each request's candidates listwise, and a second stage trains it on its own rollouts, either with our proposed RankDAgger method, so it also learns from states that oracle demonstrations never reach, or with reinforcement learning on user-feedback rewards. We further propose GuardedDistillation, a constraint-guided algorithm that fits a lightweight student to the teacher's per-request rankings while keeping guardrail metrics no worse than the baseline. The student serves in microseconds on CPU and recovers over 90% of the teacher's ranking gain.\n  In seven-day online A/B tests on three surfaces of a content platform serving billions of users, LLM2VM increases watch time by 0.96%, sharing by 1.42%, and platform sessions by 0.04% on short-video surface A; watch time by 0.93%, sharing by 3.17%, and platform sessions by 0.06% on short-video surface B; and platform sessions by 0.02%, sessions of a high-priority cohort by 0.19%, and watch time by 0.62% on feed surface C. Several launches now serve live traffic.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.IR",
+    "cs.AI"
+  ]
+}

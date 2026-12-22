@@ -1,0 +1,16 @@
+{
+  "id": "d62fcc660c9f40fb",
+  "title": "AViS-Mamba: Adaptive Visual Steering of Audio State-Space Dynamics for Violence Detection",
+  "link": "https://arxiv.org/abs/2604.03329",
+  "description": "arXiv:2604.03329v3 Announce Type: replace-cross \nAbstract: Video-based automatic violence detection is challenging when interactions are distant, occluded, or only partially visible. Audio can offer complementary evidence but may itself be absent, dubbed, or dominated by noise, so the central question is not whether to use audio but how visual evidence should shape its temporal processing. We introduce AViS-Mamba, an audiovisual Mamba-based architecture in which the visual stream directly governs the audio stream. At each audio encoder layer, a compact visual representation produces a modulation vector that conditions the encoder's temporal operators, together with a routing gate that regulates the strength of this intervention. Rather than fusing or reweighting features after extraction, AViS-Mamba lets visual context shape the temporal dynamics of the audio encoder itself. We further propose Adaptive AV-InfoNCE, a contrastive objective that learns to balance the audio-to-video and video-to-audio alignment directions. AViS-Mamba achieves state-of-the-art accuracies of 88.59% and 75.74% on the audio-valid NTU-CCTV and DVD benchmarks, remains the strongest audiovisual model on their complete uncurated partitions (84.98% and 74.74%), and leads all evaluated baselines under zero-shot transfer to the XD-Violence dataset. We also demonstrate that adaptive conditioning consistently outperforms fixed routing and layer-wise analysis shows that the model adapts the audio stream selectively across network depth. Code and pre-trained models are available at https://github.com/damith92/AVIS-Mamba .",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG",
+    "cs.SD"
+  ]
+}
