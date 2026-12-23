@@ -1,0 +1,13 @@
+{
+  "id": "0de4a3db58e244a6",
+  "title": "BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs",
+  "link": "https://arxiv.org/abs/2612.33950",
+  "description": "arXiv:2612.33950v1 Announce Type: new \nAbstract: High-resolution document parsing VLMs typically encode thousands of visual tokens per page, yet the content of a document page is highly non-uniform: text, formulas, and tables carry most of the semantic information, while blank margins and background regions occupy large portions of the page. Existing compression strategies -- fixed downsampling, token pruning, and fixed-ratio merging -- either overlook this density heterogeneity or discard tokens outright, making it hard to reach high compression rates without degrading fine-grained OCR performance. We propose BlackHoleMerge, a training-based, content-adaptive method for visual-token compression in document parsing VLMs. Our approach stems from a simple observation: a pretrained document parsing VLM already embeds an annotation-free density signal within its own internal representations -- the L2 norm of its ViT Key (K) vectors -- which reflects the text and structural density of each page region. BlackHoleMerge translates this intrinsic signal directly into compression decisions inside the visual encoder. It preserves text- and structure-dense regions at fine granularity, while folding blank and redundant regions into these informative tokens so that information is compressed rather than discarded. We then train the model to adapt to the resulting shortened visual sequences. As a result, the model dynamically reallocates its visual budget according to document density, requiring neither external detectors nor predefined compression ratios. We validate BlackHoleMerge on multiple end-to-end OCR backbones: on OmniDocBench v1.6, it achieves almost 70% average visual-token compression while maintaining nearly lossless parsing accuracy relative to the uncompressed models.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

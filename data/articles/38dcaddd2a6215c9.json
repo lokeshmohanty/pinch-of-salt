@@ -1,0 +1,14 @@
+{
+  "id": "38dcaddd2a6215c9",
+  "title": "Beyond the Prompt Ceiling: Cost-Aware Edge-Cloud LLM Collaboration",
+  "link": "https://arxiv.org/abs/2602.00166",
+  "description": "arXiv:2602.00166v3 Announce Type: replace-cross \nAbstract: Small language models (SLMs) increasingly power personal assistants, coding copilots, and autonomous agents directly on phones, laptops, and edge servers, keeping routine work private and responsive. Because compact local models falter on multi-step reasoning and code synthesis while cloud-only execution incurs prohibitive API bills, practical deployments selectively escalate hard requests to frontier cloud LLMs. Yet existing systems miss the true structure of this collaboration: prompt routers hit an irreducible ceiling even when scaled beyond the local model itself, blind cascades waste device compute and collapse on free text, and deferral tuning locks weights to one static budget. We introduce EdgeTriage, a unified framework that treats local generation as priced on-demand evidence gathered only when its expected benefit justifies its cost. Without an external router, EdgeTriage probes the frozen local model directly and adapts online across call, token, and hardware-grounded dollar tariffs from one fit per task. EdgeTriage preserves 98% of frontier cloud quality at up to 2.6 times lower dollar cost across tasks spanning reasoning, code synthesis, and open-ended generation on diverse edge backbones. Moreover, it gains up to 16.7 points at matched spend over gigabyte-scale prompt routers and multi-sample cascades, succeeding where text consensus fails.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

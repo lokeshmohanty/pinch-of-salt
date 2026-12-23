@@ -1,0 +1,13 @@
+{
+  "id": "e4313cf88eb07d8e",
+  "title": "Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction",
+  "link": "https://arxiv.org/abs/2612.32227",
+  "description": "arXiv:2612.32227v1 Announce Type: new \nAbstract: Feed-forward 3D reconstruction models pass every video frame through an expensive backbone. Is this necessary? On NeuralRGBD, passing 101 of 200 frames through the backbone and recovering the rest geometrically is 3.00x faster and uses 33.1% less GPU memory, with a slight increase in Chamfer error. On 7Scenes, with points constructed identically, 69 backbone frames plus geometric recovery give a 4.25% lower mean Chamfer error than all 200 frames. We therefore propose Relay3R, a training-free accelerator that separates the frames a frozen backbone processes from the frames that contribute observations. The backbone reconstructs a few motion-balanced anchor frames; every other frame is matched to its two neighbouring anchors by optical flow, giving its camera by dual-anchor PnP and its dense geometry by reliability-aware fusion. Relay3R needs only the camera and geometry outputs of VGGT, {\\pi}^3 and MapAnything, and supports LoGeR through an adapter. At 200 frames, Relay3R makes four backbones 2.96-5.0x faster with 31-46% less peak GPU memory, at the cost of a higher rotation error on some backbones. The gains grow with sequence length, reaching 5.9x and 53% for VGGT at 1,000 frames. It also combines with token-level accelerators, making them a further 2.75-3.26x faster.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

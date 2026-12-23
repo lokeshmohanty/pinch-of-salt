@@ -1,0 +1,13 @@
+{
+  "id": "687c7a9d5683e01a",
+  "title": "DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-Resolution MIL for WSI Diagnosis",
+  "link": "https://arxiv.org/abs/2612.33087",
+  "description": "arXiv:2612.33087v1 Announce Type: new \nAbstract: Most advances in whole-slide image (WSI) classification have followed the multiple instance learning (MIL), with multi-resolution (MR) approaches gaining attention under the assumption that higher magnification provides richer evidence. However, high-resolution is not always beneficial: when low magnification already provides sufficient signal, high-magnification details can introduce noise and additional computational cost. This is also inconsistent with clinical practice, where high magnification is typically consulted when the low-magnification overview is inconclusive. Motivated by the coarse-to-fine diagnostic workflow of pathologists, we propose DiagMIL, which reframes MR-WSI analysis for multi-class diagnosis as deciding when to consult high-resolution information. DiagMIL performs low-resolution coarse screening with independent class-wise sigmoid evidence first, and our novel differentiable uncertainty-aware gate selectively activates a high-resolution softmax stage only when coarse evidence is uncertain. To support this decision making, DiagMIL leverages structure-aware graph representations with cross-resolution links and structure-level distillation. Extensive experiments show that DiagMIL consistently outperforms strong baselines. Comprehensive analyses validate our perspective on high-resolution integration, showing that selectively invoking fine-grained evidence is more effective and substantially reduces computational cost. Code is available at https://github.com/zzzzzioni/DiagMIL.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

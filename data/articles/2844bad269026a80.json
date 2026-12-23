@@ -1,0 +1,13 @@
+{
+  "id": "2844bad269026a80",
+  "title": "Not Every Change Matters: Selective Visual Alignment in Multimodal Large Language Models",
+  "link": "https://arxiv.org/abs/2612.31919",
+  "description": "arXiv:2612.31919v1 Announce Type: new \nAbstract: Reliable visual grounding starts from the question: it determines which parts of an image matter to the answer, and therefore whether a given edit should change that answer at all. A model must respond selectively, changing the answer when an edit touches the evidence the question depends on and leaving it alone otherwise. Counterfactual training usually pairs an edited image with an answer that should change, which lets a model succeed by noticing that the image was edited rather than by working out what the edit means for the question. We address this with Selective Visual Alignment, an offline preference objective for multimodal large language models. SVA crosses each edit with two questions, so the same edited image must change one answer and preserve the other. Noticing the edit is then no longer enough. The objective combines correct-answer supervision with explicit constraints on how predictions shift across images, rewarding sensitivity to relevant edits and invariance to irrelevant ones. A matched-data protocol evaluates both behaviors under unseen editors and unseen rendering or capture processes. SVA turns selectivity into an explicit learning target while keeping inference to a single image and a single question.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "76f3dde957e526b0",
+  "title": "BridgeJEV: Decoupling Causal Bias and Bridging Pathology Vision for Unified Histopathology Classification",
+  "link": "https://arxiv.org/abs/2612.34670",
+  "description": "arXiv:2612.34670v1 Announce Type: new \nAbstract: Unifying organ-specific histopathology classifiers inside one vision--language model (VLM) faces two coupled problems. General medical vision encoders miss fine cellular morphology captured by pathology foundation models, while causal attention over serialized options ties predictions to display order. We propose BridgeJEV, a single-pass Jev classifier that scores arbitrary text options without fixed heads. BridgeJEV injects frozen Virchow2 features into MedGemma-4B via a zero-initialized residual branch (PathoBridge), isolates candidate spans under shared positional origins, and scores them with an equivariant set head. Across six benchmarks spanning four organs and 37 classes, one BridgeJEV model achieves 67.93% Mean Balanced Accuracy. It matches six fine-tuned Virchow2 specialists and surpasses unified autoregressive VLMs by 3.9--5.3 pp under matched training. Adding pathology vision under causal attention alone amplifies order bias, whereas pairing bridging with candidate isolation gains +3.73 pp over native PathJev. Candidate isolation cuts prediction flips under option reversal to 0.21%.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

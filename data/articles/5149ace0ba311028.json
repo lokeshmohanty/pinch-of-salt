@@ -1,0 +1,14 @@
+{
+  "id": "5149ace0ba311028",
+  "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity",
+  "link": "https://arxiv.org/abs/2612.32668",
+  "description": "arXiv:2612.32668v1 Announce Type: cross \nAbstract: Large language models (LLMs) with multi-step agentic workflows can solve increasingly complex applications, but often incur high inference costs and long job completion times (JCT). Neither more nor less computation is always better: the appropriate workflow and model selection depend on task complexity, model capabilities, costs, and latencies that vary with load. Existing approaches typically optimize workflows for task quality and LLM serving for latency or cost separately. Recent efforts have begun to bridge this gap but rely on pre-collected quality and performance profiles, which cannot capture every task and changing serving states. We present \\textsc{SymbioSys}, a reasoning-guided LLM serving system that leverages LLMs' task understanding and reusable execution experience to jointly adapt workflows and model selection to task requirements and available resources. By learning this experience offline, \\textsc{SymbioSys} enables lightweight online adaptation without repeated online search or model fine-tuning. In GPU-based serving experiments, \\textsc{SymbioSys} matches or exceeds the best baseline's quality at every load level with up to 2.5$\\times$ lower mean JCT than the fastest baseline, with gains across hardware settings and LLM families. On commercial APIs, it approaches the best-performing Claude model's quality at up to 2.1$\\times$ lower inference cost.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI"
+  ]
+}

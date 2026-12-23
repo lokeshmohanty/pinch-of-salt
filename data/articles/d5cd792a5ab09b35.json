@@ -1,0 +1,14 @@
+{
+  "id": "d5cd792a5ab09b35",
+  "title": "Bad-Case-Driven Targeted Synthetic Augmentation for Fine-Grained Recognition",
+  "link": "https://arxiv.org/abs/2612.32452",
+  "description": "arXiv:2612.32452v1 Announce Type: cross \nAbstract: Text-to-image (T2I) augmentation pipelines typically spread their generation budget uniformly over classes or tasks, reinforcing canonical appearances the downstream model already recognizes. We instead condition generation on the failures of the specific deployed model: a stronger VLM attributes each validation error to a renderable visual cause---a keyword (\"glossy_reflection\") or a sentence (\"two bowls partially overlapping, defeating counting\")---failure patterns are aggregated under per-class quotas, and the attribution text is injected verbatim into the T2I prompt, keeping only samples a strict open-set verifier still assigns to the intended class. Budget, generator, verifier and training match a uniform, task-driven baseline, so allocation is the only variable. On fine-grained fabric classification with abundant real data and a small synthesis budget---our primary setting---targeted allocation wins 3/3 seeds ( macro-F1, on the weakest class), while uniform allocation falls below the no-synthesis baseline. Under the baseline's own pure-synthetic protocol it gains and macro-F1 on CV-Bench and MMVP. Replacing every model role with a larger judge preserves the advantage when synthetic data supplements real data, but erases it when synthetic data is the only training signal---a scope condition we report rather than hide. Multi-seed ablations falsify two intuitive fixes (lenient verification, real-image duplication), a dose sweep shows the first quarter of targeted budget captures 57% of the gain, and single-run comparisons here are shown to be dominated by training variance ( overall).",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

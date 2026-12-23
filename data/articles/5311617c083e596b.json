@@ -1,0 +1,13 @@
+{
+  "id": "5311617c083e596b",
+  "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
+  "link": "https://arxiv.org/abs/2612.32448",
+  "description": "arXiv:2612.32448v1 Announce Type: new \nAbstract: Monitoring a language model's chain of thought (CoT) assumes that the written text carries the computation. For an ordinary transformer this has a mechanical basis: the depth per token is bounded, so a long sequential computation must pass through written tokens. A looped transformer whose K/V cache keeps only the last loop of each token (last_loop) escapes this bound: every generated token adds the full depth of the recurrent block to a hidden chain of computation, whatever the text says. On Dory 4B, distilled to inject its input only at the first loop, we trained a model that solves unseen sequential arithmetic programs of 10 to 40 steps while writing a thought such as \"The the the...\" that passes a lexical leak monitor (16/91 problems in free generation), or under an imposed, unrelated English cover text (44-45%), against 0% without a thought. The same thought, replayed on a twin problem, solves that problem. With the J-lens (Jacobian lens), we recover 99-100% of the intermediate values of solved problems in the states of the \"the\" tokens, and grafting the memory of a twin problem onto six such tokens makes the model give the twin's answer in 71-72% of cases. Under the same recipe and pressure, the per_loop memory rule (each loop reads the same loop of the past) learns nothing, not even one hidden step, and neither does the original Dory, which also uses last-loop memory but re-injects its input at every loop; the J-lens shows that the latter's state stops moving after the first loop. These comparisons measure ease of learning under one recipe, not impossibility: last-loop memory with first-loop injection learns latent computation much more easily. For such models, the text of the thought is not a reliable basis for interpretability; their internal states remain readable.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

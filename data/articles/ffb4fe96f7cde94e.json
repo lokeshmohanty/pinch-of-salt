@@ -1,0 +1,15 @@
+{
+  "id": "ffb4fe96f7cde94e",
+  "title": "Specification Conformance and Context Dependence of Pixel Values in the MESSENGER MDIS Image Archive",
+  "link": "https://arxiv.org/abs/2612.21725",
+  "description": "arXiv:2612.21725v2 Announce Type: replace \nAbstract: Planetary mission archives hold image values whose meaning depends on context kept elsewhere: product labels, index tables and interface specifications written in prose. We audit the MESSENGER Mercury Dual Imaging System (MDIS) image archive as input to machine learning. We register the 83 sentences of its two interface specifications that could state a rule, run the testable ones as predicates on index rows, labels and products, and measure, as a Bayes error per image and pooled across images, how much of a pixel's state only its context carries. Of 61 predicates run, 47 hold for every item. Of the 14 that fail, 11 are violations of a rule with one reading (9 findings), 1 is an ambiguity of the text and 2 are conventions of the labels. Calibrated products store the fill outside downlinked subframes as valid radiance or radiance factor (I/F), and validation generated with Great Expectations from the archive's declared constraints passes them. On the 148 images left after common filters, the Bayes error of the 8-bit value under a masked min-max stretch is 0.59% per image and 2.32% pooled; on the whole sample it rises from 0.35 to 6.20%. A lookup table and gradient-boosted trees trained on the value alone reach, on held-out images, the pooled bound of their pixels (7.03 and 7.03% against 6.90%). We release a sample rebuilt with masks and a per-pixel context layer, and list what studies of the archive should report.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.DB",
+    "cs.LG"
+  ]
+}

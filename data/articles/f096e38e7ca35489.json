@@ -1,0 +1,13 @@
+{
+  "id": "f096e38e7ca35489",
+  "title": "ViFlow-KV: Visual-Flow Guided KV Eviction For Multimodal Reasoning",
+  "link": "https://arxiv.org/abs/2612.33367",
+  "description": "arXiv:2612.33367v1 Announce Type: new \nAbstract: Long-horizon multimodal reasoning combines dense visual inputs with growing textual trajectories, making KV cache memory a major inference bottleneck. However, existing KV cache eviction methods treat visual input and textual reasoning states separately, overlooking their evolving interactions. Our analysis reveals an evolving visual flow: as reasoning progresses, attention to original visual states declines, while visual evidence is progressively embedded into generated textual states serving as carriers for subsequent reasoning. These textual carriers provide an additional pathway for accessing visual evidence, receiving substantially greater attention when the same evidence is reactivated. Building on this insight, we propose ViFlow-KV, a training-free KV eviction framework for multimodal reasoning. At each eviction step, ViFlow-KV dynamically reallocates each KV head's budget to capture temporal shifts in modality demand, while incorporating visual-anchor signals to estimate the importance of both visual and textual states. As a result, ViFlow-KV can maintain access to critical visual evidence by retaining fewer original visual states while preserving their textual carriers. Extensive experiments show that ViFlow-KV consistently outperforms existing methods, retaining full attention performance with a 2k token budget matching the visual input, while achieving up to $3.74\\times$ throughput speedup. Our project is available at https://github.com/xxhhbbbb/ViFlow-KV.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

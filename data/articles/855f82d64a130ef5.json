@@ -1,0 +1,13 @@
+{
+  "id": "855f82d64a130ef5",
+  "title": "PixelUp: Zero-Shot Semantic Feature Upsampling for Fine-Grained Vision Tasks",
+  "link": "https://arxiv.org/abs/2608.02792",
+  "description": "arXiv:2608.02792v2 Announce Type: replace \nAbstract: Self-supervised Vision Foundation Models (VFMs) have become essential backbones for downstream tasks due to their strong and transferable visual representations. However, their patch-token-level features are often too coarse for dense prediction tasks such as semantic segmentation and depth estimation when accurate fine-grained predictions are required. Feature upsampling methods have been developed to recover pixel-level detail but still face limitations. Learnable upsamplers are often designed for one specific encoder and must be retrained for every other encoder. Image-guided methods that use shallow pixel encoders often introduce textural artifacts and lack the semantic guidance needed for accurate downstream predictions. We introduce PixelUp, a target-VFM-agnostic upsampler: one trained model transfers zero-shot, without retraining, to VFMs unseen during its training. PixelUp achieves semantic awareness through a coarse-to-fine chain of windowed cross-attention guided by the multi-scale features of a separate frozen pretrained semantic encoder. We demonstrate that PixelUp outperforms both VFM-specific and VFM-agnostic upsamplers, achieving state-of-the-art performance on dense prediction tasks with an average improvement of +1.2 mean Intersection-over-Union (mIoU) on semantic segmentation and +0.25 $\\delta_1$ on NYUv2 depth estimation across VFMs. PixelUp further improves training-free open-vocabulary and unsupervised semantic segmentation by an average of +1.3 mIoU and +0.5 mIoU, respectively. Code available at https://pixelup-project.vercel.app/",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

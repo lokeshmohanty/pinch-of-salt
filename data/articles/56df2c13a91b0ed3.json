@@ -1,0 +1,13 @@
+{
+  "id": "56df2c13a91b0ed3",
+  "title": "Anchor-Constrained Generation for Reusing Sentinel-2 Models on Landsat",
+  "link": "https://arxiv.org/abs/2612.34307",
+  "description": "arXiv:2612.34307v1 Announce Type: new \nAbstract: Reusing 10 m Sentinel-2 models on the longer 30 m Landsat record requires translating Landsat inputs into images that frozen models can read without retraining. Existing super-resolution (SR) methods either lack fine detail, alter coarse content or assume a 30 m measurement of the target image, which does not exist across sensors. We propose anchor-constrained generation (ACG), which fixes the 30 m view of every output to a regression anchor and generates only the missing detail. A rectified flow trained in the null space of the degradation operator supplies this detail without altering the anchor. ACG is trained without task labels or downstream supervision, so one generator serves all frozen models. We build a global benchmark that evaluates SR outputs with 15 frozen Sentinel-2 models across five tasks and three architectures. ACG improves all three regression backbones that we test. It beats every existing method on 14 of the 15 benchmark models and on all four public models released by others. In contrast, the output with the highest PSNR is among the least useful inputs for the frozen models. Furthermore, projecting an unconstrained generator onto the anchor after sampling does not recover the gains of constrained training. This projection gap shows that the constraint has to be imposed during training. The benchmark is available at https://huggingface.co/datasets/blossomiao/ACG-Landsat-Sentinel2-Benchmark.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

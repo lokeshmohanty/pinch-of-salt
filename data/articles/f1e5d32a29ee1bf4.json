@@ -1,0 +1,14 @@
+{
+  "id": "f1e5d32a29ee1bf4",
+  "title": "HPR3D: Hierarchical Proxy Representation for High-Fidelity 3D Reconstruction and Controllable Editing",
+  "link": "https://arxiv.org/abs/2507.11971",
+  "description": "arXiv:2507.11971v2 Announce Type: replace-cross \nAbstract: Reconstructing fine surface detail calls for dense samples, yet an editor often wants to move a whole part with a few controls. We present HPR3D, a hierarchical proxy representation for reconstructing and editing geometry and appearance. In each occupied octree cell, we test whether a single point fits the tangent planes of its samples. We record a parent index for every sample, including those that remain separate. At a surface query, the decoder combines texture features along the parent paths of three triangle vertices. For editing, the same paths identify descendants of a selected control, so the control scale can change while the fine surface connectivity stays fixed. We evaluate geometry on 1,000 objects each from Objaverse and ShapeNet and on 1,000 synthetic scenes. HPR3D gives the lowest mean Chamfer distance among the four configurations on each dataset. On Objaverse, it achieves 33.52 dB PSNR and 0.9640 SSIM. Joint geometry and appearance reconstruction uses 4.40 million parameters and takes 12 minutes per object on average, compared with 7.40 million and 8 minutes for FlexiCubes. We demonstrate coarse edits followed by local refinements and texture transfer between regions of the same object.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.GR",
+    "cs.CV"
+  ]
+}

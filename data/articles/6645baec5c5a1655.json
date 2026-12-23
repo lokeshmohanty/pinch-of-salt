@@ -1,0 +1,13 @@
+{
+  "id": "6645baec5c5a1655",
+  "title": "TopoAgri: Agricultural Parcel Delineation with Semantic-Guided Diffusion and Topologically Consistent Polygonization",
+  "link": "https://arxiv.org/abs/2609.07520",
+  "description": "arXiv:2609.07520v2 Announce Type: replace \nAbstract: Agricultural parcel polygons play a fundamental role in geospatial applications such as precision agriculture, land administration, and crop monitoring. Beyond regular polygon geometry and low vertex redundancy, practical parcel maps should avoid topological conflicts among parcels and preserve common boundaries between adjacent fields, which are common in agricultural landscapes. Yet this topological requirement remains largely unresolved: segmentation-based methods mainly produce parcel masks or raster boundary cues and rely on heuristic raster-to-vector conversion, instance- and contour-based methods reconstruct parcels independently, and recent vector-oriented methods improve polygon regularity and reduce vertex redundancy but still do not explicitly recover adjacent parcels from a shared topological structure. To address this gap, we propose TopoAgri, a semantic-guided diffusion framework for topologically consistent agricultural parcel vectorization. It combines joint edge--vertex latent diffusion with supervised multi-cue conditioning to generate spatially aligned edge and vertex primitives for subsequent topology-aware polygon reconstruction. A topology-aware polygonization method then reconstructs regular parcel polygons with low vertex redundancy from a common planar graph, enabling adjacent predicted parcels to reuse shared boundaries and avoid mutual interior intrusion. Extensive experiments on the AI4SmallFarms and iFLYTEK datasets evaluate pixel-level coverage, geometric fidelity, object-level correctness, internal topological validity, and reference shared-boundary recovery. The results show strong performance across these aspects: all test tiles pass strict vector topology validity checks, and our method achieves the highest shared edge recall among the compared methods. The source code and pretrained model weights are available at https://github.com/HeinzJiao/TopoAgri.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

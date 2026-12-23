@@ -1,0 +1,13 @@
+{
+  "id": "d047c6c1a8cd519a",
+  "title": "Small First, Large on Demand: Real-Time Formula Recognition with a Multimodal LLM Cascade",
+  "link": "https://arxiv.org/abs/2612.32425",
+  "description": "arXiv:2612.32425v1 Announce Type: new \nAbstract: Converting screenshots or photographs of typeset and handwritten formulas into editable LaTeX on personal devices demands sub-second latency on laptop CPUs without sending images off device, alongside high accuracy across varied typography and handwriting. We present screen2tex, a local formula recognition system built around a confidence-routed cascade. Every input runs first on the CPU through a compact quantized encoder-decoder student model with verified blockwise parallel decoding, a repetition guard, and integrated LaTeX syntax repair. On desktops with a local GPU, a calibrated confidence estimator selectively escalates uncertain predictions to an on-device multimodal LLM (MLLM) teacher under a fixed latency deadline. Rather than relying on teacher distillation, both models train directly on ground-truth labels from a unified offline data engine spanning synthetic browser and slide renderings, real scientific page crops localized via paired standard and color-coded compilations, and simulated handwritten captures. To stabilize training across mixed-domain batches and handle complex expressions, we combine group normalization, tight foreground cropping, and targeted long-formula training data. For reliable evaluation, we introduce a pixel-level render-exact metric alongside standard visual matching to catch font and structural errors, and we audit public benchmarks and open recognizers for data leakage to isolate uncontaminated test splits. On a laptop CPU, the 104.4M-parameter student achieves 0.51 s 95th-percentile end-to-end latency, delivers strong typeset accuracy, and surpasses open document-parsing MLLMs an order of magnitude larger on every public handwriting benchmark. Selective GPU escalation yields further accuracy gains across both typeset and handwritten formulas. We publicly release the quantized student weights on Hugging Face.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "75f92c35890a8fd9",
+  "title": "MatVLA: Material Knowledge to Action in Vision-Language-Action Models",
+  "link": "https://arxiv.org/abs/2612.33271",
+  "description": "arXiv:2612.33271v1 Announce Type: cross \nAbstract: When people pick up an object, the material they see shapes where the hand goes and how firmly it closes, without conscious thought. Vision-language-action (VLA) models inherit knowledge of materials from their vision-language model (VLM), yet every object is gripped with the same default force. The knowledge stays in words about whole objects, whereas a grasp needs it for each part and as a force. We present MatVLA, which delivers material knowledge to action without retraining the policy. We build a dataset of 2,742 objects with 5,772 automatically labeled parts and train adapters and heads on the VLM inside the VLA to predict the material and fragility of every part and the mass of the object. The predictions give each part a window of safe grip forces. This force map guides the flow-matching sampler toward the part with the widest window and keeps the grip force within it, while a short lift measures the load from joint torques alone and updates the window. On our benchmark of 160 RoboCasa scenes with fragile, slippery, narrow-window, and look-alike objects, MatVLA raises the damage-free success of a frozen $\\pi_{0.5}$ from 18.1% to 61.9%, against 32.5% for the strongest of eight baselines, and ranks first on all four sets.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1486fdc5f0b7ed50",
+  "title": "Linden: Linear-Typed Agent Collaboration",
+  "link": "https://arxiv.org/abs/2612.32083",
+  "description": "arXiv:2612.32083v1 Announce Type: cross \nAbstract: Language-model agents increasingly collaborate over shared files, tools, and subagents, but common sandboxes provide mostly static authority boundaries and make reallocating authority as collaboration evolves difficult. We present Linden, a system for agent collaboration grounded in linear types. Linden represents each resource and its update authority as a linear value---one that cannot be duplicated and must be consumed exactly once---enforcing unique ownership while permitting explicit transfer. Resource versions and collections follow the same discipline; a read-only projection and Share monad support runtime-mediated observation without conveying update authority. Humans, agents, and terminals form a participant tree that constrains lifecycle control and resource transfer while allowing flexible communication. We formalize Linden in a core calculus and prove type safety, unique ownership, role authenticity, capability confinement, and atomic observation. An executable language and runtime authority manager enforce these guarantees. We evaluate Linden through semantic tests, microbenchmarks, general-purpose terminal tasks, small-team coding, and large-scale collaboration. On Terminal-Bench 2.1, Linden with delegation improves success by 8.1 percentage points over a conventional sandbox. On CooperBench Flash, Linden-Coop exceeds Pi-Coop by 3.4 points, while Linden-Team attains the highest evaluated success rate, 89.7%, including against Shepherd. On Silo-Bench's common completed set, Linden reaches 76% success, 28 points above the strongest baseline, and coordinates 100 agents in a chain task through direct handoffs and independent recomputation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.MA",
+    "cs.AI",
+    "cs.PL"
+  ]
+}

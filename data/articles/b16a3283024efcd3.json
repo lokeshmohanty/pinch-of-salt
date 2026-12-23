@@ -1,0 +1,14 @@
+{
+  "id": "b16a3283024efcd3",
+  "title": "PedestrianDiffusion: Spectral Noise-Conditioned Dense Pedestrian Inertial Motion Estimation",
+  "link": "https://arxiv.org/abs/2607.03349",
+  "description": "arXiv:2607.03349v2 Announce Type: replace-cross \nAbstract: Accurate pedestrian inertial estimation using consumer-grade microelectromechanical systems (MEMS) remains challenging because sensor noise, bias, device heterogeneity, placement variation, and integration drift accumulate under unconstrained motion. This paper presents PedestrianDiffusion, a spectral noise-conditioned framework for estimating dense linear velocity and Euler-angle rate from inertial measurement unit (IMU) windows. The reported accuracy characterizes the complete trained model, including its auxiliary metadata branch, rather than a metadata-free model. The method operates on time-frequency representations and enforces dual-domain motion consistency. The training noise horizon is decoupled from the number of inference evaluations; in the evaluated strongly conditioned setting, a single terminal-noise evaluation gives the best measured accuracy-efficiency tradeoff. Experiments on OxIOD, RIDI, RoNIN, and TLIO include controlled single-dataset and joint multi-dataset comparisons using matched splits and evaluation pipelines. In the hybrid benchmark, PedestrianDiffusion lowers pooled position absolute trajectory error by 14.7% and one-minute relative trajectory error by 13.7% relative to the best reproduced baseline for each metric. When the dataset-provided orientation is replaced at test time by an extended Kalman filter initialized from the first reference orientation, the pooled position absolute trajectory error increases by only 3.4%; the method is therefore intended for systems that provide a reliable gravity-aligned frame. CPU-only ONNX Runtime measurements on a Raspberry Pi 5 take 212.3 ms for the exported PD denoiser forward pass, corresponding to an amortized 2.12 ms per state; because STFT preprocessing and inverse-STFT reconstruction are excluded, this is a lower bound rather than evidence that the full block meets the one-second period.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "8820e718ccbe14e8",
+  "title": "VERDICT: Unleashing Cross-Method Complementarity for Spatio-Temporal Video Grounding through Debate",
+  "link": "https://arxiv.org/abs/2612.33068",
+  "description": "arXiv:2612.33068v1 Announce Type: new \nAbstract: Spatio-temporal video grounding (STVG) aims to localize the spatio-temporal tube in a video according to a given natural language query. Existing research has primarily focused on improving individual STVG models. However, different methods often exhibit complementary strengths and weaknesses due to distinct modeling paradigms. Fixed rules such as majority voting and score averaging ignore how predictor reliability varies across videos and scenes. Structured debate offers a sample-adaptive alternative, but generic timestamp-level debate is poorly suited to STVG: its decision space is restricted to candidate endpoints, free-form evidence is often unverifiable and dominated by explicit action cues, and holistic judges struggle to assess both visual faithfulness and decision relevance. To overcome these challenges, we propose Verified Evidential Reasoning over Disputed Intervals for Collaborative Spatio-Temporal Video Grounding (VERDICT), a training-free debate framework for adaptively aggregating heterogeneous STVG predictions. Given multiple temporal predictions, Consensus-Aware Region Decomposition (CARD) partitions the video into consensus, disputed, and irrelevant regions and divides disputed regions into short clips for local include-or-exclude decisions. For each clip, Multi-Perspective Evidential Debate (MED) uses visual prompts to elicit evidence for and against inclusion from three core perspectives (Entity, Action, and Continuity). Finally, R$^2$ Scoring evaluates each argument in terms of Reliability and Relevance, suppresses unsupported or irrelevant evidence, and aggregates verified arguments to refine temporal boundaries and produce the final spatio-temporal tube. Experiments on HC-STVG and VidSTG demonstrate that VERDICT outperforms both the constituent methods and conventional ensemble strategies across diverse method combinations, validating its robustness and generality.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

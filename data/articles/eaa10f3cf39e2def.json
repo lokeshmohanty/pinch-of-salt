@@ -1,0 +1,13 @@
+{
+  "id": "eaa10f3cf39e2def",
+  "title": "CRAFT: Clinical Reward-Aligned Finetuning for Medical Image Synthesis",
+  "link": "https://arxiv.org/abs/2605.12650",
+  "description": "arXiv:2605.12650v2 Announce Type: replace \nAbstract: Adapting a pretrained text-to-image diffusion model to a medical domain requires samples that show the requested condition. Standard adaptation trains the model only to reconstruct real images by denoising. CRAFT adds three critic scores: Does the image match an LLM-written description? Does it match the condition's checklist? Does a classifier trained on real images assign the requested condition? These scores are backpropagated into the generator during training. In blinded chest X-ray diagnosis, physician balanced accuracy (BA) rises from a near-chance 25.4% with standard adaptation (TI+LoRA) to 46.3% with CRAFT, compared with 62.5% on real images. The gain comes from feedback: continuing reconstruction alone lowers an independent classifier's accuracy, while adding feedback raises it. Automatic recognition and physician preference favor CRAFT across dermatology, chest radiography, breast histopathology, and retinal imaging. Adapted medical generators should be trained and checked on whether samples show the requested condition, beyond appearance alone.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

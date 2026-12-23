@@ -1,0 +1,13 @@
+{
+  "id": "a05ade4aeba1a4d4",
+  "title": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+  "link": "https://arxiv.org/abs/2612.33969",
+  "description": "arXiv:2612.33969v1 Announce Type: new \nAbstract: In vision-language navigation (VLN) with vision-language-action (VLA) models, agents must continually make timely decisions under a limited context budget. Existing efficient VLN systems often compress time through sparse frame selection, while visual-token pruning methods reduce within-frame content according to relevance or redundancy. This frame-then-token treatment can allocate capacity to repeated views, exclude transient evidence before token selection, and overlook the asymmetric roles of current perception and historical memory. To address these limitations, we propose \\textbf{Event-Structured Visual Memory Compression}, a training-free framework with two components: \\textbf{Novelty-Guided Event Anchoring} selects event anchor frames from the candidate history to capture key moments whose visual content is not already covered by the current observation and previously selected anchors, and \\textbf{Anchor-Bounded Spatio-Temporal Compression} uses the ordered anchors to delimit intervals in which tokens from every anchor and intermediate frame compete for a shared budget. The method keeps the current observation intact and requires neither action-query attention nor additional vision-encoder passes. On R2R-CE val-unseen, our method improves StreamVLN's success rate by \\(2.72\\) percentage points with \\(62.2\\%\\) fewer visual tokens, reducing profiled refresh FLOPs and refresh latency by \\(64.1\\%\\) and \\(25.4\\%\\), respectively.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

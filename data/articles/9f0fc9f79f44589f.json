@@ -1,0 +1,13 @@
+{
+  "id": "9f0fc9f79f44589f",
+  "title": "ViT4CD: A Simple Baseline for Change Detection with Frozen Vision Transformers",
+  "link": "https://arxiv.org/abs/2612.32889",
+  "description": "arXiv:2612.32889v1 Announce Type: new \nAbstract: Bi-temporal change detection (CD) localizes changes between two images of the same scene acquired at different times. Applications include urban growth monitoring and robotic navigation. Many supervised CD methods jointly train image encoders and specialized modules for cross-temporal interaction. We find that a strong pretrained vision transformer (ViT) can simplify both task-specific feature learning and cross-temporal modeling while maintaining high accuracy. Building on this finding, we propose ViT4CD, a simple yet effective CD baseline. For task-specific feature learning, ViT4CD freezes a shared plain ViT and adapts its features through image-conditioned modulation learned from change annotations. Features from different depths form a multiscale pyramid for each image. A lightweight condition encoder extracts image-specific cues. At each scale, a residual head refines these cues to generate gains and biases that rescale and shift the ViT features. For cross-temporal modeling, ViT4CD concatenates the two modulated feature maps with their absolute difference and applies just two convolutional layers. A compact feature pyramid decoder combines multiscale responses to predict a binary change mask. With only 3.47 million trainable parameters, ViT4CD-B achieves F1 scores of 92.33\\%, 84.64\\%, 95.28\\%, 83.82\\%, and 79.50\\% on LEVIR-CD, SYSU-CD, WHU-CD, VL-CMU-CD, and PSCD, respectively. The code is available at https://github.com/TingfengXian/ViT4CD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

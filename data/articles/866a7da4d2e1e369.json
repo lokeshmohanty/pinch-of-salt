@@ -1,0 +1,14 @@
+{
+  "id": "866a7da4d2e1e369",
+  "title": "The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents",
+  "link": "https://arxiv.org/abs/2612.32538",
+  "description": "arXiv:2612.32538v1 Announce Type: cross \nAbstract: Computer-Using Agents (CUAs) interact with graphical user interfaces to perform tasks on behalf of users. Researchers are developing CUAs for long-horizon tasks, from managing workflows across applications to controlling laboratory instruments. Repeatedly processing the growing history of screenshots, extracted text, and actions increases token consumption and can exhaust the context window. Cropping screenshots and summarizing earlier interactions reduce this overhead but may discard information needed to authorize subsequent actions. We call this security-relevant context loss. Since recovering lost evidence can require additional steps, we formulate a joint execution and context optimization problem that minimizes cumulative input tokens while enforcing security policies and maintaining authorized task completion. We prove that maximizing weighted fact coverage under a token budget is NP-hard even for known execution trajectories. We introduce LedgerGate, which preserves security-relevant information independently of context compaction and verifies authorization before consequential actions. Across 288 baseline trials involving document sharing, invoice payment, and role assignment, retaining only the last three screenshots reduced input tokens by 39.7% for Claude Opus and 24.4% for Qwen relative to full history. Opus's authorized completions fell from 24 to 8, while Qwen completed all 24 with 120 additional calls. In 96 separate LedgerGate trials, where combined token counts were unavailable, Opus completed 23 authorized requests and Qwen all 24. Both correctly stopped every prohibited request with roughly twice the calls of full history.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

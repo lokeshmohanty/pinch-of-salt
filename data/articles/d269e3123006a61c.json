@@ -1,0 +1,13 @@
+{
+  "id": "d269e3123006a61c",
+  "title": "What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models",
+  "link": "https://arxiv.org/abs/2612.32332",
+  "description": "arXiv:2612.32332v1 Announce Type: new \nAbstract: Geospatial foundation models (GFMs) are increasingly used for semantic segmentation of satellite imagery, where labels are scarce and expensive. However, the standard segmentation heads decode from the encoder tokens alone, which are 8 to 32 times coarser than the input, and recover the input resolution by interpolation, so that class boundaries are placed at the token scale rather than at the pixel scale. To address this, we propose IGLOO, a lightweight image-guided segmentation head that follows a simple division of labour: what is in a region is read from the encoder tokens, where its boundaries lie is read from the pixels. Specifically, a thin convolutional branch extracts multi-scale detail from all spectral bands of the input, including those the encoder never saw during pre-training. A gated decoder then fuses the projected encoder features with this detail at every scale down to the input resolution, where every pixel is classified without interpolating logits. Extensive experiments on seven multispectral datasets with five GFMs that differ in pre-training strategy, input bands and patch size demonstrate that IGLOO achieves, on average, the best mIoU and boundary IoU with every GFM, outperforming both feature-only and image-aware heads, with 34x fewer parameters than the standard UPerNet head. The code is available at https://github.com/giu-guarino/IGLOO.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

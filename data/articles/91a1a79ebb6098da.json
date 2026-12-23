@@ -1,0 +1,15 @@
+{
+  "id": "91a1a79ebb6098da",
+  "title": "IPD: Iterative-Prompt Distillation for Online Domain Adaptation",
+  "link": "https://arxiv.org/abs/2612.10844",
+  "description": "arXiv:2612.10844v3 Announce Type: replace-cross \nAbstract: Adapting a language model under a tight compute budget typically forces a choice between prompt optimization, which freezes weights and carries long searched instructions into every inference call, and online RL such as GRPO, which updates weights under a fixed prompt but requires costly multi-rollout exploration from binary rewards. We introduce Iterative-Prompt Distillation (IPD), an online self-distillation framework that internalizes evolving textual guidance into LoRA weights and discards all guidance at deployment. At each step, the student generates one rollout under a 6-token default prompt. Whenever it errs, a frozen snapshot of the same model conditioned on an evolving textual playbook or per-query feedback runs a single greedy pass to provide verified token-level supervision via a three-term KL loss. Across seven benchmarks on Qwen3-0.6B and Qwen3.5-4B, IPD raises three-domain accuracy by 13-15% with zero test-time prompt overhead, matches GRPO in half the time using 4.5-5.4x fewer rollouts, and matches one-round GEPA distillation at 15.9x lower cost, while aiding low-epoch SFT and surpassing GRPO at 2.8x lower cost on gold-free IFEval.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ]
+}

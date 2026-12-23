@@ -1,0 +1,13 @@
+{
+  "id": "c663a5fb56b77b46",
+  "title": "Manifold Signatures: Detecting AI-Generated Images from Diffusion Inversion Geometry",
+  "link": "https://arxiv.org/abs/2612.32017",
+  "description": "arXiv:2612.32017v1 Announce Type: new \nAbstract: We propose Manifold Signatures, an AI-generated image detector that uses a frozen diffusion model as a diagnostic probe. Existing diffusion-based detectors typically reduce the probe response to endpoint reconstruction error, static residual maps, or coarse trajectory summaries. Manifold Signatures retains the full deterministic DDIM inversion path and extracts two complementary signatures. Trajectory posture decomposes each latent update into components aligned with and orthogonal to the probe's predicted denoising direction, capturing how the probe moves across inversion steps. Spatial drift preserves round-trip and stage-wise latent residuals across the spatial grid, revealing where localized inconsistencies remain after inversion and reconstruction. We combine the two streams by adding their log-odds without learned fusion weights or source-specific tuning. Our training and validation pool contains 25K real ImageNet images and 25K synthetic images from SD 1.4, SD 3.5, and Flux.1. Across eight held-out open-weight and commercial generators and the cross-dataset Chameleon benchmark, Manifold Signatures achieves a mean AUC of 92.0% and a mean TPR of 58.3% at 1% FPR, compared with 79.6% and 37.7%, respectively, for the strongest baseline, DTAD. Replacing the probe-defined reference axis with random directions degrades posture detection. Early inversion steps provide informative posture cues for several mismatched sources, while the tested probe-cognate sources benefit from late-step measurements. Adding intermediate snapshots improves aggregate AUC over round-trip-only features under the diagnostic protocol.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

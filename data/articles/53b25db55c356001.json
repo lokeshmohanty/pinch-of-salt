@@ -1,0 +1,14 @@
+{
+  "id": "53b25db55c356001",
+  "title": "Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training",
+  "link": "https://arxiv.org/abs/2612.32767",
+  "description": "arXiv:2612.32767v1 Announce Type: cross \nAbstract: Continual pre-training (CPT) on long chain-of-thought (CoT) trajectories offers a promising route toward stronger reasoning base models, yet extending this paradigm to multimodal models raises an unresolved question: How should the vision encoder and modality aligner be updated during multimodal CPT? We observe that multimodal CoT trajectories are commonly dominated by text-only reasoning, with relatively few tokens devoted to visual observations. Gradients from text-only reasoning steps may interfere with visual learning when all tokens contribute equally to vision encoder updates. To address this issue, we introduce VS-CPT, a coarse-to-fine selective visual update framework for large-scale multimodal CPT. Specifically, VS-CPT first uses a lightweight classifier to isolate visual-reading spans, then scores fine-grained visual sensitivity within them via the Jensen-Shannon divergence between original and corrupted-image predictive distributions. These scores are mapped into token-level weights that selectively guide ViT and Aligner updates while the LLM learns the full chain. On Qwen3.5-9B-Base and Qwen3.5-35B-A3B-Base, VS-CPT assigns nonzero visual weights to approximately 12% of answer tokens. Across eight multimodal benchmarks, it achieves mean accuracies of 74.24% and 76.57%, outperforming full-chain CPT by 2.69 and 1.77 percentage points, respectively.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

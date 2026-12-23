@@ -1,0 +1,13 @@
+{
+  "id": "22fc10bb6dcc31a6",
+  "title": "Whose Face Is It Anyway? A Multi-Model Audit of Facial Affect Recognition on Children, and Why the Gap Is the Head, Not the Features",
+  "link": "https://arxiv.org/abs/2610.08279",
+  "description": "arXiv:2610.08279v2 Announce Type: replace \nAbstract: Facial affect models are trained almost entirely on adults, yet are increasingly applied to children in education, health, and developmental research. We present a controlled, multi-model audit of five AffectNet-pretrained expression models (EmoNet, EmotiEffLib, DDAMFN++, OpenFace 3.0, LibreFace) on children, across four child image datasets, the AffectNet-8 validation set, and two spontaneous child video datasets, through one shared pipeline. Three findings emerge. First, the child gap is shared across architectures: every model degrades from posed studio faces to the other collections and shares the fear$\\rightarrow$surprise confusion. Second, it is concentrated: open-mouth faces (read as surprise, correlating with the AU26 jaw drop) degrade for all five models, the only subgroup effect that survives multiplicity correction; lower accuracy for South-Asian children and averted gaze is exploratory, and measured skin tone shows no detectable association. Third, the gap is diagnosable: a linear probe on frozen features reaches 0.75-0.91 on unseen children versus 0.48-0.66 zero-shot, while the identical probe on adults gains nothing, so classifier-head mismatch is a large, correctable part of the error, whereas dimensional valence/arousal regression degrades sharply under domain shift. Building on this, recalibrating only the head on a little target data recovers $+0.13$ to $+0.28$ on the two largest child sets across all five models at negligible adult cost, though the gain is in-distribution and does not transfer across child collections.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "0108db59c80da49c",
+  "title": "The Undetected Damage of Quantization on Retrieval and How to Fix It",
+  "link": "https://arxiv.org/abs/2609.24322",
+  "description": "arXiv:2609.24322v3 Announce Type: replace-cross \nAbstract: We show that a quantized model that keeps its classification accuracy still changes 33 to 46% of its top-1 retrieval results, and that aggregate ranking metrics reveal only part of this damage. We tie this failure to the gap between the two highest model scores. In classification, the model chooses among a few classes that are far apart, so this gap is usually wide. In retrieval, it chooses among thousands of documents, many of them similarly relevant, so the gap is usually small. The gap can be measured without labels. Before deployment, it predicts which models quantization will break, and after deployment, which of the quantized model's answers to trust. That gap motivates a different fix in each task. In retrieval, giving the extra bits of a 3.5-bit budget to the layers whose quantization moves the gap most recovers up to three-quarters of the benefit of going from 3 to 4 bits. In classification, routing the few low-gap inputs to the full-precision model recovers most of the lost accuracy at a fraction of the cost.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

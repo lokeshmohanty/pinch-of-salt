@@ -1,0 +1,13 @@
+{
+  "id": "02a3a84a52c86b58",
+  "title": "Adapting Human Mesh Recovery with Collaborative Vision-Language Feedback",
+  "link": "https://arxiv.org/abs/2502.03836",
+  "description": "arXiv:2502.03836v2 Announce Type: replace \nAbstract: Monocular human mesh recovery (HMR) faces an inherent projection bottleneck: 2D keypoints anchor image alignment, yet perspective projection erases depth and degrades under occlusion. Natural language captures complementary 3D spatial order, such as limb crossing and torso lean, but converting text into coherent pose updates without disturbing global alignment remains nontrivial. We introduce CoVL, a plug-and-play adapter translating five-part vision-language descriptions into a generative 3D signal via an offline text-conditioned pose diffusion prior with classifier-free guidance (CFG). Inside a 5-step local DDIM loop over a frozen denoiser, CoVL masks root orientation and scales CFG updates by per-limb keypoint uncertainty, letting 2D geometry govern confident joints while language disambiguates occluded limbs. Across HMR2.0, CameraHMR, and PromptHMR on Human3.6M and 3DPW, CoVL consistently lowers 3D pose error and temporal jitter (up to 2.54 mm PA-MPJPE and 2.14 mm PVE), with ablations verifying semantically aligned gains.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "680d367c25034567",
+  "title": "QDTer: A quantized distilled ternary decomposition for onboard object detection on Nano-UAVs",
+  "link": "https://arxiv.org/abs/2612.32390",
+  "description": "arXiv:2612.32390v1 Announce Type: cross \nAbstract: Nano unmanned aerial vehicles (UAVs) operate in confined spaces shared with humans, but strict size, weight and power limits force perception onto lightweight companion single-board computers, where even nano YOLO variants strain memory and latency budgets. We propose Quantized Distilled Ternary Decomposition (QDTer), a mixed-precision scheme that compresses most convolutional kernels to ternary precision and leaves a few precision-sensitive layers, such as pointwise and DFL layers, at full precision. Each eligible kernel is factorized into a single separable pair of ternary factors, one for the kernel width and one for all remaining dimensions, modulated by a per-output-channel scaling vector and optimized with a straight-through estimator. This avoids the matrix inversion and fragile Hessian-based coefficient estimation of Binary Quadratic Quantization (BQQ). A relational feature-distillation stage transfers the channel-correlation structure of a frozen full-precision teacher to mitigate accuracy loss. At deployment, a reconstruction-free separable engine executes each decomposed layer as two sequential ternary convolutions without materializing dense kernels. On the nano variants of YOLOv8, YOLOv11 and YOLOv12, QDTer reduces serialized model size by up to 49% (YOLOv8n) and achieves up to 2.16x the single-thread CPU throughput, with an explicit trade-off between accuracy and resource footprint. Deployed end-to-end on a custom-built nano-UAV with a Raspberry Pi 5, the compressed detectors reduce peak RAM usage and remain deployable on a single CPU core. QDTer thus provides a practical path for low-bit object detection on resource-constrained nano-UAVs while preserving computational headroom for other onboard autonomy functions.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

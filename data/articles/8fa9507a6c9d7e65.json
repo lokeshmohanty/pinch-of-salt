@@ -1,0 +1,14 @@
+{
+  "id": "8fa9507a6c9d7e65",
+  "title": "RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising",
+  "link": "https://arxiv.org/abs/2612.25853",
+  "description": "arXiv:2612.25853v2 Announce Type: replace-cross \nAbstract: Realistic noise synthesis enables scalable training of low-light RAW denoisers by generating training pairs from clean images, reducing the need for costly paired image acquisition. However, conventional physics-based approaches may fail to capture complex sensor noise, while diffusion-based methods are computationally expensive when generating large synthetic datasets. We propose RAPID, an efficient generative framework for RAW noise synthesis with Physics-Initialized Dynamics. RAPID uses conditional flow matching to learn transport dynamics from a physics-based noise prior to the real sensor noise distribution. Because the prior already captures the dominant noise statistics, the learned dynamics are easier to integrate, enabling high-quality synthesis with few sampling steps. We further introduce a pseudo-online training strategy that progressively refreshes a synthetic data pool during denoiser training, increasing noise diversity at a manageable generation cost. RAPID supports noise synthesis both with and without additional calibration frames. Extensive experiments demonstrate high-fidelity noise synthesis and state-of-the-art denoising results, with a 33.5x sampling speedup over the diffusion-based baseline. RAPID also maintains strong performance with limited paired training data and supports adaptation to new sensors through few-shot fine-tuning.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV"
+  ]
+}
