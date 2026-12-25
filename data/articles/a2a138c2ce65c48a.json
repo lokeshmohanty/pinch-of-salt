@@ -1,0 +1,15 @@
+{
+  "id": "a2a138c2ce65c48a",
+  "title": "Two Missing Facts: Knowledge-Equal Evaluation of a Context Layer on Two Benchmarks",
+  "link": "https://arxiv.org/abs/2609.22259",
+  "description": "arXiv:2609.22259v2 Announce Type: replace-cross \nAbstract: Data agents are increasingly given a context layer, such as a semantic layer or a data contract, and its value is measured by running the agent with and without it. That comparison mixes two effects: the knowledge the layer adds and the tools that deliver it. The difference matters, because knowledge can often be written into documentation a team already has. We separate the two for one layer, a data contract that agents query through lookup tools. On the hard tasks of the DABStep benchmark, three models are 20 to 41 percentage points more accurate with the contract than with the benchmark's own manual. The tools alone do not produce this gain: emptied of its knowledge, the contract did not reproduce it on any of seven models. Stating two missing facts is enough to close most of it. The manual never says that an empty list in a fee rule means \"all\", or that the fees of all matching rules add up. Six added sentences saying so close 90% of the gap on one model and all of it on the other two; a placebo note, tested on the first model, made no difference. Once the contract and the prompt state the same facts equally plainly, we detect no accuracy advantage for looking them up over pasting them in, on DABStep, on LiveSQLBench or on two sets of questions we constructed. Lookup does become cheaper as the contract grows: at four databases, pasting costs 1.7 to 2.4 times as much. Two facts will not always be enough. LiveSQLBench's documentation leaves the answer open on 132 of 302 tasks, by two model raters' judgment, but the gaps seem specific to each task. We conclude that a context layer should be compared with a baseline that holds the same knowledge; otherwise the comparison may credit the layer for what the documentation left out.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.DB"
+  ]
+}

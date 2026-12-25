@@ -1,0 +1,14 @@
+{
+  "id": "5a07f02f53f2db63",
+  "title": "Centric Autoencoders: Radius-Based Anomaly Detection through Radial Deformations of Feature Space",
+  "link": "https://arxiv.org/abs/2203.15884",
+  "description": "arXiv:2203.15884v3 Announce Type: replace-cross \nAbstract: Autoencoders are commonly used for anomaly detection by thresholding their reconstruction error. We study a different, geometric criterion: the distance (radius) of each point from the center of mass of the normal class. Radius-based classification can be applied directly in the input space, and it can be improved by radial deformations, that is, per-feature compressions or expansions of the axes around the center. We optimize the deformation factors with a supervised greedy search and with an angular gradient ascent on the hypersphere of factor vectors. We then introduce centric autoencoders (cAEs): autoencoders that classify their inputs by the radius of their outputs and are trained with a radial loss that penalizes changes in radius. We show that output activation functions can create artifacts, which we call compensation antennas, and propose two remedies: the centripetal autoencoder (cpAE), trained on a uniformly compressed training set, and the expanded-input cAE (EIcAE), which radially expands its inputs at prediction time and is equivalent to the cpAE in the zero-bias limit. Finally, the deformed-output cAE (DOcAE) combines an unsupervised cAE with a supervised radial deformation of its output. On a synthetic dataset, the AUROC rises from 93.4\\% for a standard reconstruction-error autoencoder to 99.5 % for the DOcAE. On a public credit-card fraud dataset and four proprietary banking datasets, cAEs outperform the standard autoencoder in every case, while the supervised radial deformation alone remains the strongest single method. Because the cAE needs no anomaly labels, it can still flag previously unseen types of fraud.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

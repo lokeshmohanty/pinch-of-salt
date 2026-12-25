@@ -1,0 +1,14 @@
+{
+  "id": "1b73a260f90c362f",
+  "title": "Sub-0.3M Parameters for Real-Time Colonoscopic Polyp Segmentation: A Bottom-Up Ultra-Lightweight Architecture for Resource-Limited Clinical Settings",
+  "link": "https://arxiv.org/abs/2602.04381",
+  "description": "arXiv:2602.04381v3 Announce Type: replace-cross \nAbstract: Real-time polyp segmentation is essential for early colorectal cancer detection, yet current deep learning models require GPU acceleration, limiting deployment in resource-limited settings. We introduce UltraSeg, a family of bottom-up CPU-native segmentation models operating under 0.3M parameters, establishing a strong and reproducible baseline for extreme-compression polyp segmentation. The core variants, UltraSeg-108K (0.108M) and UltraSeg-130K (0.130M), replace parameter-heavy components with grouped multi-rate dilated convolutions and attention-gated cross-layer fusion, while a scaled 4.38M variant tests architectural scalability. Evaluated on six public polyp segmentation datasets (four development, two external) at 256*256 and 352*352 resolutions, UltraSeg-130K achieved Dice above 0.8 at both resolutions with the segmentation network alone exceeding 50 FPS at 256*256 and approximately 30 FPS at 352*352 on a single CPU core. It substantially outperformed all evaluated sub-0.3M baselines and approached or exceeded UNet-Medium (7.76M parameters) on zero-shot external validation while using only 1.7% of its parameters. When scaled to 4.38M parameters, UltraSeg achieved accuracy competitive with standard U-Net baselines while maintaining an order-of-magnitude parameter advantage. These results indicate that useful accuracy with real-time CPU inference is achievable under severe parameter constraints, providing a baseline for resource-limited settings and motivating future clinical validation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

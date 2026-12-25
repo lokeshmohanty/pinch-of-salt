@@ -1,0 +1,15 @@
+{
+  "id": "9ba3c183cddc9ca5",
+  "title": "Why Can More Uncertain Language Models Generate Less Diverse Outputs?",
+  "link": "https://arxiv.org/abs/2612.36575",
+  "description": "arXiv:2612.36575v2 Announce Type: replace-cross \nAbstract: Increasing token entropy is a common way to encourage exploration in on-policy reinforcement learning. The intuition is that more randomness at each step should lead to more diverse responses. Yet higher token entropy can coincide with more similar token frequencies across responses. The key is how long a random choice influences later tokens. When memory is limited, local fluctuations tend to average out over a long response. With enough memory, responses can converge because the model infers a common writing style from the prompt. In a two-style Bernoulli mixture, we prove that for sufficiently long prompts, an intermediate memory window maximizes token-frequency variance across responses to the same prompt. This window grows logarithmically with response length. A finite-state calculation predicts this window to within one token in all 288 comparisons across 72 trained Transformers. The context window determines how much history a model can see. Model capacity affects how effectively it uses that history. In controlled experiments with the same context window, narrower Transformers have higher token entropy during generation. Their larger local fluctuations produce more variation in token frequencies across short responses. Wider models sustain stronger correlations across positions, allowing early differences to persist. For long responses, the ordering reverses and frequency variance is higher in the wider models. By modeling the learning dynamics, we predict the crossover length before training. In Pythia-160M and Pythia-410M, restricting context to 16 tokens raises mean next-token entropy on shared prefixes. Individual responses contain more distinct tokens on average, yet token-frequency variance across responses falls by 49% and 36%, respectively. Weaker covariance across text blocks accounts for most of both declines.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "991437f3979cb376",
+  "title": "PerturbOracle: Predicting Perturbation-Specific Responses via Biological Knowledge Kernels",
+  "link": "https://arxiv.org/abs/2611.37414",
+  "description": "arXiv:2611.37414v2 Announce Type: replace-cross \nAbstract: Predicting how unseen perturbations alter gene expression requires separating each target gene's typical response from the perturbation-specific effect on that gene. A training-only gene prior capturing only the first component already attains 0.8814 differential-expression (DE) Macro-F1, surpassing all baselines scored on the full query set. Diagnosing existing paradigms reveals distinct failure modes: LLM mechanistic reasoning stays near chance within each gene, retrieval LLMs rely on sparse binary labels while ignoring dense continuous responses and overriding reliable priors, and continuous predictors misestimate gene means or contrast amplitudes or remain globally miscalibrated on DE. We introduce PerturbOracle, a lightweight method without a language model or GPU that completes training and inference within minutes on a standard CPU. PerturbOracle anchors on training gene means, transfers dense signed and magnitude contrasts through a biological knowledge kernel, and maps them to calibrated DE and direction-of-change (DIR) decisions. Across four PerturbQA cell lines, it outperforms all evaluated baselines, reaching 0.8941 DE and 0.8722 DIR Macro-F1 and improving within-gene balanced accuracy by 3.71 and 4.41 percentage points over the strongest baseline, while also leading on an unseen cell line and unseen compounds. Because contrast transfer is closed-form and linear, each prediction decomposes exactly into contributions from curated pathways, protein complexes, functional annotations, interaction partners, and training perturbations. In retrospective target and compound virtual screening, PerturbOracle achieves the highest hit enrichment with fewer training perturbations and smaller validation budgets. Code: https://github.com/Cyto-System/Cyto.Perturbation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

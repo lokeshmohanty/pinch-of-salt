@@ -1,0 +1,13 @@
+{
+  "id": "e53e3ce9460e9ed3",
+  "title": "Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools",
+  "link": "https://arxiv.org/abs/2609.05441",
+  "description": "arXiv:2609.05441v2 Announce Type: replace \nAbstract: Long-term memory for large language model (LLM) agents is usually evaluated with conversational recall benchmarks, which score answers about past dialogue rather than whether remembered facts change what a tool-using agent does. We present MERIT, a benchmark that measures the marginal utility of agent memory under explicit cost accounting. MERIT provides episodic tool-use tasks in three domains whose dependence on earlier episodes is leak-checked at generation time and scored on world state, a difficulty ladder that ends in updated-fact recall, controlled memory corruption, and full token metering, including memory-side calls. Across 98,590 scored episodes, including a preregistered three-model grid with three seeds per model, the leak check holds (no-memory success on 9 of 2,970 dependent probes). On updated facts, embedding retrieval ranked by similarity alone is unreliable (0.37-0.92), whereas a fact store and LLM summarization, which overwrite state, reach 0.80-1.00. These failures are rarely retrieval misses: 73% are actions on the stale value while the current value is also in context. A counterfactual replay that only reorders the same retrieved content shows that presentation causes them (chronological order raises success from 0.59 to 0.88). As grid conditions, temporal ordering and recency weighting raise retrieval success by 0.11-0.46, and resolving conflicting retrieved notes with an LLM by 0.26-0.43, matching the overwriting memories. When updates carry no explicit cue, similarity retrieval falls to 0.29-0.39, while conflict resolution and summarization stay at 0.94-0.99. With 20-episode histories, full replay's marginal utility per dollar falls eightfold. We release the benchmark, harness, and all traces.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}
