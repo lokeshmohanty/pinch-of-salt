@@ -1,0 +1,13 @@
+{
+  "id": "4d81c656cb9221f3",
+  "title": "ADOPD: Calibrated Reference-Privileged On-Policy Distillation for MLLM-Based Industrial Anomaly Detection",
+  "link": "https://arxiv.org/abs/2608.09789",
+  "description": "arXiv:2608.09789v2 Announce Type: replace \nAbstract: Industrial anomaly detection (IAD) requires identifying subtle, category-specific deviations from normal visual patterns. While multimodal large language models (MLLMs) benefit from comparing queries against normal templates, explicit reference conditioning incurs substantial data-acquisition and maintenance costs across novel products and viewpoints. We investigate whether the transferable benefits of reference comparison can instead be translated from limited training pairs into a fine-grained anomaly inspection strategy, alleviating this dependency. Training-time references naturally serve as privileged information, enabling a reference-aware teacher to supervise a query-only student via on-policy distillation (OPD). However, naive privileged OPD suffers from supervision ambiguity: even given a matched reference, the teacher may endorse plausible responses via query cues or language priors rather than genuine visual comparison. We propose ADOPD, a calibrated reference-privileged on-policy distillation framework that decouples what to learn from how strongly to learn it. A frozen teacher evaluates student-generated rollouts under matched and mismatched regional references: the matched-reference teacher-to-student log-ratio defines the token-level learning direction, while the contrastive likelihood gap estimates reference-specific support to calibrate the sequence-level update weight. ADOPD reaches 77.28% average accuracy on the MMAD benchmark, improving the Qwen3-VL-4B backbone by 6.11 points and outperforming its one-shot counterpart by 2.61 points. Extensive experiments demonstrate ADOPD learns a fine-grained anomaly inspection strategy from privileged-reference comparison. Our project is available at https://github.com/withTai/ADOPD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

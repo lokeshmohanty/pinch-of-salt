@@ -1,0 +1,13 @@
+{
+  "id": "3a6e1c50b58aea94",
+  "title": "Towards Reliable Streaming Point Cloud Completion: A Benchmark and a Training-Free Commitment Operator",
+  "link": "https://arxiv.org/abs/2612.32415",
+  "description": "arXiv:2612.32415v1 Announce Type: new \nAbstract: Point cloud completion is typically formulated as single-shot prediction on a fixed input, whereas real scans arrive sequentially and intermediate completions may be used immediately. Re-applying single-shot models to growing scans causes repeated retraction of already-correct geometry, an instability hidden by final-frame metrics. We formulate streaming point cloud completion and introduce OrbitScan, a benchmark evaluating temporal reliability over growing scans via Held for geometry persistence and take-back for the retraction of scan-supported correct predictions. Evaluating thirteen public completion backbones reveals a consistent gap between final-frame accuracy and streaming reliability. Preventing retraction is challenging because freezing early outputs locks in sparse-view errors, while repeated extrapolations on unseen surfaces can still be wrong. Observing that predicted points carry unequal evidential support, we decouple a monotonically growing committed set from an editable complement revised independently by a frozen backbone. We instantiate this principle in CommitStream, a training-free commitment framework that admits observation-supported and locally consistent in-band points while capping extrapolations under a cumulative budget and per-frame capacity limits. When observations lie on the target surface, this budget bounds commitment error at every frame without evicting earlier points. On clean scans, CommitStream improves Held and reduces take-back across all thirteen frozen backbones. On AdaPoinTr, it raises Held from 5.82% to 42.56%, cuts take-back by 93.5%, and lowers the final-frame Chamfer distance by 1.5%.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

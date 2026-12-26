@@ -1,0 +1,13 @@
+{
+  "id": "e4351196e0f623d4",
+  "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+  "link": "https://arxiv.org/abs/2612.13625",
+  "description": "arXiv:2612.13625v1 Announce Type: new \nAbstract: Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only locating task-relevant regions, but also integrating them according to the intent of the question. Many existing approaches rely on early token pruning or post-hoc test-time refinement, potentially discarding useful evidence before reasoning or introducing additional visual exploration during inference.\n  In this work, we present FOVIS, a new framework that enables native selective computation for ultra-high-resolution remote sensing imagery. Inspired by human foveal vision, FOVIS introduces Foveated Attention, which organizes visual tokens into 2D spatial chunks and focuses computation on a small set of task-relevant ones. At its core, Foveal Routing combines affinity-based scoring for query--chunk relevance estimation with intent-guided scoring to steer attention toward regions emphasized by the question. This gives the model an intrinsic mechanism to couple visual evidence grounding with reasoning.\n  To better evaluate this capability, we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comprising 2K samples across 5 reasoning types. Built on Qwen3-VL-8B, FOVIS achieves the highest scores on three existing UHR remote sensing benchmarks and R$^3$-VQA, and improves the four-benchmark average by 18.7\\% relative to its base model, while maintaining competitive inference efficiency.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

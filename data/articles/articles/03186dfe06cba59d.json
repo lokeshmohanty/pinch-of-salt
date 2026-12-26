@@ -1,0 +1,13 @@
+{
+  "id": "03186dfe06cba59d",
+  "title": "Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding",
+  "link": "https://arxiv.org/abs/2612.12852",
+  "description": "arXiv:2612.12852v1 Announce Type: new \nAbstract: Images that violate everyday semantic expectations, such as a dog with five legs, expose a limitation of multimodal large language models (MLLMs): they may rely more on learned priors than on the visual evidence itself. We ask when such failures worsen, why they arise, and how to mitigate them. Across six MLLM families and three counterfactual visual grounding benchmarks, language-prior bias grows with model size on VAB and ViLP and does not shrink on VLind-OE (when). Linear probing reveals that visual information is faithfully encoded throughout the LLM backbone, yet the model fails to act on it, reflecting an arbitration failure rather than a perceptual one. Further analysis suggests that language priors are shaped in the early layers, before visual signals integrate in the middle of the network, so the imbalance is best addressed at the first LLM layers (why). We propose Visual Arbitration for MLLMs (VisArb), where a sparse autoencoder (SAE) is inserted between the vision backbone and the MLP connector, replacing dense feature maps with sparse, concept-aligned representations that are legible to the arbitration mechanism from the first LLM layer onward (how). VisArb substantially improves counterfactual conflict recognition and reduces language-prior dominance on LLaVA-1.5 13B (VLind-Bench S_CB 0.35 to 0.67, S_LP 0.24 to 0.46) while preserving performance on standard VQA benchmarks.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

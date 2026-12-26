@@ -1,0 +1,13 @@
+{
+  "id": "1ac567a2a13cc42d",
+  "title": "KFiD: Kernel Field-Informed Generative Image Deblurring",
+  "link": "https://arxiv.org/abs/2612.32548",
+  "description": "arXiv:2612.32548v1 Announce Type: new \nAbstract: Recovering a sharp image from a single blurred observation is inherently ill-posed, particularly when blur varies across the scene and interacts with noise and camera-processing artifacts. Large generative models provide powerful image priors for resolving this ambiguity, but adapting them to deblurring requires both preserving the evidence in the observation and accounting for the particular degradation that produced it. We introduce KFiD, which keeps a FLUX.1-dev model frozen and adapts it to spatially varying deblurring with LoRA-based adapters. KFiD receives the blurred observation and a dense, decodable kernel field through separate conditioning streams, so that recovery is guided by both image evidence and degradation physics. When the kernel field is available, the model performs non-blind restoration; when it is unknown, a learned estimator predicts the same representation, enabling blind use while the assumed degradation remains open to inspection and editing. We train on real images degraded by simulated spatially varying blur, noise and camera processing. Trained solely on these simulated degradations, KFiD transfers to real-world blur with no benchmark-specific training. Experiments on RealBlur-J and GoPro show that KFiD, using the same checkpoint and inference settings for both datasets, attains the strongest perceptual quality among methods that transfer across both datasets, and a human study further shows that its results are most often judged the most realistic, including on real photographs for which no reference exists.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

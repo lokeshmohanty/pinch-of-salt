@@ -1,0 +1,13 @@
+{
+  "id": "1cdfd6e67a4bb24e",
+  "title": "Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models",
+  "link": "https://arxiv.org/abs/2612.28284",
+  "description": "arXiv:2612.28284v1 Announce Type: new \nAbstract: Concept erasure in text-to-image (T2I) generative models aims to suppress specified concepts while preserving non-target generation capabilities. However, existing methods face a persistent trade-off between effective erasure and non-target preservation. Motivated by recent advances in on-policy distillation (OPD), we investigate whether supervision at student-visited states can improve this trade-off. We first apply OPD using existing concept-erased models as frozen teachers and find that it strengthens target suppression while largely preserving non-target generation capabilities across multiple erasure methods. Although effective, this procedure requires a separately trained concept-erased teacher. We propose Anchor-Conditioned On-Policy Distillation (AC-OPD), which instead uses a frozen copy of the original pretrained T2I model conditioned on a non-target anchor prompt. Specifically, the student generates trajectories under a target prompt specifying the concept to be erased and matches the frozen model's anchor-conditioned transition means at student-visited states within an early generation window. Restricting supervision to this window yields a better erasure-retention trade-off than distillation over the full trajectory. Experiments on nudity and IP-character erasure demonstrate strong target suppression while largely preserving non-target text-image alignment and compositional generation capabilities. Furthermore, a human study supports the character-erasure results, and evaluations on semantically related non-target concepts show better preservation than existing erasure methods. Code is available at https://github.com/Coffeeloveman/AC-OPD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

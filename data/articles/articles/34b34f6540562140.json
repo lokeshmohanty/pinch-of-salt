@@ -1,0 +1,17 @@
+{
+  "id": "34b34f6540562140",
+  "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+  "link": "https://arxiv.org/abs/2612.29145",
+  "description": "arXiv:2612.29145v1 Announce Type: cross \nAbstract: The performance of retrospective motion-correction methods is known to be determined by the availability of raw ($k$-space) acquisition data and prior information, yet a formal bound on reconstruction quality remains unexplored. We present a Fisher information bound following the Bayesian Cram\\'er-Rao (van Trees) inequality, evaluated with measured or estimated coil sensitivities, noise level, and motion trajectory. Using Fisher information matrices, we formalize a lower bound on the minimum expected mean-squared error attainable given the signal model, acquisition, and prior distribution. We note this is equivalent to an upper bound on the peak signal-to-noise ratio of any estimator of the underlying image, computed from its expected squared error. We consider a variety of signal models including raw multi-coil $k$-space, the coil-combined complex image, and the magnitude image that is commonly retained in clinical archives, which discard the phase and the individual coils. Our bound quantifies the information discarded by coil combination and by the loss of the image phase. We validate the bound on six public datasets and demonstrate implementation over acquisitions with and without the complete signal model. The proposed bound applies to any estimator (biased, learned, or regularized) and is verified within a prespecified Monte Carlo tolerance across 8,946 simulated cases and 189 real-motion reconstructions. We publish our code and simulated data at https://github.com/agr78/Fisher-MoCoBound.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV",
+    "cs.IT",
+    "eess.SP",
+    "math.IT"
+  ]
+}

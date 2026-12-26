@@ -1,0 +1,14 @@
+{
+  "id": "983746cb649e3f10",
+  "title": "Reflex: Serving Interactive World Models in Real Time",
+  "link": "https://arxiv.org/abs/2612.05223",
+  "description": "arXiv:2612.05223v1 Announce Type: cross \nAbstract: Interactive world models generate continuous video conditioned on live user controls, requiring fast session startup, stall-free playback, and low action-to-display latency. Serving these workloads faces two coupled challenges: dynamic session arrivals require activating additional workers without delaying initial playback, while generating video ahead to build a playback buffer and share GPUs leaves unplayed frames vulnerable to invalidation when user controls change. To meet these requirements, we present Reflex, a serving system that couples elastic runtime execution with real-time session and chunk scheduling. At the runtime level, Reflex provisions new workers via parallel peer-GPU RDMA weight transfers and a local all-gather, supports stage-boundary pause and in-place KV rollback when controls change, and enables low-overhead GPU borrowing through a three-step sequence-parallel transition that immediately expands KV-independent computation, prepares the expanded KV layout in the background, and writes back only incremental KV updates upon scale-down. At the scheduling level, Reflex routes arriving sessions between active and newly starting workers to minimize first-chunk completion time, and schedules stage-level GPU borrowing across a rolling lookahead window to sustain continuous playback and accelerate urgent action responses. Evaluated on a 32-GPU H800 cluster with LingBot-World 2.0 (14B), Reflex reduces time to first chunk by up to 44.0%, playback stall ratio by up to 66.3%, and time to action by up to 65.3%, while improving the continuity index by up to 30.5% over state-of-the-art baselines.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-04T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI"
+  ]
+}

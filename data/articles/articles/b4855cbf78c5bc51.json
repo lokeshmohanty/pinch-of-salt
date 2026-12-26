@@ -1,0 +1,16 @@
+{
+  "id": "b4855cbf78c5bc51",
+  "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+  "link": "https://arxiv.org/abs/2612.16323",
+  "description": "arXiv:2612.16323v1 Announce Type: new \nAbstract: Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by reverting deletions and stalling global edits. We separate these failures into operator-level error accumulation and a state-level transport conflict, and introduce ForceEdit to address each independently. At the operator level, Debiased Self-Forcing (DSF) subtracts uniform teacher bias over unedited tokens on pixel-space self-rollouts, training a mergeable rank-16 LoRA in <1.5 GPU-hours without paired targets. At the state level, Progressive Anchor Blending (PAB) replaces growing caches with one constant-memory anchor that steers unedited flow trajectories, commits verified local edits via a guarded mask, and resets on global shifts. Across 11 open-weight editors (four families), ForceEdit outperforms filtering, rollout-tuned, KV-cached, and sparse-token baselines at flat cost, scaling preserve-heavy and consecutive active editing to 1,000 turns, composing orthogonally with sparse acceleration, and transferring zero-shot to 3D video editing (Wan2.2-5B, LTX-2.5 22B) through 100 active turns.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.GR",
+    "cs.LG",
+    "cs.MM"
+  ]
+}

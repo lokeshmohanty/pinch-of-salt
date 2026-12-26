@@ -1,0 +1,14 @@
+{
+  "id": "2f84c1dbbe22900b",
+  "title": "AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?",
+  "link": "https://arxiv.org/abs/2612.32716",
+  "description": "arXiv:2612.32716v1 Announce Type: new \nAbstract: Auditing agent traces poses a fundamental disclosure dilemma: full traces expose sensitive user and operational data, whereas generic sanitization can strip the exact evidence needed to verify a specific claim. We introduce AuditTraceBench, a benchmark studying what trace evidence an external auditor needs. For each audit question, the trace owner releases a selected trace view, and the auditor returns a cited verdict or abstains. A scorer grades each response against hidden ground-truth references that neither the selector nor the auditor can see. AuditTraceBench compiles six public trace sources into 518 claims across seven disclosure views. Evaluating frontier models reveals three findings. First, selecting evidence for the specific question releases less than half as much trace data as keeping only generic trace metadata (such as tool names and timing), yet yields more supported answers with no unsupported guesses. Second, even without hand-written rules, a general LLM selector outperforms keyword-matching and fixed-priority baselines under the same disclosure limits. Third, in counterfactual robustness tests where trace edits flip ground-truth verdicts, an auditor reverses every verdict accurately yet still fails citation requirements on a third of responses. Effective agent-trace audits must therefore tailor disclosure to the audit question and evaluate citation support, abstention, and disclosure size jointly.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ]
+}

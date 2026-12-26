@@ -1,0 +1,13 @@
+{
+  "id": "14e4fde0aa64f7b4",
+  "title": "GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
+  "link": "https://arxiv.org/abs/2612.28061",
+  "description": "arXiv:2612.28061v1 Announce Type: new \nAbstract: Denoising difficulty in video generation varies substantially across steps, yet existing methods typically rely on uniform per-step computation or rigid stage-wise switching, limiting the flexibility of computation allocation. To address this limitation, we propose GenLoop, a Looped Video DiT framework that dynamically allocates computational depth according to the evolving generation state. We first construct a multi-exit Looped Video DiT and train it with Progressive Multi-Exit Distillation (PMD) to enable reliable denoising at different loop depths. We then formulate loop-depth allocation as a sequential decision-making problem and introduce an autoregressive routing policy conditioned on the current generation state and denoising history. To optimize this policy, we define a trajectory-level utility that balances generation quality and computational cost, and develop a two-stage optimization strategy consisting of offline Utility-Weighted Regression (UWR) followed by online Utility-Guided Policy Optimization (UGPO). Extensive experiments on VBench and VBench 2.0 demonstrate that GenLoop outperforms larger video generation models while substantially reducing latency compared with full-depth looping at comparable generation quality.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

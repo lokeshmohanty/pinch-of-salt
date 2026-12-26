@@ -1,0 +1,15 @@
+{
+  "id": "ffdca52d285399d6",
+  "title": "Leviathan: Decoupling Input and Output Representations in Language Models",
+  "link": "https://arxiv.org/abs/2601.22040",
+  "description": "arXiv:2601.22040v3 Announce Type: replace-cross \nAbstract: Many language models use a single matrix for input embedding and output projection. This couples two distinct objectives: token representation and discrimination over a vocabulary. This work introduces Leviathan, a transformer architecture that replaces the input embedding matrix with learned embedding vectorization (LEV), a compact continuous mapping from token indices to embeddings. Leviathan's output head remains untied for a parameter increase of as low as 0.2%. Under controlled comparisons with identical transformer backbones, Leviathan consistently improves language modeling performance over standard tied-embedding baselines across a 200M--1.2B parameter regime on The Pile with gains that grow during training. At 1.2B scale, Leviathan reduces validation perplexity by 8.4%, requires 2.1x fewer training tokens to reach the tied baseline's final loss, and improves on all six downstream benchmarks evaluated, including a 30% reduction in LAMBADA perplexity. Frequency-stratified analysis reveals gains to be concentrated in rare tokens, where continuous parameterization reduces perplexity by 81%, falling to near zero for the most frequent.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

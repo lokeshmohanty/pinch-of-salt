@@ -1,0 +1,13 @@
+{
+  "id": "334ae6f02faaeadc",
+  "title": "Mitigating Hallucinations in Multi-Turn Visual Question Answering via History-Vision Mixture Decoding",
+  "link": "https://arxiv.org/abs/2612.24565",
+  "description": "arXiv:2612.24565v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) can hold multi-turn conversations about images, yet erroneous visual descriptions from earlier turns often carry over and accumulate. Dialogue history also supplies coreference cues and non-visual session records needed to answer follow-up questions. Balancing the suppression of misleading visual history against the retention of relevant conversational context remains a central challenge in multi-turn visual question answering. To address this trade-off without fine-tuning backbone parameters, we propose History-Vision Mixture Decoding (HVMD), which formulates multi-turn evidence balancing as a token-level dynamic mixture over probability distributions on a frozen backbone. HVMD constructs three parallel branches at each decoding step (full history, history-free vision, and question-only), decoupling the predictive shift induced by dialogue history from the visual gain introduced by the image. From these branches, we extract 22 distribution-level features and 64 randomly projected hidden-state difference features, which a lightweight gating network of only 2,817 parameters maps to a per-token visual weight for dynamically combining the history and visual distributions in probability space. Across three open-source MLLMs, HVMD reduces the hallucination flip rate on MMHalSnowball by 36.05-48.69 percentage points relative to native decoding and improves five-turn overall exact match on VisDiaHalBench by 2.10-4.19 percentage points. Compared with Residual Visual Decoding (RVD), HVMD increases accuracy under erroneous visual history by 8.49-17.62 percentage points while reducing record retrieval accuracy on WPI by 2.19-8.76 percentage points. We further introduce Joint-128, a shared-history paired diagnostic benchmark, to analyze the interplay between visual error correction and session record retention.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

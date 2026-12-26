@@ -1,0 +1,13 @@
+{
+  "id": "ab2a714bffb9aac0",
+  "title": "ReMind: Selective Memory Access for Streaming Video Understanding",
+  "link": "https://arxiv.org/abs/2612.07124",
+  "description": "arXiv:2612.07124v1 Announce Type: new \nAbstract: Streaming video understanding requires vision-language models (VLMs) to interpret continuous video streams in real time, answering queries about both the current scene and past events. Existing methods focus on retaining richer historical memory, but unconditionally feeding it to VLM context causes two forms of interference: unnecessary history degrades real-time perception when recent frames already suffice, and irrelevant content amongst retrieved frames obscures key evidence when past recall is needed. Inspired by selective attention and working memory mechanisms in human cognition, we propose ReMind, a selective memory access framework that decides whether history is needed and which recalled observations to use. When recent observations suffice, ReMind answers directly; otherwise, it retrieves candidates from multimodal episodic memory, selects query-relevant historical frames, and assembles them with event captions and intact recent observations into a compact working memory for answering. As a prototype to validate this workflow, the base ReMind uses a single frozen VLM to execute all stages in a generative manner. To accelerate query routing and evidence selection, ReMind-J introduces Jev for direct routing and parallel frame selection. Experiments on OVO-Bench and StreamingBench across three VLM backbones demonstrate enhanced real-time perception and historical tracing capability, with ablations confirming the benefits of both adaptive routing and post-retrieval selection. On OVO-Bench with Qwen3-VL-8B, ReMind-J achieves an approximately $4\\times$ speedup over generative ReMind with comparable accuracy, while its fine-tuned variant, ReMind-JS, reaches 78.50% Overall accuracy at lower mean answer latency than the baseline.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

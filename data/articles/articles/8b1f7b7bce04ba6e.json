@@ -1,0 +1,14 @@
+{
+  "id": "8b1f7b7bce04ba6e",
+  "title": "FluidWeave: Reconstructing Physical Fields from Sparse Sensors via Gaussian Primitives",
+  "link": "https://arxiv.org/abs/2605.18866",
+  "description": "arXiv:2605.18866v3 Announce Type: replace-cross \nAbstract: Reconstructing continuous physical fields from sparse surface-mounted sensors is central to scientific monitoring, engineering design, and digital-twin systems. Many neural reconstructors predict queried field values through latent features that do not themselves define a field over the target domain. To make this spatial structure explicit, we introduce FluidWeave, an end-to-end framework built around a shared spatial state that couples a continuously queryable field proposal with its residual correction. Inspired by 3D Gaussian Splatting, we instantiate this state as $K$ anisotropic Gaussian primitives predicted from the unordered sensor set, whose centers, covariances, and amplitudes encode location, support, and field value, respectively. Their partition-of-unity aggregation forms the normalized proposal, while the full primitive state conditions the correction decoder. To analyze this proposal--correction mechanism, we derive a coverage--amplitude error bound, decompose local sensor sensitivity across the two pathways, and establish an exact identity for the residual's error reduction. We evaluate FluidWeave on five 2D/3D physical-field reconstruction benchmarks: Cylinder, AirfRANS, FlowBench LDC-3D, PhySense-Car, and PhySense-Sea. FluidWeave achieves strong reconstruction performance against state-of-the-art baselines across diverse geometries and spatial discretizations.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

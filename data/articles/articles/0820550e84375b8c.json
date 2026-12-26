@@ -1,0 +1,13 @@
+{
+  "id": "0820550e84375b8c",
+  "title": "GLDNet: Lightweight Thermal Image Super-Resolution via Efficient Global-Local Decoupled Modeling",
+  "link": "https://arxiv.org/abs/2612.32323",
+  "description": "arXiv:2612.32323v1 Announce Type: new \nAbstract: Thermal image super-resolution (TISR) aims to recover spatial details from the inherently low-resolution outputs of thermal cameras. However, achieving high reconstruction quality under limited computational resources remains challenging, particularly for applications requiring efficient inference. To address this challenge, we propose the Global-Local Decoupled Network (GLDNet), a lightweight deep-learning architecture for TISR that explicitly decouples global and local feature modeling and assigns an efficient operator to each. Specifically, each GLD block consists of a Global-Local Modeling (GLM) module and a Multi-Kernel Gated Refinement (MKGR) module. The GLM module decomposes feature maps into low- and high-frequency components using the Discrete Cosine Transform (DCT). We introduce an Adaptive Cosine Neural Operator (ACNO), which adapts the Adaptive Fourier Neural Operator (AFNO) by replacing the Fourier transform with the DCT. ACNO performs spectral-domain global modeling on the low-frequency component, while lightweight depthwise convolution refines local details in the high-frequency component. The MKGR module employs multi-kernel gating to selectively enhance salient thermal features while suppressing less informative responses. By stacking multiple GLD blocks within a residual framework, GLDNet provides an effective and computationally efficient architecture for TISR. Extensive experiments on standard TISR benchmarks demonstrate that GLDNet achieves state-of-the-art reconstruction performance among representative lightweight methods, offering a favorable trade-off between reconstruction accuracy and computational cost. These results highlight its potential as an efficient super-resolution solution for resource-constrained thermal imaging applications. The source code is available at https://github.com/jiangchongcong/GLDNet.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

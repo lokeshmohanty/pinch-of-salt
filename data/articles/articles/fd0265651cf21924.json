@@ -1,0 +1,15 @@
+{
+  "id": "fd0265651cf21924",
+  "title": "Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents",
+  "link": "https://arxiv.org/abs/2612.34363",
+  "description": "arXiv:2612.34363v1 Announce Type: cross \nAbstract: Multi-agent large language model (LLM) services often share long contexts from one specialized model to another. Recomputing the receiver's key-value (KV) cache repeats prefix work, but existing state-of-the-art migration methods repair the cache only on the receiver and leave sender compute idle. We present \\solution, which co-schedules sender compute, network transfer, and receiver compute to achieve high-performance KV cache migration. At each layer, \\solution chooses direct KV reuse, sender-side projection, receiver-side projection, or receiver recomputation. Cache-Ready Operation Selection and Scheduling (CROSS) profiles unsafe choices, searches route assignments using measured costs, and validates complete plans end to end against a task-score gate. It returns the minimum-latency validated plan within the screened space under the profiled cost model. We implement \\solution on vLLM and evaluate it on a two-node cluster with 16 A100-80GB GPUs using nine model pairs from 0.5B to 70B parameters and 10 to 400 Gbps links. At 100 Gbps, \\solution reduces time to first token (TTFT) by up to 80.7\\% relative to the state-of-the-art methods. Across 21 cases spanning seven model pairs and three datasets, \\solution loses at most 2.1\\% in absolute task score, while KV projection weights use at most 0.04\\% of GPU memory.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI",
+    "cs.MA"
+  ]
+}

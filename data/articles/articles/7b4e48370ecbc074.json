@@ -1,0 +1,13 @@
+{
+  "id": "7b4e48370ecbc074",
+  "title": "A Unified Framework for Automated Report Generation from Multi-Sequence Fetal Brain MRI",
+  "link": "https://arxiv.org/abs/2612.27888",
+  "description": "arXiv:2612.27888v1 Announce Type: new \nAbstract: Fetal magnetic resonance imaging (MRI) complements prenatal ultrasound in assessing fetal brain abnormalities and obstetric conditions. However, reviewing images across multiple sequences and planes is time-consuming, and radiologists specializing in fetal MRI are scarce. Automated report generation could reduce radiologists' workload but remains largely unexplored in fetal MRI. To fill this gap, we propose FetalRep, a unified two-stage framework for multi-sequence fetal brain MRI report generation. We developed and evaluated FetalRep using 14,356 examinations (96,026 3D volumes) paired with clinical reports from three centers. In Stage 1, FetalRep trains sequence-specific 3D encoders to align full volumes and brain crops with reports. Compositional Semantic Matching weights image-report pairs by similarity in abnormalities, placental location, fetal position, and gestational age. Each encoder also learns to predict latent features of other sequences from the same examination. In Stage 2, FetalRep conditions report generation on frozen multi-scale features and structured findings predicted by a dedicated classifier. Reinforcement learning rewards reports that faithfully convey these findings. Extensive experiments demonstrate that FetalRep achieved the highest clinical report quality score (CRG-final) in within-scanner (0.509 vs. 0.405 for DEAR), cross-scanner (0.391 vs. 0.383 for DEAR), and external validation (0.438 vs. 0.394 for M3D-LaMed). Together, FetalRep establishes a scalable foundation for automated multi-sequence fetal MRI reporting and advances standardized prenatal neuroimaging assessment across diverse clinical settings.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

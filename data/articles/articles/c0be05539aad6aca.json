@@ -1,0 +1,15 @@
+{
+  "id": "c0be05539aad6aca",
+  "title": "PreSight: Single-Pass Multimodal Pre-Encoding for Fast Multi-Rate Video Coding",
+  "link": "https://arxiv.org/abs/2612.23093",
+  "description": "arXiv:2612.23093v1 Announce Type: cross \nAbstract: Modern block-based video codecs owe much of their compression efficiency to recursive partition trees and specialized intra and inter coding tools, evaluated exhaustively through rate-distortion optimization (RDO). Exhaustive search makes encoding expensive, especially in adaptive bitrate streaming where each title is encoded into a multi-rate ladder. Most learning-based fast encoders embed predictors inside the RDO loop, repeating inference for every quality level and typically targeting block partitioning alone. We present PreSight, a codec-agnostic pre-encoding framework that moves joint partitioning and coding-tool decisions outside the encoder. A compact vision-language model analyzes each frame once to extract global scene context shared across the bitrate ladder, modulating a lightweight block-level convolutional network via Feature-wise Linear Modulation (FiLM) to produce conservative, calibrated search restrictions through a thin external interface. Because the interface operates on generic spatial cells and binary tool flags, it applies across block-based hybrid codecs. Experimental results on Versatile Video Coding (VVC) show that PreSight reduces encoding time by roughly 41\\% at under 0.75\\% BD-rate overhead in All-Intra coding and by roughly 31\\% at 2.1\\% BD-rate overhead in Random-Access coding.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.AI",
+    "cs.MM"
+  ]
+}

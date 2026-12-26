@@ -1,0 +1,13 @@
+{
+  "id": "0a63f4d6c8819e92",
+  "title": "EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection",
+  "link": "https://arxiv.org/abs/2612.33025",
+  "description": "arXiv:2612.33025v1 Announce Type: new \nAbstract: Real-world Video Anomaly Detection (VAD) requires detectors to adapt to dynamic environments, yet conventional models remain static during deployment. While recursive self-improvement (RSI) offers a promising solution, existing attempts face critical limitations: 1) relying on ground-truth supervision that is unavailable during deployment; 2) optimizing textual prompts, which is ineffective or impossible for lightweight detectors that remain irreplaceable in VAD; and 3) optimizing solely within training datasets, failing to adapt to unseen scenes. To overcome these limitations, we propose the first model-agnostic, data-centric RSI framework for VAD, EvoVAD, which shifts the optimizing target from prompts or memories to data. Guided by training-free uncertainty estimation, the proposed framework selects videos with high prediction uncertainty during deployment, and an Evolver Agent analyzes the scene and frame-level uncertainty to diagnose potential causes of misjudgment and synthesizes videos with different activities in the same scene. The synthesized videos form a dedicated dataset targeting the model's weaknesses, which is used to fine-tune the detector and initiate the next round of self-improvement. Extensive experiments on four mainstream VAD architectures across cross-domain, open-vocabulary, and open-world paradigms demonstrate that EvoVAD consistently achieves substantial performance gains. Code and models will be released to the public.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

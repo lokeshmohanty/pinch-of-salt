@@ -1,0 +1,13 @@
+{
+  "id": "ee4ec51bfca0357d",
+  "title": "Seeing but Not Speaking: Most Token-Mass Interference in Budget-Bounded Video Question Answering Is a Decoding Artifact",
+  "link": "https://arxiv.org/abs/2612.16174",
+  "description": "arXiv:2612.16174v1 Announce Type: new \nAbstract: Budget-bounded video QA methods are often compared at a matched frame count, but the per-frame pixel budget can change visual-token consumption by 4.2x for one answerer; token counts at matched resolution also vary by nearly an order of magnitude across tokenizer families. We measure this confound and find that, at a matched token budget, the split between frame count and resolution, rather than the selector, drives accuracy. Across six Qwen checkpoints (2-8B), three other model families, and seven benchmarks, we map where visual-token mass helps and hurts. A controlled decomposition suggests that reducing tokens in non-evidence frames can improve accuracy by up to 0.28, while increasing evidence-frame resolution contributes almost nothing. This asymmetry is largely an artifact of answer readout, not visual interference: reading the answer at the model's actual emission position rather than using free generation removes 83% of the effect (bootstrap 95% CI [0.689, 1.000], n=1,055). On gold spans, the token-mass impact falls from +0.132 (p=6.2e-11) to +0.022 (p=0.054, paired). The residual is bounded above, not absent. Under high token mass, one susceptible checkpoint produces a near-constant generated answer (92% one letter, chance accuracy), while its discriminative knowledge remains recoverable at zero cost. A label-free diagnostic distinguishes it from five unaffected sibling checkpoints (0.970 vs. 0.222-0.284). A LoRA update to 0.12% of weights also repairs it, but two thirds of the gain concerns generation rather than capability. We contribute a control and detector, tested on one checkpoint with five negative-control siblings. Since generative readout is the field's default, other reported long-context visual degradations may share this confound; we have not tested published results and offer this as a hypothesis that the released protocol makes inexpensive to test.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "da494e4d91d83de1",
+  "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model",
+  "link": "https://arxiv.org/abs/2612.16135",
+  "description": "arXiv:2612.16135v1 Announce Type: new \nAbstract: Reinforcement learning (RL) with reward models improves pretrained image and video generative models, but a general-purpose video-to-audio (V2A) generative model must serve various audio domains that may disagree on what to reward. Some rewards apply to only one audio domain. A shared reward can be valued in opposite directions in different domains. Domains also need different amounts of RL training. We introduce AudioMixdown, a post-training recipe built on this observation and the final video-to-audio model it produces. We train one expert per audio domain from the same pretrained weights, each with diffusion RL on its own mix of general and domain-specific rewards, and keep a checkpoint at its own step. We then distill the domain experts into a single student model by routed on-policy distillation: the student generates its own samples and, at every sampler timestep, matches the velocity of the expert for each sample's domain. In our experiments, the distilled model preserves most of the experts' gains in their domains, resulting in a unified model that improves on the base model in every expert's audio domain. We apply the proposed recipe to AudioX for sound effects, instrument music, and background music video-to-audio generation, exploring an effective recipe to keep RL affordable on the 2.2B-parameter model. The resulting AudioMixdown model improves on its base model on almost every metric in each input mode, including metrics never used as rewards, and outperforms PrismAudio, the prior RL-trained video-to-audio model, on most evaluation metrics.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.SD"
+  ]
+}

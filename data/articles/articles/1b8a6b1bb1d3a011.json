@@ -1,0 +1,13 @@
+{
+  "id": "1b8a6b1bb1d3a011",
+  "title": "ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability",
+  "link": "https://arxiv.org/abs/2612.23853",
+  "description": "arXiv:2612.23853v1 Announce Type: new \nAbstract: Recent diffusion-based virtual try-on methods have made rapid progress, yet they still rely on restrictive garment inputs: a single frontal image or, at most, a predefined front-back pair. These settings fall short in realistic multi-view scenarios, where garment views can be unordered, incomplete, variable in number, and unevenly relevant to the target pose. We study a more general multi-view virtual try-on setting, in which the model synthesizes a try-on image from a variable-size set of available garment views. The central challenge is view reliability: identifying which regions from which views should guide generation. We introduce ReliMVTON, a reliability-aware diffusion framework for this more general multi-view setting. Rather than uniformly aggregating all garment views, ReliMVTON predicts target-conditioned reliability heatmaps for each view and regularizes them with weak correspondence cues. The resulting reliability maps guide both global semantic fusion and spatial multi-view attention inside the denoising network, enabling selective use of complementary garment evidence while suppressing target-irrelevant view features. On DeepFashion, ReliMVTON reduces paired/unpaired FID from 6.65/8.79 to 4.76/7.70, showing clear gains over the strongest multi-view baseline. It also achieves strong results on VITON-HD and DressCode, suggesting that view-reliability modeling improves multi-view synthesis while preserving competitiveness in single-view try-on.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

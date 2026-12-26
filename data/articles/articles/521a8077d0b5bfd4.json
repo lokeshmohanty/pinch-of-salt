@@ -1,0 +1,13 @@
+{
+  "id": "521a8077d0b5bfd4",
+  "title": "From Deformable Sampling to Positional Encoding-Based Spatial Aggregation in Graph Neural Networks",
+  "link": "https://arxiv.org/abs/2609.13712",
+  "description": "arXiv:2609.13712v2 Announce Type: replace \nAbstract: Graph Neural Networks (GNNs) mainly aggregate information from local neighbors, which can limit their ability to capture useful non-local dependencies, especially in heterophilous graphs. To address this issue, we first introduce a Position Encoding-Based Deformable Spatial Aggregation Module (PEBDSAM), which learns query offsets in positional encoding (PE) space to adaptively select non-local neighbors. Experiments show that learned offsets improve node classification accuracy compared with independently trained zero-offset models. However, randomly shuffling learned offsets across nodes during inference does not consistently reduce accuracy. Moreover, training with random query perturbations also improves accuracy over a zero-offset baseline, even when inference uses zero offsets. These observations suggest that training-time query perturbations may account for part of the gains, while the independent contribution of node-adaptive offset learning remains unclear. In addition, hard nearest-neighbor selection provides no direct gradients for discrete changes in selected neighbors, and learning offsets increases model complexity. We therefore propose a simpler Position Encoding-Based Spatial Aggregation Module (PEBSAM), which retrieves and aggregates non-local neighbors directly in PE space without learning offsets. We also investigate how PE-based neighborhood quality and its complementarity with original graph neighborhoods relate to classification performance, and introduce PEBSAM-Speed for larger graphs. The module is evaluated with four representative GNN backbones on three homophilous and six heterophilous datasets, showing promising results, particularly on heterophilous graphs. Code is available at: https://github.com/1113wu/PE-Based-Defense.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

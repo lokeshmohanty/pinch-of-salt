@@ -1,0 +1,15 @@
+{
+  "id": "6ff8bcc470208e94",
+  "title": "Self-Tuning Regularization for Image Scanning Microscopy",
+  "link": "https://arxiv.org/abs/2605.31426",
+  "description": "arXiv:2605.31426v3 Announce Type: replace-cross \nAbstract: Image Scanning Microscopy (ISM) exploits the complementary spatial information encoded in detector-array fluorescence measurements to reconstruct super-resolved images. Among model-based reconstruction approaches, maximum-likelihood Richardson-Lucy type updates such as Multi-Image Deconvolution (MID) enable super-resolution, while its extension, Super-resolution Sectioning ISM (s2ISM), additionally provides computational optical sectioning. Both approaches suffer from semi-convergence: while early iterations recover fine spatial details, later ones amplify noise and artifacts. In practice, quality depends on empirical early stopping, which is hard to tune without ground truth. We propose a self-tuning framework that explicitly regularizes the MID and s2ISM reconstruction problems. For each problem, we combine a multi-image Poisson data fidelity term with two illustrative priors: an l1 and a smoothed total variation penalty. The regularization weight is selected automatically, without ground truth, via the Residual Whiteness Principle adapted to this setting. The framework is compatible with different regularizers and first-order solvers, such as proximal-gradient and mirror-descent schemes with adaptive backtracking. Numerical experiments on both simulated and real ISM data show that the proposed framework stabilizes MID and s2ISM reconstruction and improves super-resolution and optical sectioning performance, particularly in low-photon regimes.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV",
+    "math.OC"
+  ]
+}

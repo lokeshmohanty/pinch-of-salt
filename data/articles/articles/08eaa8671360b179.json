@@ -1,0 +1,13 @@
+{
+  "id": "08eaa8671360b179",
+  "title": "Agentic Verification for Faithful Image Editing",
+  "link": "https://arxiv.org/abs/2612.32764",
+  "description": "arXiv:2612.32764v1 Announce Type: new \nAbstract: Faithful image editing requires fulfilling the requested changes while preserving unrelated content. Existing VLM-based judges often miss subtle spatial shifts, tonal drift, and local artifacts. Reliable verification therefore requires task-specific checks beyond holistic judgments. We introduce an agentic verifier that constructs candidate-independent, task-specific verification recipes from the source image and editing instruction. Each recipe combines gate-pass requirements and soft-scored checks, executed through specialized visual and measurement tools to assess both requested changes and unintended alterations. On human-annotated editing pairs, our verifier achieves 84% precision in identifying acceptable edits, outperforming the strongest baseline by 9 percentage points at a matched retention rate. The same frozen verifier supports training data filtering, best-of-K selection, reinforcement learning, and agentic refinement. Filtering training data with our verifier improves data quality suggested by human preference. In best-of-K selection, it improves spatial accuracy and content preservation as K increases while maintaining strong performance on general image editing. As an RL reward, it matches Edit-R1 on overall editing quality while better preserving unedited content, and reduces camera rotation error on SpatialEdit-Bench by 23%. In recursive self-improvement, it raises the held-out Flex-RSI score from 56.4 to 61.2, compared with 59.8 for the strongest baseline reward.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

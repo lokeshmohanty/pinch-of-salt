@@ -1,0 +1,13 @@
+{
+  "id": "d544174e645de6b3",
+  "title": "Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models",
+  "link": "https://arxiv.org/abs/2612.06572",
+  "description": "arXiv:2612.06572v1 Announce Type: new \nAbstract: Multimodal Rotary Position Embeddings assign one static coordinate vector to each token before self-attention. On integer patch grids, this per-token map cannot jointly preserve shift-invariant planar intra-image offsets, prevent cross-image spatial phase collisions, and keep sequence position growth independent of image resolution. Resetting spatial coordinates per image (MRoPE-I and HoPE) induces strong cross-image attention collisions at matching patch locations, whereas flattening intra-image grids (Pure-1D, Circle-RoPE, and Vanilla-1D) degrades gridline-free matrix lookup on pretrained Vision-Language Models by over 60 percentage points. We introduce Span-Scoped Pair-Decoupled RoPE (PD-RoPE), a block-structured per-pair rotary operator applying spatial-temporal offsets within each visual span and scalar entity timestamps advancing by +1 per image across spans and text. Under atomic visual prefill, PD-RoPE preserves exact 1x KV-cache memory and zero decode overhead, while our single-pass fused Triton kernel beats compiled FlexAttention on multi-image prefill and runs within 6% to 14% of FlashAttention-2 on 8:1 grouped-query attention. Across multi-seed pure-text LLM grafts, PD-RoPE-LTA and PD-RoPE+ match VideoRoPE and M-RoPE-Interleaved inside the trained window at 14x cursor compression and outperform unscaled baselines once rotary positions overflow the trained horizon.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

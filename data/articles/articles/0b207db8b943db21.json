@@ -1,0 +1,13 @@
+{
+  "id": "0b207db8b943db21",
+  "title": "ContextPainter: Negative Context and Positive Local Modulation for Video Inpainting and Outpainting",
+  "link": "https://arxiv.org/abs/2612.34197",
+  "description": "arXiv:2612.34197v1 Announce Type: new \nAbstract: Recent diffusion-based video painting methods achieve strong generative quality, yet supporting both video inpainting and outpainting within a shared model remains challenging. Outpainting requires strong generative capacity for large missing regions, but this can cause undesired object regeneration in inpainting when the model relies on misleading cues such as residual shadows. Both tasks also suffer from boundary artifacts due to insufficient use of nearby context. In this paper, we propose ContextPainter, a diffusion-based framework that performs both inpainting and outpainting within a single model, which adopts a ControlNet-style conditional branch to preserve the base model prior and incorporate conditional information efficiently. ContextPainter predicts a token-wise Feature Reliability Map to characterize reliable background, unreliable masked regions, and partially reliable shadow regions. Conditioned on this reliability, we apply two complementary self-attention logit modulations: Negative Context Modulation and Positive Local Modulation. Negative Context Modulation suppresses attention from reliable queries to unreliable keys, reducing undesired object regeneration while improving background fidelity. Positive Local Modulation encourages unreliable queries to aggregate reliable evidence from local neighborhoods, improving context consistency around the mask boundary. Experiments demonstrate that ContextPainter achieves state-of-the-art overall performance on both video inpainting and outpainting.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

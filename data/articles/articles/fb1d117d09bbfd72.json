@@ -1,0 +1,13 @@
+{
+  "id": "fb1d117d09bbfd72",
+  "title": "Geometry Between Frames: Arbitrary-Time 3D Geometry via Token-Space Interpolation",
+  "link": "https://arxiv.org/abs/2612.03309",
+  "description": "arXiv:2612.03309v1 Announce Type: new \nAbstract: Frame-wise reconstruction recovers geometry at observed frames, but accurately estimating geometry at unobserved intermediate frames remains challenging. Some methods estimate unobserved intermediate states through image synthesis or Gaussian rendering, yet their appearance-oriented objectives do not guarantee accurate intermediate geometry. Others explicitly interpolate reconstructed geometry, but limited source coverage under viewpoint and visibility changes can leave holes in the intermediate geometry. We propose Geometry Between Frames (GBF), a framework for reconstructing the geometry of unobserved frames at arbitrary intermediate timestamps by predicting the internal geometric tokens of feed-forward geometric models. Specifically, GBF uses geometry guidance to reorganize the geometric model's internal tokens extracted from the observed frames. Then a target-time-conditioned Transformer aggregates the reorganized tokens to model the relationship between neighboring frames' internal tokens and infer intermediate geometric tokens. These tokens are decoded into depth maps and 3D point clouds through the geometric model's original decoding pipeline, without requiring RGB observations at the target frames. Extensive experiments demonstrate that GBF can be applied to multiple feed-forward geometric models and achieves SOTA performance across multiple datasets.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

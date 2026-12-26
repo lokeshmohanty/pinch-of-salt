@@ -1,0 +1,14 @@
+{
+  "id": "0ef389716bdc5b57",
+  "title": "HiPPO Functional Memory: Write Irregular Histories Once, Query Them Anywhere",
+  "link": "https://arxiv.org/abs/2611.28465",
+  "description": "arXiv:2611.28465v2 Announce Type: replace-cross \nAbstract: Irregular multivariate time series arrive on asynchronous, channel-specific clocks yet require continuous-time queries: interpolation, extrapolation, or trajectory classification. Sequential latent solvers accumulate drift across gaps, whereas observation- and patch-indexed tokens grow with history length and channel count until large sensor arrays exhaust GPU memory. We introduce HiPPO Functional Memory (HiPPO-FM), which stores each channel as a continuous RKHS function. Masked kernel ridge regression writes observed entries onto $M$ shifted-Legendre representers in $O(N)$ time, Cholesky whitening maps coefficient dot products to exact RKHS inner products for $N$-independent cross-channel attention, and one coordinate readout serves forecasting, reconstruction, and classification with closed-form posterior variance on demand. Every readout is ridge-optimal in a basis-invariant $M$-dimensional subspace, with pointwise linear error bounded by a coverage term non-increasing within a fixed window. Across four asynchronous forecasting suites up to 963 channels, ICU mortality against twelve baselines, twenty irregular UEA datasets, and noisy spiral extrapolation, HiPPO-FM ranks first on every suite at up to 61x lower GPU memory than the top patch-graph forecaster.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

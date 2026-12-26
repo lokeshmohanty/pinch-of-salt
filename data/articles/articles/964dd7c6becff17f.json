@@ -1,0 +1,13 @@
+{
+  "id": "964dd7c6becff17f",
+  "title": "How Should We Loop a Video Diffusion Transformer?",
+  "link": "https://arxiv.org/abs/2612.32796",
+  "description": "arXiv:2612.32796v1 Announce Type: new \nAbstract: A video diffusion transformer can spend its com- putation revisiting a noisy clip within a denoising step or taking more steps at progressively lower noise levels. Reusing blocks makes the first op- tion attractive under a parameter budget, but when should each block revisit the video, and what does it contribute on its return? We test three ways to visit six blocks twice and find that the best order depends on the objective. Immediate reuse best preserves the input image, two intervening calls maximize text-to-video caption alignment, and a full second pass minimizes image-to-video de- noising error. The second pass preserves appear- ance through frame-specific corrections whose benefit nearly vanishes when we shift them across frames. Supervising the first pass improves im- age fidelity with shared weights but reduces it with independent copies. After joint training, the first pass dominates the gradient from text fea- tures that vary jointly across space and time. We introduce Second-Pass Scaling (SPS), which re- tains the joint gradient direction for these fea- tures and takes its norm from the second pass. At 954M parameters, SPS improves on ordinary two- exit training by 2.2 points on VBench and 1.4 on VBench-I2V without changing inference.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

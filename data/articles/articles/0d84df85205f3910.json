@@ -1,0 +1,13 @@
+{
+  "id": "0d84df85205f3910",
+  "title": "Compositional Inverse Rendering: Objects as Imperfect Light Probes",
+  "link": "https://arxiv.org/abs/2612.27394",
+  "description": "arXiv:2612.27394v1 Announce Type: new \nAbstract: Every object in a scene serves as a light probe, albeit a lossy one. Its reflectance dictates which frequencies of the illumination are transmitted, and its shape decides which part of the environment is reflected into the camera. No two objects lose the surroundings identically. Recovering illumination and reflectance thus requires composing evidence across objects, which existing methods do implicitly for only a predetermined number of objects. We introduce Compositional Inverse Rendering (CIR), which makes this composition explicit and physically based, freeing it from any fixed object count. Each object follows its own stochastic diffusion trajectory in reflectance-map space and proposes a scene illumination. We compose these proposals across every frequency and direction by a parameter-free inverse-variance fusion derived from the first principles of radiometric image formation. The fused consensus then conditions the next inverse rendering step of each object. We also introduce the Compositional Objects Dataset (COD), 16 real scenes captured in nested configurations of one to five objects under fixed illumination. On synthetic scenes and on COD, CIR recovers illumination and reflectance more accurately than independent inference and than the best single object, and improves as objects are added, including at object counts never seen in training.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

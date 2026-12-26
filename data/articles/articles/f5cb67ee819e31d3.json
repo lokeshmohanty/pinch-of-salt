@@ -1,0 +1,13 @@
+{
+  "id": "f5cb67ee819e31d3",
+  "title": "A Radical Is Where It Sits: Slot-Bound Visual-Structural Modeling for Zero-Shot Chinese Character Recognition",
+  "link": "https://arxiv.org/abs/2612.33026",
+  "description": "arXiv:2612.33026v1 Announce Type: new \nAbstract: Zero-shot Chinese character recognition faces two long-standing difficulties: the candidate space is enormous, and most characters are rare, leaving little or no training data. Both motivate decomposing characters into shared radicals, so that unseen characters can be recognized from radicals learned in common ones. Existing methods, however, do not bind a candidate's structural slots to image regions, ignoring that a radical's visual form is tightly coupled with the slot it occupies: the radical \"tian\" (U+7530) fills the entire right side of \"dian\" (U+94BF) but only the right-bottom slot of \"zi\" (U+9531), and its appearance changes accordingly. Without this binding, neither difficulty is fully resolved: radical representations are imprecise, and whole-character matching drifts toward visually similar candidates when a local region degrades. We propose IDS-guided Align, Aggregate, and Disambiguate (IDS-AAD), which restores this coupling. Align binds each IDS slot to its own image region, recovering the form and position link. Since radicals recur across characters, Aggregate merges each radical into one shared prototype while typed edges preserve slot information in message passing, so unseen characters inherit trained prototypes. Disambiguate then turns these slot-wise similarities into label-free probabilities and, under a structural prior from the character's composition, rescores candidates on the few positions where look-alike characters actually differ. IDS-AAD raises average handwritten zero-shot accuracy from 61.62% (re-implemented GRSTR) to 67.73%, retains its gains under localized corruption, and improves practical rare-character and line-OCR recognition. We release our code, models, and extended version at https://github.com/ZhangDataLab/IDS-AAD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

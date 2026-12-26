@@ -1,0 +1,14 @@
+{
+  "id": "1c8bec2c421fc8ef",
+  "title": "Robust Deep Prototype Classifiers via Lipschitz Training",
+  "link": "https://arxiv.org/abs/2611.09327",
+  "description": "arXiv:2611.09327v2 Announce Type: replace-cross \nAbstract: Robustness to adversarial attacks is a necessary condition for interpretability: a successful attack means that the model changes its prediction under imperceptible changes. Nearest Prototype Classifiers, such as GLVQ, are promising because prototypes facilitate interpretation while the GLVQ loss maximizes the classification margin, thus providing robustness certificates. However, on images, these shallow models need embedding networks, and this voids the robustness certificate because small attacks in the input space can be amplified in the embedding space, exceeding the margin. To counteract this, we employ Lipschitz continuity. We show that if the embedding network is locally $L$-Lipschitz around a point $x$, and the classifier is $\\epsilon$-robust around the point's embedding, then the full model is $\\epsilon/L$-robust around $x$. Based on this theorem, we propose a novel Lipschitz training scheme for embedding networks around all training points, and we provide theory showing generalization to nearby points. We evaluate linear+softmax, linear SVM, and GLVQ classifiers combined with vanilla, adversarially trained, and Lipschitz-trained embedding networks on MNIST, CIFAR-10, and Imagenette-160, under FGSM, PGD, and C&amp;W attacks. Combining a GLVQ classifier with a Lipschitz-trained embedding network is successful in decreasing $L$ and improving the ratio $\\epsilon/L$ as well as empirical adversarial robustness. Surprisingly, adversarial training achieves the same goal: it keeps $\\epsilon$ in the embedding space large, which enables superior adversarial robustness on CIFAR-10 and Imagenette-160. On MNIST, our Lipschitz training achieves the best robustness bound $\\epsilon/L$ and the best adversarial robustness. Overall, our results suggest that local Lipschitz continuity may offer a path to transform interpretable Nearest Prototype Classifiers into accurate and robust deep models.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

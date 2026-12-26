@@ -1,0 +1,14 @@
+{
+  "id": "b6a5acbbc5c2b659",
+  "title": "GaugeLock-GS: Certifying and Pricing Geometric Tolerances in Gaussian Splatting",
+  "link": "https://arxiv.org/abs/2612.32745",
+  "description": "arXiv:2612.32745v1 Announce Type: new \nAbstract: Gaussian splatting is increasingly fitted on top of geometry measured independently by multi-view stereo, LiDAR or survey, yet photometric optimization improves images partly by silently moving that geometry. We study hard geometric tolerances: every surfel keeps a persistent anchor, and after each update its center offset is projected exactly onto a prescribed set, so one radius $\\rho$ spans exact locking, bounded refinement and unconstrained fitting. We analyze what such a contract certifies and what it costs. With frozen surfel normals, every rendered median-depth point lies within $\\rho$ of the tangent plane of the anchor that produced it; this yields an error budget for rendered surfaces in which motion along the surface matters only through normal error and curvature. In a smooth idealization, per-anchor gradient norms are the first-order shadow prices of the tolerance, and every minimizer of a quadratic penalty also solves an aggregate RMS-budget problem, so soft control bounds typical motion but not the worst case. A controlled 40k-step study on seven DTU scenes measures this trade-off. Unconstrained centers gain 0.65 dB held-out PSNR over exact locking but raise center-support error by 75% and common-extractor mesh error by 22%. A 0.10 mm tolerance buys 12% of that PSNR gain for 2% of the support cost, whereas soft penalties matched in median motion displace some centers by 17-21 mm. Locking's surface advantage shrinks as the reference degrades: the only scene where free centers give a better mesh has the least accurate anchors. Code: https://github.com/Ulteraa/GaugeLock-GS",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.GR"
+  ]
+}

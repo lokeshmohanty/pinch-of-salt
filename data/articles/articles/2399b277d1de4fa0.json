@@ -1,0 +1,14 @@
+{
+  "id": "2399b277d1de4fa0",
+  "title": "TabRSI: Recursive Self-Improvement of Tabular Language Models via Stratified Group Contrast Optimization",
+  "link": "https://arxiv.org/abs/2604.18966",
+  "description": "arXiv:2604.18966v3 Announce Type: replace-cross \nAbstract: Recursive self-improvement enables language models to refine their behavior by learning from feedback on their own generated outputs. Extending this paradigm to tabular synthesis is challenging, as individual synthetic records lack unique correct answers and generation quality depends on the statistical properties of the synthetic population. We introduce TabRSI, a recursive post-training framework in which a tabular language model and its statistical feedback model adapt together over successive rounds. At each round, the current generator produces two independent synthetic pools: one is used to refit a real-versus-synthetic discriminator, while the other is ranked by the refreshed scorer to guide policy updates. We further propose Stratified Group Contrast Optimization (SGCO), which partitions generated records into high- and low-reward strata and optimizes the contrast between their mean policy/reference log-likelihood ratios. Applying nonlinear weighting after group aggregation yields pairing-invariant updates with a shared group-level gradient weight, enabling effective learning from statistical quality rankings without requiring hand-labeled preference pairs. Across five benchmark datasets, TabRSI with SGCO boosts column-density similarity from 86.86 to 95.47 and $\\alpha$-precision from 83.40 to 96.73 over standard supervised training, outperforming extended fine-tuning and four adapted reinforcement-learning and preference-alignment baselines. Five-round trajectories, scorer-refresh comparisons, and sample-separation controls further demonstrate the effectiveness of recursive statistical feedback for tabular generation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-04T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

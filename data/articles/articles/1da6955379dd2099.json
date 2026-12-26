@@ -1,0 +1,14 @@
+{
+  "id": "1da6955379dd2099",
+  "title": "Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate",
+  "link": "https://arxiv.org/abs/2612.31723",
+  "description": "arXiv:2612.31723v1 Announce Type: cross \nAbstract: A team may need to run a large model on the GPUs it already has. Which settings help the model fit, reduce request time, and preserve answer quality? We study this question for Qwen3.5-122B-A10B on eight NVIDIA A100 40GB GPUs, using prompts of 32K to 256K tokens and the RULER benchmark. We compare six groups of settings, from how work is shared across GPUs to precision and request concurrency. BF16 inference is demonstrated through 256K. At 128K, the initial layer-dispatched runner takes a median of 105.9 s per request; a tensor-parallel vLLM configuration with larger prefill chunks takes 7.23 s, about 15x faster. Increasing the chunk size alone loses no previously correct answer against default vLLM on 1,008 items. Lower precision provides more cache capacity, but its speed and quality effects differ. Int4 reduces request time by 9.5% against default BF16 while losing three correct answers on 360 items and failing the category-quality requirement. The results lead to a practical decision procedure: check memory and request admission, identify the phase that takes the time, and evaluate each change against the workload and accuracy it must support.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI"
+  ]
+}

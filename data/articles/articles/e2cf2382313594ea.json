@@ -1,0 +1,13 @@
+{
+  "id": "e2cf2382313594ea",
+  "title": "TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?",
+  "link": "https://arxiv.org/abs/2612.27970",
+  "description": "arXiv:2612.27970v1 Announce Type: new \nAbstract: Video temporal grounding (VTG) asks a model to find the video moment that a text query describes. Recent methods based on multimodal large language models (MLLMs) report improvements, but often together with new training data, inputs, or base models, so it is unclear what produces a gain. We present TimeCheck, a systematic study that fixes one base model (Qwen3-VL-8B), its training data, and its input, and varies one training-time or test-time method at a time on three re-annotated benchmarks. In our runs, the mix of training questions helps more than any training objective we tested. Models systematically underestimate the duration of long events, even before our fine-tuning. Giving each event-length range an equal share of training questions improves mIoU by more than 10 points for events longer than 40 seconds on two benchmarks, at little cost on short events, and a smaller gain holds on the original labels. The reinforcement-learning objectives we tested give no reliable gain at our training budget. Denser input and test-time methods that read the video more closely also help, but mostly on re-annotated labels, while picking among sampled answers does not reliably beat the default answer.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

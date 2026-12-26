@@ -1,0 +1,13 @@
+{
+  "id": "d254557da0d9bad8",
+  "title": "RECIPE: Procedural Planning via Grounding in Instructional Video",
+  "link": "https://arxiv.org/abs/2605.19976",
+  "description": "arXiv:2605.19976v2 Announce Type: replace \nAbstract: Visual planning asks a model to generate the remaining steps of a procedure in natural language given a partial video context and a goal. Progress is bottlenecked by annotation: clean labeled datasets are small, domain-narrow, and encode a single execution trajectory per example, even though many valid orderings exist. Large-scale instructional video corpora such as HowTo100M offer far more procedural content, but supervised fine-tuning on pseudo-labels extracted from their noisy ASR narrations fails. We identify a key asymmetry. Extracting clean step labels from noisy video is hard, but verifying whether a generated step sequence is temporally grounded in ASR transcripts is cheap and scales to millions of videos. We exploit this asymmetry in RECIPE, which uses grounding quality as a reward signal for Group Relative Policy Optimization (GRPO), turning the noisy corpus into a verification signal rather than a labeling source. The framework applies to two input configurations, a Socratic pipeline in which a frozen vision-language model rewrites the video into a textual history and a Video configuration in which the planner consumes video tokens, and to annotated, weak, and fully unsupervised training. We evaluate on seven procedural benchmarks using a reference-based LLM-as-judge protocol with six procedural-quality criteria. RECIPE-RL improves over the base checkpoint at every scale (0.5B, 3B, 7B) and on every benchmark, with macro rubric score gains of +7 to +8 points in-domain and up to +16 points zero-shot. It outperforms supervised fine-tuning and improves over the base checkpoints even when trained entirely on the noisy corpus. Human evaluation indicates agreement between the LLM judge and human preferences (system-level Spearman $\\rho=0.900$). A diversity analysis on COIN shows that RECIPE-RL preserves the generation variety that supervised fine-tuning collapses.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "a6f0cdba2f2e30e1",
+  "title": "GRID: Grammar-Railed Decoding for Verifiable, Auditable Constrained Generation",
+  "link": "https://arxiv.org/abs/2607.11951",
+  "description": "arXiv:2607.11951v2 Announce Type: replace \nAbstract: Deploying LLM code generation where correctness is contractual -- enterprise SQL under role- and schema-level policy -- requires outputs valid and policy-compliant by construction, explicit assumptions, and an auditable record. We present GRID (Grammar-Railed Decoding), a neuro-symbolic constrained-decoding engine that keys exact next-token masks on parser configurations (lexer scan state x LALR(1) stack) rather than token sequences, using the incrementally advanced parser as a viable-prefix oracle. A byte-level trie walk bridges LLM tokens to grammar terminals, and a context-independent/context-dependent split guarantees cache-key soundness by construction. Role-based access control is compiled into the language: role projections subset grammar productions and schema lexicons restrict identifiers, making forbidden verbs and tables unreachable at mask level. We state soundness, completeness, termination, and flat per-token cost with explicit preconditions, separating what is proved, checked, and measured. On Spider dev (n=1,034, paired 95% intervals), the mask raises execution accuracy by 13.7 points at 0.5B ([10.7, 16.6]) and 11.6 on held-out test databases. At 7B, its effect is within noise on dev and slightly negative on test, and the 2.5-point gain of GRID with one repair round matches unconstrained output: for capable models, the mask buys policy, not accuracy. With one forbidden table per database, prompt instructions leak it in 86% of 7B answers that need it (22% when hidden); the mask leaks in 0 of 2,068 outputs at no accuracy cost elsewhere. Column-level policy is outside exact mask reach (not context-free under unbounded aliases), so GRID checks it post-parse and retries. Rust kernels achieve 3.6-6.7 us median per-token masking, with a bit-identical hash-chained audit trail. GRID verifies syntactic and policy correctness, not functional correctness.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.FL",
+    "cs.PL"
+  ]
+}

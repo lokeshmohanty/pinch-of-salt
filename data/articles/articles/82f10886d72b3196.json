@@ -1,0 +1,14 @@
+{
+  "id": "82f10886d72b3196",
+  "title": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+  "link": "https://arxiv.org/abs/2612.29012",
+  "description": "arXiv:2612.29012v1 Announce Type: new \nAbstract: Most stereo estimators used in robot-assisted endoscopic surgery process each frame independently, and their predictions can fluctuate under specularities, weak texture, tissue deformation, tool occlusion, and camera motion. Existing video-stereo methods address this instability by coupling temporal reasoning to a specific estimator. We ask whether a single causal refiner can instead be trained once and transferred unchanged across heterogeneous frozen estimators. We present TETHER, a 154,874-parameter causal plug-and-play refiner that uses only a frozen estimator's disparity and shared motion evidence to predict a per-pixel mixing weight that bounds the refined output between the current estimate and motion-aligned memory. It accesses neither internal features nor future frames, enabling streaming refinement within robotic perception loops. Trained on predictions from three estimators, the same TETHER model improves mean EPE for all five evaluated stereo estimators across development, held-out, and out-of-domain data: all 15 estimator $\\times$ evaluation-regime combinations improve, including two estimators never used for training or model selection. On DRENDS, used only for evaluation, TETHER improves disparity EPE, cache-grid Bad3, and metric-depth MAE and RMSE in all 25 recording $\\times$ estimator combinations. With motion alignment and evaluation support held fixed, TETHER reduces mean EPE by 3.69%, compared with 0.59% for the best constant-weight blend, while creating fewer new bad pixels. These controlled comparisons show that the advantage is not explained by temporal averaging alone.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

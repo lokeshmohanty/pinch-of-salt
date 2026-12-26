@@ -1,0 +1,14 @@
+{
+  "id": "1acc5f8791d05c38",
+  "title": "Which Trajectories Should an Agent Learn From? Tool-Aware Online Data Curation for Agentic Reinforcement Learning",
+  "link": "https://arxiv.org/abs/2606.03762",
+  "description": "arXiv:2606.03762v2 Announce Type: replace-cross \nAbstract: Agentic reinforcement learning (RL) equips large language models (LLMs) with tool-use capabilities that substantially improve reasoning on complex tasks. However, integrating tools often destabilizes training: the agent learns from rollout agentic trajectories, whose quality varies widely. Which trajectories should it learn from? To answer this question, we propose TAO-RL, a unified agentic RL framework with tool-aware online data curation. At the data level, TAO-RL filters rollouts along two criteria. It discards incorrect trajectories without any successful tool call, since such failures confound reasoning errors with failed tool execution. It then removes queries whose remaining trajectories are all correct or all incorrect, since they yield zero advantage and no learning signal. The retained data contrast successes with failures that received valid tool feedback. At the algorithmic level, TAO-RL amplifies the advantage of high-entropy tokens after successful tool calls, where the agent is uncertain how to use the returned results. Filtering thus decides which trajectories to learn from, and reshaping decides where to learn within them. Extensive experiments on 11 challenging benchmarks in math reasoning, web search, and code generation across 3 model scales demonstrate the superiority of TAO-RL over existing methods.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

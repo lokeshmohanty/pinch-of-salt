@@ -1,0 +1,13 @@
+{
+  "id": "c828ca099c2a2de9",
+  "title": "Degradation-Guided Shortcuts for Efficient Zero-Shot Diffusion-Based Image Restoration",
+  "link": "https://arxiv.org/abs/2507.04207",
+  "description": "arXiv:2507.04207v2 Announce Type: replace \nAbstract: While diffusion models have established new state-of-the-art results in zero-shot image restoration, their iterative denoising process remains a severe computational bottleneck. Existing approaches typically initialize the reverse process from pure Gaussian noise, overlooking the rich structural priors inherently available in the degraded input. In this paper, we propose a novel, training-free acceleration framework that directly leverages these priors to eliminate redundant computation. We first introduce a Degradation-Guided Shortcut (DGS), which mathematically constructs an optimal intermediate state directly from the degraded image. This enables the model to safely bypass the computationally heavy early denoising steps. To mitigate the distributional shift introduced by this shortcut approximation, we further propose Stochasticity-Enhanced Denoising (SED). SED recalibrates the reverse process by maximizing the weighting of random noise to eliminate generation disharmony. Extensive experiments on ImageNet-1K and CelebA-HQ across multiple image restoration tasks, i.e., super-resolution, deblurring, and compressed sensing, demonstrate that our approach effectively accelerates the denoising process without sacrificing image quality. Notably, our training-free framework consistently preserves the original restoration fidelity while reducing the overall computational cost by 41% to 95%.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

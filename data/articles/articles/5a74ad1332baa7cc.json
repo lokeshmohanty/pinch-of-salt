@@ -1,0 +1,13 @@
+{
+  "id": "5a74ad1332baa7cc",
+  "title": "TIDE: Time-Decoupled Iterative On-Policy Distillation for Aesthetics and Realism in Text-to-Image Generation",
+  "link": "https://arxiv.org/abs/2612.06998",
+  "description": "arXiv:2612.06998v1 Announce Type: new \nAbstract: Text-to-image models should generate images that are both aesthetically pleasing and realistic. However, optimizing either attribute alone can compromise the other, while jointly optimizing both through reinforcement learning (RL) can introduce gradient conflicts and reward imbalance. Training separate attribute-specific teachers decouples reward optimization, but integrating their capabilities into a single model remains challenging. Task-based teacher routing does not explicitly enforce both attributes on the same prompts, while fixed-weight distillation often leads to a compromise between them. In this work, we propose TIDE, a framework for jointly improving aesthetics and realism in text-to-image flow models. Motivated by the observation that the two attributes benefit from RL at different denoising stages, TIDE trains aesthetic and realism teachers over staggered timestep windows and integrates them through timestep-scheduled on-policy distillation, emphasizing aesthetic supervision early in denoising and realism supervision later. To improve capability integration beyond a single distillation round, TIDE alternates between teacher RL and student distillation, initializing both the teachers and the student of each round from the previously distilled student. Under idealized assumptions, we prove that this iterative procedure improves the combined reward. Experiments on FLUX.1-dev and FLUX.2-klein demonstrate that TIDE jointly enhances aesthetic quality and realism, outperforming existing baselines. The code and model weights will be released upon paper acceptance.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

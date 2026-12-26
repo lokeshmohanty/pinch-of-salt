@@ -1,0 +1,13 @@
+{
+  "id": "b0e13b385fbac725",
+  "title": "Rigid Positional Encoding for Multi-View Transformers",
+  "link": "https://arxiv.org/abs/2612.23668",
+  "description": "arXiv:2612.23668v1 Announce Type: new \nAbstract: Multi-view tasks typically require encoding 3D relationships between image patches. However, existing methods often define positions as image-plane coordinates or restrict geometric transforms to homogeneous matrices, limiting the expressivity of positional encoding. We introduce Rigid Positional Encoding (RigidPE), which treats each token as a rigid body with an $\\mathrm{SE}(3)$ pose and encodes feature channels using general matrix representations. Camera geometry and patch rays determine token poses. Independent token transforms yield exact relative geometry in attention scores and value aggregation, with invariance to the global frame and linear encoding overhead. To enable richer geometric interactions, we characterize a class of faithful, indecomposable representations with linear translation dependence and confirm the benefits of general encodings over homogeneous matrices. Experiments on several tasks demonstrate that RigidPE improves performance across architectures, with better runtime and memory scaling than query-view projection methods. Our code is available at https://github.com/Previsior/RigidPE.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

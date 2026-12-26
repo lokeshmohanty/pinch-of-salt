@@ -1,0 +1,16 @@
+{
+  "id": "9cd5039cc61e719d",
+  "title": "Where Is a Prediction Model Miscalibrated, and for Whom? Local Audits in Outcome-Learned Pockets",
+  "link": "https://arxiv.org/abs/2611.02639",
+  "description": "arXiv:2611.02639v3 Announce Type: replace-cross \nAbstract: A prediction model can be right on average yet predict too low for the patients who need help most and too high for others, because concentrated errors barely move an average and opposite errors cancel. We present an audit that asks where a model's predictions are systematically too high or too low, and for whom: whether average errors differ between demographic groups within the same set of similar observations. These sets, called pockets, are learned from the outcome by random-forest similarity, with a ridge-regression grouping alongside. Pockets are learned on one sample and tested on another, with confidence intervals designed to hold jointly across pockets and allow for correlated observations. The audit also reports the error sizes ruled out and the pockets too small to test, and uses no model internals. In simulations, it located an error planted for one group better than the strongest alternative in 15 of 17 scenarios, and an error planted for everyone in a region better than every available alternative in 12 of 15 at the smaller error size. It lost when the error followed a feature unrelated to the outcome or one tail of a U-shaped feature, and with 150 unequal units of correlated observations its local-error audit falsely flagged 9.1% of simulations without a planted error (target 5%). In public synthetic data from a care-management score studied by Obermeyer et al., read as a prediction of illness, no overall error was detectable, yet the score under-predicted illness in the pocket of patients with hypertension and many prior conditions and over-predicted it in the other four; Black patients were concentrated in that pocket, and a gap remained within it. An exploratory ICU audit located APACHE IVa's reported over-prediction of hospital mortality in a low-risk pocket holding half of the audit stays with an APACHE prediction, and less firmly in a mostly ventilated pocket.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ME",
+    "stat.ML"
+  ]
+}

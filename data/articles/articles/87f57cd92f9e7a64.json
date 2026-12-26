@@ -1,0 +1,13 @@
+{
+  "id": "87f57cd92f9e7a64",
+  "title": "GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback",
+  "link": "https://arxiv.org/abs/2612.07225",
+  "description": "arXiv:2612.07225v1 Announce Type: new \nAbstract: Feed-forward 3D Gaussian Splatting enables fast reconstruction but often produces inaccurate geometry and blurred details. Learned refinement improves these predictions, yet backbone-specific features and world-coordinate representations hinder transfer across reconstruction models. We propose GSteeR, a recurrent Gaussian refiner that transfers to unseen feed-forward backbones without retraining. We introduce an anchor-view ray-space representation that expresses Gaussian states, rendering-gradient feedback, and predicted corrections in a geometrically consistent manner, reducing sensitivity to coordinate conventions and scene scales. A shared recurrent network combines this feedback with Gaussian states and recurrent memory to predict corrections without backbone-specific latent features. Gradient-disagreement-guided splitting further separates Gaussians with opposing pixel-wise gradients into independently refined children, enabling finer-grained corrections and improving reconstruction fidelity. Experiments on DL3DV and RealEstate10K demonstrate that GSteeR outperforms the evaluated Gaussian refinement baselines with effective zero-shot transfer across backbones. Building on this backbone-independent design, GSteeR-X further improves reconstruction quality through joint training across diverse backbones and datasets.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

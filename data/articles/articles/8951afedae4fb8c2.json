@@ -1,0 +1,13 @@
+{
+  "id": "8951afedae4fb8c2",
+  "title": "GaugeLift: Correcting Two Cancelling Errors in Training-Free 3D Object Localization",
+  "link": "https://arxiv.org/abs/2612.32052",
+  "description": "arXiv:2612.32052v1 Announce Type: new \nAbstract: A promptable segmenter and a frozen metric depth model are enough to build a 3D object detector without training, but such a pipeline places objects far less precisely than the same pipeline with LiDAR. We show that the objects are misplaced along the line of sight, and that part of this error is the sum of two stable errors. Metric depth models read distance with a bias that changes with distance and with the camera rig, and a depth map sees only the near surface of an object. The two errors have opposite signs: they cancel for cars and add up for pedestrians, so fixing one alone can make results worse. We propose GaugeLift, a training-free correction of both errors for any frozen depth model. It reads the range bias as a curve over distance without labels, from the camera height above the road or from the vehicle's motion, takes the direction of a box from its mask, moves its centre from the visible surface inwards, and fuses static objects over time. On the nuScenes validation set, which played no part in any choice, GaugeLift raises the mAP of all five depth models we test by 0.05 to 0.10 over our run of the published pipeline (0.139 to 0.241 for its own depth model). Which step carries the gain depends on the model, as the analysis predicts: the range correction for the one strongly biased model, for which a single scale factor read from the road does slightly better than our curve, and the surface shift for the other four. On three further datasets where nothing was tuned, the per-frame steps give a clear gain in nine of twelve combinations of model and dataset and a clear loss in none. The best camera pipelines are then level with our run of the published LiDAR pipeline on the same masks.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

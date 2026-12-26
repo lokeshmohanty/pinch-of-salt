@@ -1,0 +1,14 @@
+{
+  "id": "647d9d5dbf165649",
+  "title": "SLUM-i: Semi-Supervised Learning for Urban Mapping of Informal Settlements",
+  "link": "https://arxiv.org/abs/2602.04525",
+  "description": "arXiv:2602.04525v4 Announce Type: replace-cross \nAbstract: Maps of informal settlements (slums) support urban planning, but segmenting them in satellite imagery requires pixel-level labels, which take local knowledge to draw and exist for few cities. Semi-supervised segmentation reduces this need by also learning from unlabelled images. Existing methods such as FixMatch, UniMatch, and UniMatch V2 keep a pseudo-labelled pixel only if its confidence reaches a fixed threshold. Slums are the minority class, and the model is less confident about them, so this threshold discards slum pixels far more often than background pixels. The class-adaptive threshold of FreeMatch scales with class prevalence, which keeps the slum threshold so low that the model over-predicts slums. We make two contributions. First, we release the first pixel-level annotation of the 266 informal settlements listed in Lahore's government records. Second, we propose the class-confidence threshold (CCT), whose class term follows how well each class is learned rather than how often it occurs. It uses the mean confidence of the pixels predicted as each class and adds no hyperparameter. We evaluate on the Lahore labels and on public labels for Karachi and Mumbai, using 0.5 m very-high-resolution and 10 m Sentinel-2 imagery, spatial splits, and 10%, 20%, and 30% of the training tiles labelled. CCT raises the slum intersection over union in 49 of 54 settings across three methods, two sensors, three cities, and three label budgets. The average gain is 3.65 points (95% confidence interval 1.28 to 6.58).",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

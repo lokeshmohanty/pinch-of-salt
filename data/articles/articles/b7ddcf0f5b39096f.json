@@ -1,0 +1,13 @@
+{
+  "id": "b7ddcf0f5b39096f",
+  "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+  "link": "https://arxiv.org/abs/2612.28074",
+  "description": "arXiv:2612.28074v1 Announce Type: new \nAbstract: Recent advancements in Vision-Language Models (VLMs) and Generative World Models have catalyzed a paradigm shift in end-to-end autonomous driving. However, integrating these technologies is hindered by two limitations: the inherent lack of physical grounding in generalist VLMs, and the severe inference latency of sequential architectures. To bridge these gaps, we propose UniPLM, a unified framework that jointly integrates future scene generation, trajectory planning, and scene reasoning within a lightweight VLM backbone. To guarantee feasible planning and consistent high-fidelity generation, we introduce a Dual-Phase Spatiotemporal Fidelity Refinement strategy to enhance future frame generation quality. Concurrently, a World Prior Injection mechanism aggregates scene dynamics and injects them as direct priors into the Action Model, and a Physical Quantity Encoder projects ego-status and trajectory constraints into the VLM, grounding both generation and planning in physical realities. Extensive experiments demonstrate that, among reinforcement-learning-free methods, our compact 1B-parameter model establishes state-of-the-art performance, achieving an 89.7 PDM Score for closed-loop planning on the challenging NAVSIM benchmark, and an FID of 6.1 for future frame generation on the NVIDIA PhysicalAI dataset. Additionally, task-specific modules design avoids catastrophic forgetting, preserving the robust scene reasoning capabilities of the foundation model.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

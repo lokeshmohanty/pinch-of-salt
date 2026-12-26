@@ -1,0 +1,14 @@
+{
+  "id": "4863ce9b83e0844f",
+  "title": "Barycentric Prototype Learning for Multilingual EEG Speech Decoding",
+  "link": "https://arxiv.org/abs/2612.33839",
+  "description": "arXiv:2612.33839v1 Announce Type: new \nAbstract: Multilingual speech decoding from electroencephalogram signals requires a classifier that can accommodate different label inventories, not only a reusable neural encoder. We propose UniSpeechEEG, a barycentric speech intent prototype framework built on a pretrained electroencephalogram (EEG) foundation encoder. Its idea is to generate dataset-specific classifier prototypes from a shared speech-label graph rather than learn an independent output head for each dataset. Metadata-defined correspondences map phonological, articulatory, semantic, and translation relations to canonical speech nodes. Relational message passing produces shared node representations, and each candidate label reads out a normalized barycentric combination as its classifier prototype. In our experiments, the EEG backbone is frozen, and the shared projection and prototype generator are optimized using source-label cross-entropy. A new candidate inventory is instantiated from linguistic metadata without fitting target-specific classifier weights. Target EEG is excluded from graph construction and training, while the source graph and learned parameters remain fixed during inference. Evaluation on four EEG speech datasets shows that UniSpeechEEG achieves the highest within-dataset accuracies among the compared methods. Separate leave-one-dataset-out (LODO) head comparisons reveal a performance gap relative to adapted classifiers, clarifying the challenge of transfer without target EEG.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.SD"
+  ]
+}

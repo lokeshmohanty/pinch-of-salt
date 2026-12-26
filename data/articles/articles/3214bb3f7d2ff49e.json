@@ -1,0 +1,13 @@
+{
+  "id": "3214bb3f7d2ff49e",
+  "title": "Parameter-Efficient Adaptation of Vision-Language Backbones for Blind Image Quality Assessment under Content-Disjoint Evaluation",
+  "link": "https://arxiv.org/abs/2606.02002",
+  "description": "arXiv:2606.02002v4 Announce Type: replace \nAbstract: Blind image quality assessment (BIQA) predicts perceived quality without a pristine reference. Methods built on vision-language models (VLMs) lead published benchmarks, but those benchmarks are usually reported on synthetic-distortion databases under \\emph{image-level splitting}, which assigns individual distorted images to partitions, placing distorted versions of one reference in both training and test sets. The alternative, \\emph{reference-level splitting}, keeps every distorted version of a reference in one partition, so that no scene content is shared; we call this \\emph{content-disjoint evaluation}. Seven trained methods and three training-free metrics are evaluated on six databases under both protocols on identical folds, every comparison tested with a corrected resampled $t$-test and Holm correction. The protocol changes the ranking: the method ranking first on three of the four synthetic databases under image-level splitting ranks first on none under reference-level splitting of the same data. Image-level scores exceed reference-level scores by $0.040$ to $0.244$ SROCC, whereas the training-free metrics, never fitted to a fold, show no protocol gap at all, isolating shared reference content as the cause rather than harder test sets. Under reference-level evaluation, adapting a frozen SigLIP backbone with Low-Rank Adaptation (LoRA), training $0.23\\%$ of its parameters, ranks first on all six databases and raises KonIQ-10k SROCC from $0.883$ to $0.950$. Full fine-tuning fits in $8.06$~GB on one consumer GPU and does not improve on it, and the pattern reproduces with SigLIP2. A natural-scene-statistics descriptor and a second frozen VLM stream help the frozen model and add nothing once the backbone is adapted.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

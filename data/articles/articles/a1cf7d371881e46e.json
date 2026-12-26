@@ -1,0 +1,15 @@
+{
+  "id": "a1cf7d371881e46e",
+  "title": "Uncertainty-Aware Bone Age Assessment: Analysis of Conformal and Bayesian Methods",
+  "link": "https://arxiv.org/abs/2612.23199",
+  "description": "arXiv:2612.23199v1 Announce Type: cross \nAbstract: Bone age assessment from pediatric hand radiographs is widely used to evaluate skeletal maturity; yet, most deep learning methods provide only point estimates without indicating their reliability. This limitation is critical in clinical and forensic settings, where incorrect but overconfident estimates can affect downstream decisions. In this work, we present a unified benchmark of uncertainty quantification methods for bone age regression on the RSNA Pediatric Bone Age dataset. We train multi-input models that combine hand radiographs with sex information and evaluate three backbones: EfficientNet-B3, ConvNeXtV2-Tiny, and ViT-B/16, allowing us to assess whether UQ performance is model-agnostic. We compare six uncertainty quantification strategies: vanilla conformal prediction (CP), kNN-based CP (kNN-CP), Random-Forest-based CP (RF-CP), conformalized quantile regression, Monte Carlo Dropout (MCD), and Bayesian Neural Networks (BNNs). Methods are benchmarked through quantitative evaluations of point prediction accuracy and uncertainty quantification metrics across multiple nominal coverage levels, together with a qualitative analysis of the resulting prediction intervals. EfficientNet-B3 achieves the highest prediction accuracy, while RF-CP consistently provides the best coverage-width trade-off by producing adaptive prediction intervals with reliable empirical coverage. Vanilla CP and kNN-CP remain competitive, whereas MCD tends to under-cover, and BNNs produce overly conservative intervals. The source code is available at https://github.com/bilgedogan/boneage_uncertainty .",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV",
+    "cs.LG"
+  ]
+}

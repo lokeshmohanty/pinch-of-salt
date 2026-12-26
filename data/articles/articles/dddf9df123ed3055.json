@@ -1,0 +1,13 @@
+{
+  "id": "dddf9df123ed3055",
+  "title": "Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?",
+  "link": "https://arxiv.org/abs/2611.25713",
+  "description": "arXiv:2611.25713v3 Announce Type: replace \nAbstract: DeepStack-style vision-language models inject visual tokens at the language-model input (main entry) and deeper decoder layers (later entries), yet same-image visual question-answering accuracy cannot reveal how trained models divide work between them. We therefore feed main and later mismatched versions of one image, differing in an object's attribute (e.g., color), visual quality (undegraded versus desaturated, blurred, or downsampled), or both. Under a single-object color conflict on photographs, original DeepStack follows the later entries, whereas Qwen3-VL-8B and 32B follow main. When main receives a desaturated synthetic image while later keeps an undegraded recolored object, later shifts the log-probability margin between the two colors more strongly than with undegraded main across all four tested models (including Granite Vision). Whether later can also recover lost accuracy, however, depends sharply on the model: when blur at both entries costs both Qwen models 50 percentage points on a synthetic visual task, keeping later undegraded recovers 48 points in Qwen3-VL-32B but only 8 in Qwen3-VL-8B. Unlike conflict dominance, these recovery patterns identify which entry each model can zero out with little GQA attribute loss. Although DeepStack follows later under conflict, either entry suffices on GQA attributes (at most 3.45 points lost when zeroed), letting split inference (transmitting compressed visual features) send only main at higher precision and cut bytes by 49% at comparable accuracy versus compressing all entries. Thus, an entry's role cannot be inferred from the architecture or same-image accuracy, and must be diagnosed per checkpoint before pruning or compressing features.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

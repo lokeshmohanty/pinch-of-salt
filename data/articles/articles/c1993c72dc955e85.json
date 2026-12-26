@@ -1,0 +1,13 @@
+{
+  "id": "c1993c72dc955e85",
+  "title": "NeuRender: Photorealistic Generative Rendering from Engine Signals",
+  "link": "https://arxiv.org/abs/2612.31579",
+  "description": "arXiv:2612.31579v1 Announce Type: new \nAbstract: Real-time rendering has made great progress toward photorealism, yet indirect illumination, translucency, and detailed material appearance still demand costly approximations or artist authoring. Video diffusion models instead learn realistic appearance from real videos, suggesting that learned appearance could complement explicit engine simulation. We present NeuRender, a streaming generative renderer that maps engine signals to photorealistic video. It accepts the two common engine signals: G-buffers, per-pixel maps of geometry and materials, and the engine render, its final output frame. Such signals rarely come with a real-world counterpart, so we derive them from real videos: each video, kept as the target, yields an aligned engine-style render, its estimated G-buffers, and an optional shading residual that conveys lighting details. Trained on these pairs, a single model handles either input signal and renders causally in a few steps. On real-video, game, and synthetic benchmarks and on NeuRender-Unreal, our benchmark of native engine output, NeuRender balances realism and input fidelity better than recent approaches. It tolerates incomplete G-buffers, and joint training beats separate single-mode models in fidelity. NeuRender is a step toward learned photorealistic real-time rendering.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

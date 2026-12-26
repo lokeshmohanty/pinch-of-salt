@@ -1,0 +1,14 @@
+{
+  "id": "980159d83fbb0ca9",
+  "title": "Mask Visibility as a Control Interface for Molecular Diffusion",
+  "link": "https://arxiv.org/abs/2609.34301",
+  "description": "arXiv:2609.34301v3 Announce Type: replace-cross \nAbstract: Iterative small-molecule design requires coordinating three coupled decisions: which properties to steer, where in a molecule to intervene, and which analogs warrant costly evaluation. Existing pipelines scatter these roles across disjoint models or delegate chemistry to opaque text prompts. We propose turning mask visibility inside one frozen masked discrete-diffusion model (CAGenMol-2, 80M parameters) into a programmable control interface. Placing 3D protein pockets, continuous Fourier property slots, and fragment-based SAFE tokens in one shared sequence lets a single checkpoint perform pocket conditioning, continuous steering, bidirectional fragment editing, and selective scalar measurement. Contrasting unconditional and target-conditioned visible-token probabilities in one batched pass yields Pure LLR, a direction-specific saliency score that localizes target-incompatible substructures without gradients or token sweeps, while iterative masked infilling enables gradient-free 3D pocket search. Building on these native handles, CAGenesis compiles unseen black-box oracle feedback---spanning multi-endpoint safety, core preservation, scaffold hopping, and co-folding---into continuous targets, core-disjoint edit masks, and confidence-gated evaluation queues without updating either pretrained model. Across native and 50 held-out multi-constraint benchmarks, CAGenMol-2 strengthens controlled edit localization and reaches 70.8% CrossDocked2020 Success Rate, while CAGenesis doubles verified diverse hit yield over generic tool use on the same frozen models (71.6% vs. 34.7%) and cuts search docking calls by 28.6% relative to frontier direct-SMILES generation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "73f6173caa684634",
+  "title": "AnoKato: A Real-Capture Dataset for Geometric Perception Beyond the Upright Camera",
+  "link": "https://arxiv.org/abs/2603.19654",
+  "description": "arXiv:2603.19654v2 Announce Type: replace \nAbstract: Geometric perception on phones, headsets, and robots must remain reliable when the camera turns sideways, points downward, or is inverted, and visual estimates are needed when inertial sensing is unavailable, drifting, or uninitialized. Yet evaluation still relies on upright views, panorama crops, or synthetic image rotation, none of which capture how scenes and capture conditions change under physical camera motion. We introduce AnoKato, a dataset of 164K frames from 105 continuous phone recordings across 26 indoor and outdoor scenes, with 41% of frames tilted beyond 90{\\deg}. Each frame includes a gravity label from visual-inertial tracking, two inertial gravity priors, a camera pose, and LiDAR depth; scene-disjoint splits support gravity estimation from single images and video. Panorama-trained calibrators average 73{\\deg}-84{\\deg} error on views tilted 60{\\deg}-120{\\deg}, and G3T, trained on posed real video, errs by 84{\\deg} on inverted views. With the same architecture and budget, training on AnoKato instead of full-sphere panorama crops lowers error in this range from 44{\\deg} to 9{\\deg}, and from 44{\\deg} to 18{\\deg} on ARKitScenes videos, and combining both sources is best overall. Published multi-frame models gain little outside inverted views, while fusing our baseline with VGGT camera motion lowers its video error from 20{\\deg} to 14{\\deg}. Images help inertial priors only when their confidence is reliable. Weighting by our baseline lowers the error of an accelerometer prior from 17{\\deg} to 10{\\deg}, whereas confident but wrong GeoCalib predictions raise it to 66{\\deg}. For depth, real inverted captures increase error by 32-53% for four of five models versus matched upright frames, but synthetic rotation of the same frames gives similar increases, and the change for Depth Pro is not significant.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

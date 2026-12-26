@@ -1,0 +1,13 @@
+{
+  "id": "1dfb0b6ac04c00fd",
+  "title": "FR-LoD3: Adding Fa\\c{c}ade Openings to LoD2 Building Models by Multi-View Fusion and Multimodal LLM Review",
+  "link": "https://arxiv.org/abs/2612.32417",
+  "description": "arXiv:2612.32417v1 Announce Type: new \nAbstract: Many building-level analyses, such as renovation planning and daylight assessment, need the windows and doors of the fa\\c{c}ades, which LoD2 city models do not contain. This paper presents FR-LoD3 (Fusion and Review), which adds openings to a LoD2 model reconstructed using building footprint and aerial laser scanning data. A zero-shot open-set detector finds openings on rectified views of each wall and on the original images of these views; each detection is corrected for the parallax of its view, and the detections are fused by a vote in which each view counts only where it sees the wall. A multimodal large language model (MLLM) then reviews the openings of the whole building on nadir, oblique and rectified images and returns typed edits, such as deleting an opening or adding one like an existing one. Deterministic code checks each edit and computes the 3D geometry of every added or changed opening; the MLLM outputs no image coordinates or 3D geometry. To evaluate the method, openings are matched in 3D against LoD3 ground truth on 32 fa\\c{c}ades of 19 buildings of the TUM2TWIN campus. The fused opening detections from open-set detectors achieve reasonable performance, and MLLM review further improves recall of the opening. The review also recovers openings on walls that the selected views hardly cover. The effects made by the editing steps from the MLLM review, as well cost of MLLM API call and the running time of the whole pipeline are carefully analyzed. The reconstructed LoD3 models can be viewed at https://childhoo.github.io/b3d-showcase/.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

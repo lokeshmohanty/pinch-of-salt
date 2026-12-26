@@ -1,0 +1,15 @@
+{
+  "id": "de0acb546bdfa5be",
+  "title": "Estimation of Dense Pinna Landmarks from 3D Head Meshes",
+  "link": "https://arxiv.org/abs/2612.12910",
+  "description": "arXiv:2612.12910v1 Announce Type: new \nAbstract: Pipelines that compute individual head-related transfer functions (HRTFs) from 3D head scans use pinna landmarks for anthropometry, parametric pinna models and mesh processing. We present an estimator for the dense 205-point scheme of Fantini et al. on 3D head meshes. It fits a dense shape model as a prior, refines it with a DiffusionNet on the ear mesh and with heatmap networks on multi-view depth renders, and fuses the two estimates. As we know of no public benchmark for dense pinna landmarks on 3D meshes, we evaluate it on one built from public data: we lift the published labels from lateral depth images of the HUTUBS head meshes onto the meshes, and fix five subject folds, a metric that separates the error along a contour from the error across it, and six baselines. In subject-level cross-validation on 55 subjects, the estimator reaches 1.65 mm (95% subject-bootstrap interval 1.53-1.77 mm). The shape-model fit, an active shape model, a PointNet++-style regression and a single-view network reach 2.07, 3.12, 3.15 and 1.88 mm. In registered ablations, three elements of the design brought at most 0.007 mm. Of the squared error, 83% lies along the contours. To check what this error does to the HRTF, we warp 10 real scans, selected across the error range without the 8 largest errors, by their out-of-fold residuals and simulate them with the boundary-element method: the HRTF changes by a median of 1.99 dB (range 1.51-3.82) and its first notch moves by 2.6%, against 5.98 dB and 17.0% between subjects. We release the code, lifted labels, folds, out-of-fold predictions, trained models and simulation results.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.SD",
+    "eess.IV"
+  ]
+}

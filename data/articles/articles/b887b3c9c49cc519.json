@@ -1,0 +1,15 @@
+{
+  "id": "b887b3c9c49cc519",
+  "title": "SeLMRoute: Probabilistic Semantic Evidence for Large Language Model Routing",
+  "link": "https://arxiv.org/abs/2609.34736",
+  "description": "arXiv:2609.34736v2 Announce Type: replace \nAbstract: Large language model (LLM) routing aims to select the most suitable model for each incoming query. Most existing routers learn this decision directly from query embeddings, model representations, preference data, or clusters of similar examples. Such approaches can be effective, yet the representation used for routing rarely states what a query actually requires. We introduce SeLMRoute, a routing framework that separates the extraction of candidate-independent semantic evidence from the learning of candidate performance and the application of deployment objectives. A decision model first evaluates a set of interpretable questions about the query, such as its reasoning requirements and use of external knowledge, with each judgment retained as a probability distribution. The resulting probabilistic semantic state is used by a lightweight supervised router to estimate candidate model performance. Routing objectives are applied afterwards, so the same state supports performance-oriented and cost-aware decisions. On LLMRouterBench (15 datasets, 20 models, 11,481 queries), SeLMRoute achieves an average accuracy of $72.08 \\pm 0.45$%, while grouped five-fold out-of-fold evaluation reaches 72.64%, compared with 69.23% for the strongest fixed candidate. Under identical partitions, SeLMRoute matches or exceeds the Avengers and nearest neighbor routers, as well as dense, lexical, and task-family representations, in mean accuracy. Probability mass helps most on semantically uncertain queries, and accuracy tracks decision model quality across four backends. In a separate 13-model performance-cost setting, SeLMRoute improves performance in all five grouped splits, with a mean PerfGain of 2.66%, while semantic extraction adds about 0.2% to candidate cost. Our code is available at https://github.com/Indigma-Innovations/SeLMRoute.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ]
+}

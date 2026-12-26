@@ -1,0 +1,13 @@
+{
+  "id": "f5e752eebc592659",
+  "title": "Iroha: Iterative Refinement Guided by Line-Typed Context for Anime Paint-Bucket Colorization",
+  "link": "https://arxiv.org/abs/2612.19348",
+  "description": "arXiv:2612.19348v2 Announce Type: replace \nAbstract: In cel animation production, filling every line-enclosed region of a frame with a flat palette color remains a labor-intensive manual task. Existing methods automate this line art colorization process via region matching, transferring colors from reference frames (painted keyframes) to target frames by comparing region appearance features. However, they treat the line art merely as raw input pixels and do not explicitly leverage its neighborhood structure when deciding colors, especially across color lines, the red and blue strokes animators draw to separate highlights and shadows from base colors. To leverage this structure at inference, we introduce Iroha, a training-free refinement module for any region matcher. By recording which regions touch across each line type and linking regions across adjacent frames, Iroha uses line-typed neighborhood context to iteratively refine all region colors. This enables Iroha to color all in-betweens of a cut jointly from its painted keyframes, matching studio workflows. In addition to this refinement, we propose new region matchers that combine frozen global and local DINOv3 views (Aoba) with lightweight LoRA adaptation trained directly with the inference matching objective (Momiji). Across diverse datasets and reference protocols, our approach consistently resolves cross-color-line confusions made by existing matchers, transfers to an unseen title without retraining, and reaches a state-of-the-art 95.1% region accuracy on production cuts.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "991b6e1541557c64",
+  "title": "Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision",
+  "link": "https://arxiv.org/abs/2612.03543",
+  "description": "arXiv:2612.03543v1 Announce Type: new \nAbstract: Latent world models enable closed-loop planning by predicting future states under candidate action sequences, but distribution shifts can degrade these predictions. To mitigate this degradation, test-time adaptation updates the world model using recent executed transitions. However, planning relies on predictions under unexecuted candidate action sequences, and these updates do not necessarily improve those predictions. We analyze this mismatch by comparing predictions before and after each update at the same planning state using identical candidate action sequences. We find that updates reduce candidate prediction error on average, but their benefits weaken and the fraction of degraded predictions increases as candidate actions differ more from the preceding executed action and as prediction horizons increase. A further analysis shows that supervising adaptation with the future observations that would result from executing the candidates improves closed-loop task success. However, these ground-truth futures are unavailable at test time because the candidates have not been executed. They can instead be obtained through simulator branching during training and used as counterfactual supervision. We therefore propose MeTAPlan, which uses this supervision during meta-training to learn how to scale updates computed from executed transitions, separately for each parameter group. At test time, the learned scaling model predicts these scaling factors without requiring ground-truth futures. With AdaJEPA, MeTAPlan improves closed-loop task success over baseline test-time adaptation by 1.1, 3.0, and 5.6 percentage points on unseen object shapes, visual shifts, and unseen maze layouts, respectively.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.LG",
+    "cs.RO"
+  ]
+}

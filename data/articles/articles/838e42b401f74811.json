@@ -1,0 +1,13 @@
+{
+  "id": "838e42b401f74811",
+  "title": "Hierarchy-Guided Query Learning with Localization-Aware Selection for Open-Vocabulary Object Detection",
+  "link": "https://arxiv.org/abs/2612.23887",
+  "description": "arXiv:2612.23887v1 Announce Type: new \nAbstract: Open-vocabulary object detection (OVD) detects objects of arbitrary categories specified by text, including novel categories without box annotations. Since users query objects at different semantic levels, e.g., ''truck'' or ''dump truck,'' recent studies have introduced category hierarchies into OVD. However, their detectors still treat categories as unrelated labels. Two issues remain: (1) object queries are not explicitly taught how a category relates to its parent, so parent knowledge learned from base categories is not passed on to novel children; and (2) even a correct category score does not indicate how accurately a box covers the object, while existing remedies treat every unannotated region as background and thus suppress novel objects. To address these issues, we propose hierarchy-guided query learning (HQL) with localization-aware selection (LAS) for Transformer-based OVD. HQL supervises object queries at both the parent and child levels and modulates each child score by its parent score with a learnable exponent. It further fuses detector scores with region-level scores from a frozen vision--language model. LAS predicts a class-agnostic IoU supervised only on queries that overlap annotated objects, without treating the remaining regions as background, and combines it with category scores to select encoder queries and rank final detections. On two hierarchically annotated datasets, our method achieves the best overall balance between base and novel categories at both semantic levels among the compared two-stage, Transformer-based, and hierarchy-aware methods.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

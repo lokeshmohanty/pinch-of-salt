@@ -1,0 +1,13 @@
+{
+  "id": "73ce67528ccb101d",
+  "title": "Evaluating the Faithfulness and Reliability of Latent Harm Monitors beyond In-Distribution Benchmarks",
+  "link": "https://arxiv.org/abs/2610.30727",
+  "description": "arXiv:2610.30727v2 Announce Type: replace \nAbstract: A deployed language model should not answer every request: it has to tell harmful requests from benign ones and refuse only the harmful ones, yet this refusal behaviour is brittle. Earlier work reports that models encode the harmfulness of a request separately from the decision to refuse it. Latent harm monitors such as Latent Guard build on this by reading harmfulness directly from the model's internal activations. Because they reuse activations computed during the forward pass, they are cheap to run and could catch harmful requests that the model fails to refuse. We ask whether such a monitor gives a reliable, independent check in deployment: does it hold up under distribution shift, and does it do more than repeat the model's own refusal? Across 15 open instruction-tuned models, we evaluate 38 activation-based monitors on out-of-distribution prompts: existing harmful and harmless requests that are rephrased, wrapped in persuasive or jailbreak framing, or made to sound alarming, while keeping their original harm label. We compare each monitor with the model's own refusal at the same false-alarm rate. Although the activation monitors are near perfect in distribution, their performance degrades under these shifts. Latent Guard as published falls below classifiers that read only the text of the prompt, and stronger activation probes show no consistent advantage over sentence-embedding classifiers trained on the same data. Latent monitors should therefore be tested against realistic distribution shift and adversarial scenarios before they can be trusted in deployment.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

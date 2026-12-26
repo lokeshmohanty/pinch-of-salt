@@ -1,0 +1,14 @@
+{
+  "id": "0cbd2f79a0fdbbf8",
+  "title": "What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation",
+  "link": "https://arxiv.org/abs/2612.24184",
+  "description": "arXiv:2612.24184v1 Announce Type: new \nAbstract: Foundation models such as DINOv2 are adapted to aerial image segmentation by full or parameter-efficient fine-tuning, such as low-rank adaptation (LoRA). Choices between them are usually made, and often reported, on validation, because benchmarks such as LoveDA withhold test labels. We test whether validation conclusions hold on held-out test areas by adapting a frozen DINOv2 with LoRA, varying rank, backbone size, labeled fraction and decoder head, against full fine-tuning. Configurations are trained three times, and all 103 LoveDA runs are scored on the official test server, none chosen on test. On LoveDA test, validation conclusions about small differences fail: each rank doubling adds 0.41 points of mean intersection over union on validation but 0.06 on test, full fine-tuning, below LoRA on validation, is 0.98 points above it on test, and LoRA's gain over the frozen model no longer grows with model size. Validation and test scores correlate at 0.80 across all runs but 0.05 within the rank sweep: validation separates large differences, not the small ones that decide adaptation choices; these should be selected on validation and confirmed with repeated test runs. On test, adapting at all, a larger backbone rather than a larger adapter, and more labels still help. On iSAID, with many small objects and validation labels only, adaptation adds 7.4 to 13.0 points; resolution limits small objects, context large ones. Stronger decoder heads help frozen features far more than adapted ones. We also measure six evaluation pitfalls. Code and run records are available at https://github.com/EmirMontazeri/LoRA-DINO.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "eess.IV"
+  ]
+}

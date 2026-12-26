@@ -1,0 +1,13 @@
+{
+  "id": "a2e31f60f9c533d0",
+  "title": "Spatiotemporal Responses Guide Diffusion Transformer Editing",
+  "link": "https://arxiv.org/abs/2612.33299",
+  "description": "arXiv:2612.33299v1 Announce Type: new \nAbstract: Diffusion transformers index their hidden tokens by space and video time, and correspondence methods can locate a subject inside them. Locating a subject, however, does not tell an editor how strongly, in which direction, or with what spatial spread a hidden write will change the generated video. This gap is measurable: a direct-head observer predicts the direction of a write with cosine 0.993 yet misses its magnitude with relative error 0.81, pooled observations cancel signed regional effects, and responses cached at one denoising state fail at another. We introduce ST-Lens, which measures the signed, coordinate-resolved downstream response of candidate writes through the frozen network, and response-coupled residual editing (RCRE), which fits a requested change under a hidden-state budget and verifies each finite write before sampling continues. On 768 held-out image-DiT writes, ST-Lens reduces response-prediction error by 37.15% relative to frozen-path observation. Through complete Wan rollouts, measured responses reduce motion-target error from 0.264 to 0.024 px/s. On the full DAVIS editing benchmark, ST-Lens reaches 81.12% joint position-motion accuracy and leads all six reported metrics. A seven-scene extension reaches 93.36% joint accuracy and 0.7513 foreground SSIM. Ablations show that coordinate preservation, current-state measurement, feature-derived supports, and the measured hidden writes each contribute to these gains.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

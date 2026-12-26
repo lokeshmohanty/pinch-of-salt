@@ -1,0 +1,13 @@
+{
+  "id": "7b154bba9865d96b",
+  "title": "TokenPrint: A Calibrated Token-Space Fingerprint for Language-Model Provenance",
+  "link": "https://arxiv.org/abs/2608.08139",
+  "description": "arXiv:2608.08139v2 Announce Type: replace \nAbstract: Establishing the provenance of a language model, its base checkpoint and possible overlap in training data, is a governance challenge that metadata alone cannot resolve. We introduce TokenPrint, a training-free fingerprint that compares the top-$k$ vocabulary projections of late hidden states on 250 fixed probes using Jaccard overlap of decoded token strings. Calibrated on 32 open-weight models (0.6B--32B) with documented relationships, similarity follows relatedness: 0.67 for instruction-tuned models against their own base, 0.48 for models trained on identical data without shared weights, 0.39 for reasoning distillations against their documented base, and 0.22 for models with no documented relationship. The identical-data signal persists across organizations, tokenizers, and architectures, and appears within the first 1% of training, before measurable task competence; a token-matched model trained on a different web corpus reaches part of it, so the score measures graded training-distribution overlap rather than corpus identity. For lineage retrieval, the documented base ranks in the top two for all five DeepSeek-R1 distillations, including a math-specialized base that metadata misidentifies, and for 88% of 16 parent$\\rightarrow$child pairs. On identical models, TokenPrint retrieves documented bases more reliably than PhyloLM and LLM DNA (5/5 in the top two vs. 2/5 and 0/5) without generating text. Its lineage structure replicates on three independent probe suites and survives restriction to the top 5 output tokens, and all 42 quantized copies we test retrieve their own original at rank 1. We release probes, code, and fingerprints",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

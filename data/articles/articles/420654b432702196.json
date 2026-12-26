@@ -1,0 +1,13 @@
+{
+  "id": "420654b432702196",
+  "title": "The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning",
+  "link": "https://arxiv.org/abs/2612.34553",
+  "description": "arXiv:2612.34553v1 Announce Type: new \nAbstract: Visual token pruning reduces the inference cost of multimodal large language models by keeping only a subset of visual tokens, and instruction relevance is widely regarded as an effective criterion for selecting them. We identify a counterintuitive failure mode of this criterion, which we call self-confirmation. Even when the queried object is absent, high-relevance tokens may capture query-aligned cues while broader scene context is discarded, leaving the model with evidence biased toward the queried premise. The model then confirms that premise rather than verifying it, turning grounded negatives into hallucinated positives. Whereas prior work has primarily framed token pruning as a remedy for hallucination, we show that relevance pruning can itself induce hallucination at the evidence-selection stage. This failure intensifies as relevance concentrates on a smaller subset of tokens, yet aggregate metrics can conceal it: at a 64-token budget, relevance-only pruning matches the full-token model's F1 while nearly doubling its false positives. To mitigate self-confirmation, we introduce SHARP, a training-free, concentration-adaptive pruning method that restores complementary context and attenuates dominant query-aligned cues. SHARP reduces false-positive hallucinations without merely shifting errors toward omission. As pruning methods approach full-token aggregate performance, their hallucination-omission balance becomes increasingly important, motivating separate reporting and application-dependent control of both error types. Code is available at https://github.com/chssong/relevance-trap.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

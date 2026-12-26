@@ -1,0 +1,13 @@
+{
+  "id": "46c7c5ea9dd2c305",
+  "title": "TractoRC: A Unified Probabilistic Learning Framework for Joint Tractogram Registration and Streamline Clustering",
+  "link": "https://arxiv.org/abs/2603.10418",
+  "description": "arXiv:2603.10418v2 Announce Type: replace \nAbstract: Diffusion MRI tractography enables in vivo reconstruction of white matter pathways. Two key tasks in tractography analysis are tractogram registration, which aligns anatomical fiber tract structures across subjects, and streamline clustering, which groups streamlines into anatomically coherent fiber bundles. Despite their shared geometric basis, registration and clustering are typically optimized independently, failing to exploit their complementary nature. In this work, we propose TractoRC, a unified framework that jointly learns tractogram registration and streamline clustering by embedding streamline points into a shared latent space. In this space, we formulate the two tasks through probabilistic modeling of representative geometric structures: the registration subnetwork predicts spatial probability maps to derive keypoints that serve as control points for differentiable thin-plate spline transformations, while the clustering subnetwork aggregates pointwise features into streamline embeddings and learns latent cluster centroids for probabilistic cluster assignment. Self-supervised pretraining promotes transformation-equivariant keypoint detection and aligns embedding distances with streamline geometry. Joint optimization integrates alignment and clustering objectives to shape the shared representation, coupling tractogram-level correspondence estimation with streamline-level structural organization. Experiments on three datasets spanning different populations demonstrate improved geometric alignment and effective streamline clustering.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

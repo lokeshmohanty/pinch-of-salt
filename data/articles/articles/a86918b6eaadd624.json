@@ -1,0 +1,13 @@
+{
+  "id": "a86918b6eaadd624",
+  "title": "FlexPT: Learning Flexible Poin Transformers with FlexBuckets",
+  "link": "https://arxiv.org/abs/2612.07476",
+  "description": "arXiv:2612.07476v1 Announce Type: new \nAbstract: Local point-cloud attention must preserve meaningful geometric context across varying densities. Fixed-cardinality patches regularize computation, but cover less space in dense regions and reach farther in sparse ones. We propose FlexPT, a point transformer whose FlexBuckets fix stage-local spatial extents while allowing group lengths to follow occupancy. Axis-selective half shifts reconnect boundary neighbors, and complementary cubic and anisotropic partitions provide directional context. Exact routing packs intact buckets for variable-length softmax attention without global sorting or padding. LiteCPE encodes local geometry through a low-rank path, reducing total model parameters by 66.0% relative to PTv3's xCPE-based backbone. FlexPT matches or outperforms PTv3 on seven semantic segmentation benchmarks and two additional 3D tasks. At 2.1M points, FlexBucket construction is 31.6x faster than PTv3-style serialization; on the fixed-density, batch-size-one benchmark, full-backbone latency and peak memory fall by 25.3% and 24.2%. Speed depends on workload: FlexPT has 14.7% lower latency than LitePT-S* on normal batch-size-four inputs, but higher latency on the 2.1M-point, batch-size-one input. Density and point-cap studies quantify accuracy--cost trade-offs.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

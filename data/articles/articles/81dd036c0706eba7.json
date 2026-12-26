@@ -1,0 +1,16 @@
+{
+  "id": "81dd036c0706eba7",
+  "title": "Dual-Path Vision Token Routing: Decoupling Visual and Textual Depth in Multimodal Decoders",
+  "link": "https://arxiv.org/abs/2606.09131",
+  "description": "arXiv:2606.09131v2 Announce Type: replace \nAbstract: Visual tokens and text tokens serve different roles in multimodal decoders, yet commonly traverse the same number of layers. We introduce Dual-Path Vision Token Routing with Late Fusion (DPVR-LF), a fixed modality-dependent architecture that separates visual and textual depth. A shared multimodal prefix feeds a visual branch and a text-only middle stack; the streams reunite in the final decoder layers. This structure retains all image positions at the fusion interface and the full depth of text processing. Withdrawal, frozen-state and identity-fusion controls compare choices of visual depth, late access and branch adaptation. On LLaVA-1.5-7B, training-free withdrawal at layer 20 obtains POPE 85.46% and SEED-image 65.45%, while identity fusion at layer 18 obtains 85.43% and 65.44%. At 576 image and 128 text tokens, their counted FLOPs reductions are 29.0% and 31.4%, respectively; the one-block LF architecture gives a 29.0% reduction. Evaluations on 7B and 13B LLaVA models and a Qwen2.5-VL instantiation characterize task-dependent outcomes, with training scope distinguished from routing effects. Synthetic execution measurements show 25.0% lower batch-one prefill latency for LF on H20-3e, whereas cached total generation remains slightly slower. The resulting framework makes visual depth, fusion access and branch capacity explicit design choices and relates their arithmetic costs to stage-specific execution behavior.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CV",
+    "cs.LG"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "6b2325055cab0e28",
+  "title": "FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning",
+  "link": "https://arxiv.org/abs/2612.34186",
+  "description": "arXiv:2612.34186v1 Announce Type: new \nAbstract: Federated learning (FL) enables multiple clients to collaboratively train a global model without sharing private data. However, clients in practical FL scenarios often collect data from different domains, leading to severe domain shift and degraded global model performance. In our conference work, we addressed this problem by constructing domain-specific prototypes to preserve domain semantics and guide local training. However, this approach assumes that every class is observed within each domain, which may not hold when clients have heterogeneous label distributions. The coexistence of domain and label heterogeneity introduces two major challenges. First, domain-specific prototypes may be missing or unreliable when the corresponding classes are absent or represented by only a few samples. Second, local classifiers tend to be biased toward locally dominant classes, resulting in biased global decision boundaries after model aggregation. To address these challenges, we propose FedDAP+, which consists of two complementary components. First, we introduce a reliability-aware prototype refinement mechanism that reconstructs missing prototypes and refines unreliable ones on the server using same-class prototypes from other domains. Second, we introduce a prototype-guided classifier calibration that uses the refined prototypes as anchors to correct the biased classifiers and align decision boundaries across clients. These two components complement each other, as prototype refinement provides more reliable anchors for classifier calibration. Extensive experiments on DomainNet, Office-10, and PACS demonstrate the effectiveness of FedDAP+ under coupled domain and label heterogeneity.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

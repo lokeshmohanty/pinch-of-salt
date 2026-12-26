@@ -1,0 +1,15 @@
+{
+  "id": "6dba4e9df123bda2",
+  "title": "AR-Omni: A Unified Autoregressive Model for Any-to-Any Generation",
+  "link": "https://arxiv.org/abs/2601.17761",
+  "description": "arXiv:2601.17761v2 Announce Type: replace-cross \nAbstract: Real-world perception and interaction are inherently multimodal, including vision, speech, and language. This has driven the development of \"Omni\" Multimodal Large Language Models (MLLMs), capable of processing and generating content across multiple modalities. Despite recent progress in Omni MLLMs, most existing systems still rely on external generative decoders, complicating unified training and inference. The autoregressive (AR) paradigm has achieved remarkable success in the text domain, offering an elegant and scalable solution based on the discrete token stream and a single decoder. Inspired by this success, we present AR-Omni, a unified autoregressive model that supports any-to-any generation without relying on external generative decoders. AR-Omni supports text, image, and speech understanding and generation through a single autoregressive generation paradigm, a shared multimodal token stream, and a single decoder. To enable effective unified AR modeling, we develop a comprehensive training recipe that incorporates weighted next-token prediction (NTP) to address modality imbalance, a perceptual loss to improve visual fidelity, and swin-norm to stabilize training. Across two autoregressive backbones, AR-Omni preserves or improves image-captioning capability while adding speech understanding and generation; on the Liquid backbone, image-captioning BERTScore improves by 17.9% and 18.2% on NoCaps and Flickr30K, respectively, and its native image generation outperforms that of discrete any-to-any baselines on both GenAI-Bench metrics. AR-Omni further reduces TTS WER by 57-82% and TTFA by 33-43% relative to the discrete any-to-any baseline, while operating at approximately real-time speed.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ]
+}

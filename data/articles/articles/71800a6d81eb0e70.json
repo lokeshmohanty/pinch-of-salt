@@ -1,0 +1,13 @@
+{
+  "id": "71800a6d81eb0e70",
+  "title": "Crossing the Margin Cliff: Toward Relearn-Robust LLM Unlearning via Margin Calibration",
+  "link": "https://arxiv.org/abs/2607.27836",
+  "description": "arXiv:2607.27836v3 Announce Type: replace \nAbstract: Large language model unlearning remains vulnerable to relearning attacks. On TOFU, fine-tuning on twenty forget examples substantially restores held-out forget-set ROUGE-L for all fourteen methods evaluated. Across gradient, preference, and distillation methods, per-token answer margins converge to a narrow band above the retain-only reference in 41 of 42 method--size configurations, a phenomenon we call the \\emph{margin cliff}. We prove that this cliff arises under a diagnostic log-odds floor motivated by token saturation and directly certify the margin gap in 34 of 42 configurations. We introduce Margin Calibration (\\textsc{MC}), a plug-in method combining a non-saturating hinge anchored at the reference's per-token margins with a KL regularizer on a disjoint instruction corpus. We establish conditions under which \\textsc{MC} prevents premature stationarity and bound the margin increase achievable under a limited attack budget. Across TOFU and MUSE-News, including experiments with Phi-3.5, a single configuration improves aggregate forgetting performance for all fourteen methods and post-attack robustness in all 97 evaluated configurations (panel-mean post-attack ROUGE-L from~$0.41$ to~$0.18$). A deployment variant achieves comparable robustness without a retain-trained reference. Membership-inference results are mixed, and reduced retain-side utility remains the main cost.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

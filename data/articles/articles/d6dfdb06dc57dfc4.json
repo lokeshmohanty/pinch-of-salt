@@ -1,0 +1,15 @@
+{
+  "id": "d6dfdb06dc57dfc4",
+  "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors",
+  "link": "https://arxiv.org/abs/2612.28992",
+  "description": "arXiv:2612.28992v1 Announce Type: cross \nAbstract: A silent video of a basketball game suggests several sounds. How can a generator produce the whistle without the crowd or the bouncing ball? We find that ControlFoley already makes this choice when given an isolated audio reference. Swapping the content and timbre inputs independently shows that the content input controls which source dominates. We train a 1.31M-parameter adapter, the Clean Source Isolation Operator (CSIO), to predict that input from a caption using human-audited stems from StemFoleyDB-3.3K. The generator stays frozen. At inference, SelFoley needs only a silent video and a caption, and strengthens visual guidance early in sampling to improve timing. On 113 targets in 50 natural scenes, SelFoley selects the requested source in 78.76% of cases under M2D-CLAP TargetSel, compared with 51.33% for official SelVA. On 20 separate scenes, 18 listeners rate SelFoley higher for suppressing other sounds (3.30 vs. 1.98 out of 5), but lower for synchronization and naturalness. Predicting the native reference condition also improves selection on two other frozen generators, although the extra isolation losses show a clear benefit only on ControlFoley.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.SD",
+    "cs.CV",
+    "cs.MM"
+  ]
+}

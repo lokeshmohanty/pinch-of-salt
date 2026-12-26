@@ -1,0 +1,13 @@
+{
+  "id": "896a79758b4685ec",
+  "title": "Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis",
+  "link": "https://arxiv.org/abs/2612.35009",
+  "description": "arXiv:2612.35009v1 Announce Type: new \nAbstract: Distribution Matching Distillation (DMD) accelerates diffusion and flow-matching models by compressing their iterative sampling process into a few steps. Recent work shows that its gradient can be decomposed into a DM term and a CFG-augmentation (CA) term, with CA providing a particularly strong distillation signal in text-to-image generation. Yet why CA is effective, and what constraints are needed to stabilize it, remain underexplored. To analyze its effectiveness, we first conduct synthetic experiments illustrating that finer condition groupings yield more discriminative classifier-score directions. We then probe the corresponding score-space mechanism in text-to-image models through interpolation, where retaining more fine-condition score information prolongs the effective distillation phase. These findings further support repositioning classifier score as the central distillation signal, motivating a reconsideration of stabilization within the classifier score distillation (CSD) framework. Within this framing, we ask whether sustaining CA necessarily requires online estimation of the evolving student distribution. We compare distribution matching, including fake and student side tracking strategies, with transition anchoring, which instead constrains student transitions using frozen teacher dynamics without maintaining an online fake-score model. We further equip transition-anchoring variants with a final-step perceptual loss to alleviate CA-induced oversaturation and local-detail degradation. Empirical analysis across SD3.5-M/L and FLUX.2-Klein-4B/9B demonstrates that both families improve training stability, while revealing trade-offs among preference-oriented quality, teacher agreement, and computational cost. Code: https://github.com/851695e35/ASCSD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

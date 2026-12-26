@@ -1,0 +1,13 @@
+{
+  "id": "384246cbe8f230f4",
+  "title": "Dual-Budget Risk-Controlled Adoption of Fixed Segmentation Updates",
+  "link": "https://arxiv.org/abs/2611.28122",
+  "description": "arXiv:2611.28122v2 Announce Type: replace \nAbstract: Replacing a deployed road-scene segmenter with an adverse-weather model can increase daytime pixel errors. Keeping both models frozen, we select a per-image probability fusion weight. With few labeled daytime frames, labeled-only calibration tightly caps per-image edits, whereas counting every unlabeled change as an error also penalizes corrections. Our dual-budget rule (S) clips the running maximum of the net error increase on each labeled frame at a threshold $M$. On unlabeled daytime frames, counts of changed pixels above $M$ bound the remaining loss. S selects the largest weight passing both checks. Under daytime exchangeability, the expected per-image error increase, counting decreases as zero, stays within budget without a loss proxy. At a fixed budget of 4,608 pixels per image (10 labeled, 240 unlabeled daytime frames), S improved adverse-scene mIoU over the deployed model in all 21 evaluations across three driving domains (0/50 over-budget draws per update). On BDD100K, keeping the ten labels rather than masking them raised gain by 0.28-1.63 pp across eight benign updates. At a post-hoc matched daytime loss of 1,000 pixels per image, S beat labeled-only calibration by 0.49-4.39 pp and per-image ReCIRC (300 extra cross-domain labels) on all eight updates. At the fixed budget, S led labeled-only on 6/7 Cityscapes/ACDC and 5/7 MUSES updates (0/7 on BDD100K); before inspecting MUSES validation labels, we used unlabeled daytime frames to predict which rule would lead on three of seven updates. All three predictions matched the observed direction, including one in favor of labeled-only calibration.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

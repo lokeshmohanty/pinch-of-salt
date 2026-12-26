@@ -1,0 +1,13 @@
+{
+  "id": "d79d7f6ba3378ecb",
+  "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
+  "link": "https://arxiv.org/abs/2612.33673",
+  "description": "arXiv:2612.33673v1 Announce Type: new \nAbstract: Learning traffic signal control from logged decisions often requires researchers to use the observations and rewards chosen during data collection. We introduce IZ-TSP100, an offline dataset that lets researchers reconstruct observations and rewards from vehicle records and study how bus priority affects other traffic. At 100 IntersectionZoo intersections with two to six signal phases, we evaluated 15 reinforcement learning policy configurations and 14 classical controller configurations on the same 20 demand realizations per intersection. The 58,000 two-hour episodes contain 104.4 million decisions with feasible-action masks, 6.26 billion vehicle observations within 250 m of the stop line on incoming lanes, and 194 million crossing records.\n  We also audited the IntersectionZoo demand generator across all 25,977 intersection scenarios in the release. We corrected four errors in how the generator assigns traffic counts to approaches, orders exits and identifies through movements. These changes determine which traffic movements a controller must serve. We also provide an optional capacity conditioning that reduces the demand where it exceeds what the signal can serve and re-times the signal for the reduced demand. Across the 25,760 scenarios with demand, it lowers the median share of scheduled vehicles that never enter the network from 20.1% with the corrected generator to 5.4%, while 41% of the scenarios still lose more than a tenth. We release simulation results for each scenario so researchers can select conditions suited to their experiments. In replay tests, 999 of 1,000 episodes reproduced every archived table exactly. In the remaining episode, all 1,800 control actions matched.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

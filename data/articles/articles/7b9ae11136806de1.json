@@ -1,0 +1,13 @@
+{
+  "id": "7b9ae11136806de1",
+  "title": "Timeline as Interface: Unified Text--Motion Generation and Understanding with Temporal Precision",
+  "link": "https://arxiv.org/abs/2612.06805",
+  "description": "arXiv:2612.06805v1 Announce Type: new \nAbstract: We introduce TiMo, a unified text-motion model that uses a textual timeline, an ordered list of time-stamped segment descriptions, as the interface for both generating and understanding motion. Existing unified models mostly pair a whole clip with one caption or retrieve per-frame labels from a fixed vocabulary, and none can both generate segments at user-specified times and decompose an untrimmed sequence into free-form, time-stamped descriptions. The two directions are hard to serve with one network: understanding emits discrete tokens one by one, while timed generation needs continuous motion of a preset length. TiMo turns each layer of a pretrained Llama decoder into a Mixture-of-Transformers block. Motion enters as slots holding continuous latents of a frozen causal variational autoencoder; slots use a trainable copy of the layer weights, text keeps the frozen originals, and, inside the decoder, the modalities meet only in joint self-attention. For understanding, the language-model head decodes a timeline under a causal mask. For generation, the requested duration fixes the number of slots, each slot is conditioned on its segment, and a flow-matching head denoises all slots in parallel. On CompMo dense motion captioning, TiMo improves over DEMO by 98% in SODA, 133% in CIDEr and 46% in localization F1, and an ablation attributes most of this margin to joint training. On the MTT benchmark of STMC, in its single-track form and without benchmark-specific training, TiMo generates each timeline in a single pass with per-segment retrieval accuracy comparable to methods that compose separately generated segments at test time.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "2cab705ea0601c5e",
+  "title": "One-Step Paired Transport Is Regression: Bridge Matching and Boundary Supervision in Dense Inertial Odometry",
+  "link": "https://arxiv.org/abs/2612.34862",
+  "description": "arXiv:2612.34862v1 Announce Type: new \nAbstract: State-of-the-art learned inertial odometry has largely converged on window-level displacement regression in the benchmarks we evaluate: EqNIO returns one displacement per one-second IMU window, i.e., one estimate per second at 100 Hz, and estimators that keep the input rate are less accurate or sample iteratively. For deterministic paired bridges, source-conditioned matching is regression in disguise: the deployed one-step map is fixed by the boundary drift, and standard uniform timestep sampling never draws it. We establish this collapse analytically -- interior bridge targets are algebraically identified and one Euler step is exact at the optimum -- and the empirical evidence is consistent with it: under a matched control the paired tests do not detect an improvement in converged trajectory accuracy from the interior bridge term, and we claim no equivalence; the ten-epoch matched sweep's uniform-scheduling failure is attributed to convergence-rate under stacking (the converged rho = 0 x stacking cell is unrun). The testbed, InertialBridge (IB), predicts 100 samples of 3D velocity per one-second IMU window in a single network evaluation; on RoNIN its paired tests do not detect an ATE difference from the window-level state of the art, and we do not claim equivalence. Its gain is output resolution: 100 estimates per evaluation versus 1, about 8.7 versus 840 MFLOPs per estimate at equal cost per second of data (0.87 vs. 0.84 GFLOPs), non-causal within a window. The structured kinematic loss and the backbone, not the interior bridge term, carry the accuracy effects we report; the residual dense-output gain is uncontrolled against reference differentiation noise.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

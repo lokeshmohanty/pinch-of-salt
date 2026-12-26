@@ -1,0 +1,13 @@
+{
+  "id": "508af1f48b876a1a",
+  "title": "Decodable but Not Routed: How Text-Derived Refusal Sees Harmful Images in Vision-Language Models",
+  "link": "https://arxiv.org/abs/2612.32205",
+  "description": "arXiv:2612.32205v1 Announce Type: new \nAbstract: Safety-tuned vision-language models (VLMs) inherit refusal from a text-tuned backbone, but harmful requests can arrive as images. We ask whether images reach the same linear refusal direction as text, and separate three properties: whether harm is decodable from the final-token state, whether it is expressed along the text refusal direction, and whether that direction causally controls refusal of images. On typographic images, LLaVA-1.5-7B and Qwen2.5-VL-7B fall into two regimes. In Qwen2.5-VL, image and text harm directions converge (cosine 0.95), steering transfers both ways, and ablating the text direction removes refusal of harmful images (0.98 to 0.00). In LLaVA-1.5, they stay apart (cosine at most 0.45) and the model never genuinely refuses a harmful typographic image. Yet a linear probe separates harmful from harmless images at AUROC of at least 0.99 in both models, as does a bag-of-words baseline with no model. On natural images from VLSU, both models decode visual harm as well as CLIP (AUROC about 0.95). Against a random-direction null, however, LLaVA-1.5 shows no routing onto an in-format text harm direction, and Qwen2.5-VL routes at most 28% of the text harm gap, only in layers 16-21. Decodable harm is not necessarily visible to text-derived refusal. Code and results: https://github.com/Aurnawr/vlm-interp",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

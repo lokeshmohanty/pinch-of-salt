@@ -1,0 +1,13 @@
+{
+  "id": "f68a5af3f856db35",
+  "title": "Frame-Count Bias in Frame-Level Explanations of Video Models",
+  "link": "https://arxiv.org/abs/2612.16523",
+  "description": "arXiv:2612.16523v1 Announce Type: new \nAbstract: Frame-level attribution methods explain a video classifier by giving each frame a score meant to show how much the prediction depends on that frame. But a video often shows the same evidence in many frames, for example in a still shot. Frame scores can then depend on how many frames show the evidence, not only on the model. We call this frame-count bias. Its common form is dilution: when evidence is shown in more frames, each frame's score falls, although the model depends on the evidence as much as before. For Shapley values and other methods whose scores add up to a fixed total, some dilution follows from their definition. We measure its size in practice, and whether other methods also dilute. When we repeat frames on five video classifiers, all six attribution methods we test dilute in every case but one, and control clips show that the repetition causes this for most of them. In natural videos on V-JEPA2, the more important of two parts is ranked lower in 42% of comparisons when it is the longer part, but in only 25% when both parts are equally long. As a remedy, we score groups of similar frames, found automatically with DINOv2. On four of the five models, this removes most of the dilution and needs fewer model evaluations; splitting the clip into equal blocks of frames does not. On the fifth model, repeating evidence makes the model depend on it more, but group scores rise less than this dependence.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "15f6a3edbf6527de",
+  "title": "RayCal: Calibrating Generic Ray Models for Any Camera from Video in the Wild",
+  "link": "https://arxiv.org/abs/2612.16551",
+  "description": "arXiv:2612.16551v1 Announce Type: new \nAbstract: We present RayCal, a target-free calibration framework that recovers any central camera's ray map from tens of video frames without restricting the camera motion. Instead of a parametric lens model, the ray map is a continuous pixel-to-ray mapping that accommodates arbitrary smooth, invertible distortion. RayCal jointly optimizes the ray map, camera poses, and 3D landmarks from pretrained dense correspondences. Such matchers degrade under strong distortion, yet removing the distortion requires the calibration itself. Our key insight is that tracking and calibration can improve each other from an imperfect start: Progressive Retracking resamples the video through the current ray map into less distorted pinhole views, where the matcher tracks more accurately, and the new tracks in turn refine the ray map. Within the optimization, Iterative Track Admission likewise re-tests previously rejected tracks as the geometry improves. We also provide support maps that show where the calibration is well constrained and where more observations would help. Across various cameras, including pinhole, fisheye, panoramic, and catadioptric cameras under highly complex distortion, RayCal reaches mean angular errors as low as $0.02^\\circ$ and reduces error by up to an order of magnitude over state-of-the-art baselines.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "50a9d4efa6b63048",
+  "title": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction",
+  "link": "https://arxiv.org/abs/2612.07278",
+  "description": "arXiv:2612.07278v1 Announce Type: new \nAbstract: High-fidelity driving scene reconstruction relies on photorealistic novel-view supervision, yet existing diffusion-based methods incur substantial computational costs due to uniform denoising across spatial regions, ignoring the heterogeneous convergence behavior of visual tokens during denoising. We propose SwiftCrafter, a convergence-aware token routing framework for efficient LiDAR-guided driving scene reconstruction. We observe that visual tokens exhibit highly non-uniform convergence patterns along flow-matching trajectories: structurally simple or mildly corrupted regions often converge rapidly, whereas severely degraded regions require sustained refinement. Building on this insight, we introduce a lightweight router that dynamically identifies temporarily converged tokens and allows them to bypass expensive Diffusion Transformer (DiT) inference, while reactivating them when further refinement is needed. This adaptive routing reduces redundant computation while mitigating geometric degradation caused by spatially uniform denoising. To preserve geometric consistency, we further propose Modal-Decoupled Attention (MDA), which injects pixel-aligned LiDAR priors into artifact latents without corrupting geometric features. Combined with KV-cache to avoid repeated LiDAR features computation, SwiftCrafter efficiently synthesizes high-quality novel views for additional reconstruction supervision. Extensive experiments on driving datasets demonstrate that SwiftCrafter substantially reduces latency and memory footprints while preserving or enhancing geometric fidelity.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

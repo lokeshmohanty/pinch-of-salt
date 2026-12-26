@@ -1,0 +1,13 @@
+{
+  "id": "9e9109d3b5e7c76b",
+  "title": "Moving Away to Think More: Rethinking On-Policy Self-Distillation with Privileged Information",
+  "link": "https://arxiv.org/abs/2611.38946",
+  "description": "arXiv:2611.38946v2 Announce Type: replace \nAbstract: On-policy self-distillation (OPSD) improves reasoning performance, with its gains commonly attributed to knowledge transfer from privileged teachers. However, we find that direct forward-KL alignment with privileged teachers degrades reasoning performance, whereas OPSD with clipping improves it by driving students away from them. We further uncover the underlying mechanism: privileged solutions act as thinking switches rather than knowledge providers, with alignment suppressing thinking and moving away promoting more extensive reasoning. Motivated by this finding, we propose Teacher Reversal Alignment (TRA), which reverses the initial alignment direction to drive students away from privileged teachers and uses a logarithmic schedule to progressively strengthen the reversal, inducing more extensive reasoning without task-level rewards. TRA substantially increases reasoning length and achieves the highest mean Avg@16 across five mathematical reasoning benchmarks on Qwen3 models in both thinking and non-thinking modes, as well as on Phi and OLMo models. These gains persist even when privileged solutions are irrelevant, incorrect, shared across all training problems, or nonsensical. These findings reveal an alternative to reward-based optimization: leveraging privileged information in on-policy training to improve reasoning by inducing more thinking.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

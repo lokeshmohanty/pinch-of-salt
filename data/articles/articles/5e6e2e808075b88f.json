@@ -1,0 +1,13 @@
+{
+  "id": "5e6e2e808075b88f",
+  "title": "R$^2$UHD: Closing the Context-Detail Reciprocal Refinement Loop for Lightweight UHD Image Restoration",
+  "link": "https://arxiv.org/abs/2612.12809",
+  "description": "arXiv:2612.12809v1 Announce Type: new \nAbstract: Ultra-high-definition (UHD) image restoration must recover global structure and fine detail under tight compute and memory budgets, where quadratic self-attention over 4K resolutions is prohibitive. Assigning context modeling and detail recovery to different resolutions improves efficiency, yet the detail features guiding context modeling may also carry degradation artifacts, motivating refinement of the guidance source itself. We propose R$^2$UHD, a lightweight network that closes a reciprocal refinement loop between global context modeling and spatial detail recovery. At each stage, detail features guide context modeling, the resulting context is fed back to refine the detail state, and the refined state guides the next context update. To keep repeated updates affordable, we introduce Cluster Residual Attention (CRA), which restricts self-attention to compact cluster centers and broadcasts their updates to spatial positions. CRA explicitly preserves the full clustering residual computed before attention, thereby maintaining spatial variations not captured by the centers. Local depthwise convolutions predict corrections from its low- and high-frequency components, which are adaptively gated and added back to the residual. Experiments across four UHD restoration tasks demonstrate that our R$^2$UHD consistently outperforms the latest lightweight models UHDRes, IERR, and UHDPromer, using 15%, 32%, and 54% fewer parameters, respectively, while attaining the lowest inference latency and peak GPU memory usage among the compared methods.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "a6772cc06858d9b2",
+  "title": "Beyond Structural Preservation: Semantic Representation Alignment for Adversarially Robust Diffusion Image Editing",
+  "link": "https://arxiv.org/abs/2612.24065",
+  "description": "arXiv:2612.24065v1 Announce Type: new \nAbstract: Diffusion-based image editors are vulnerable to imperceptible malicious perturbations in the source image, which can trigger an unintended edit or produce semantically implausible content. Existing adversarial-training defenses primarily stabilize the structure of intermediate features or outputs to improve robustness. However, we show that structural preservation alone is insufficient. A model can retain plausible feature structure while misinterpreting object identity, visual attributes, or instruction grounding, a failure we term semantic drift. To address this failure, we propose Semantic Representation Alignment (SRA), a robustness-driven adversarial training method that stabilizes the semantic representations of diffusion models against perturbations. Specifically, we observe that pretrained visual encoders provide a high-quality semantic representation space that faithfully captures semantic drift, enabling direct semantic alignment to reduce this drift. We then project intermediate diffusion features from both the clean- and adversarial-conditioned forward passes into this semantic space and align them with a reference semantic representation. In this way, SRA complements current structure-preserving adversarial training methods by directly addressing the semantic failures that they leave unresolved. Experiments show that SRA at least improves the average CLIP-based editing score by $22.9\\%$ and reduces FID and clean-to-perturbed perceptual deviation (LPIPS) by at least $9.1\\%$ relative to the current adversarial-training baselines. A separate CLIP-based diagnostic further reports a $43.8\\%$ reduction in projected semantic drift within the edit region, directly supporting the intended effect of semantic alignment.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

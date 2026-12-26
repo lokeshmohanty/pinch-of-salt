@@ -1,0 +1,13 @@
+{
+  "id": "0d94d4e1ce917c56",
+  "title": "WorldAgent: Toward Executable and Event-Driven Interactive Worlds",
+  "link": "https://arxiv.org/abs/2609.32692",
+  "description": "arXiv:2609.32692v2 Announce Type: replace \nAbstract: Building interactive worlds demands more than realistic visuals or single-player scripts, yet global dynamics are rarely audited when authored by models themselves. Generative world model evaluations typically focus on local viewports without checking off-screen state, coding agent benchmarks often stop at delivery-time player loops, and hybrid pipelines seldom verify whether multi-actor rules hold beneath plausible visuals. We introduce WorldAgent to decouple visual rendering and player interaction from state simulation, placing rule authoring and trajectory updates with the model while keeping execution and protocol handling in a fixed runtime across two tracks. In Reconstruction, models compile evolving narratives into executable world modules run by a fixed kernel. In Deduction, models write complete trajectories onto a ledger that performs no semantic validation or repair, allowing errors to persist across steps. We instantiate this design in WorldAgent-Benchmark with 42 reconstruction and 6 deduction cases, scoring frozen execution traces programmatically across causal, temporal, concurrency, chain, and multi-evidence constraints. On the six-case cross-model subset under a unified DeepSeek Harness, reconstruction completion stays below 40%, reaching 44.5% in the separately reported Claude Code run. In deduction, high pass rates on individual event and base-relation checks (84.6% to 98.8%) drop sharply on joint multi-evidence queries (5.5% to 48.8%). In our DeepSeek-Flash setting comparison, increasing reasoning effort does not yield consistent gains across check granularities. By checking explicit world transitions independently of visual plausibility, WorldAgent establishes a verifiable benchmark for interactive simulation. Code is released at https://hcplab-sysu.github.io/WorldAgent-Benchmark.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

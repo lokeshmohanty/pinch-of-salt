@@ -1,0 +1,13 @@
+{
+  "id": "4e8cae56f611f7f8",
+  "title": "VLMark: Vision-Language Guided Geometry Grounding for Cross-Domain Facial Landmark Detection",
+  "link": "https://arxiv.org/abs/2612.26847",
+  "description": "arXiv:2612.26847v2 Announce Type: replace \nAbstract: Facial landmark detectors achieve high accuracy within their training domains, but they often degrade under unseen changes in facial appearance and geometry. Existing cross-domain solutions typically address this issue through target-domain supervision, adaptation, or synthetic data generation, which limits their applicability in zero-shot scenarios. We explore an alternative direction: using the broad visual knowledge of Vision-Language Models (VLMs) to enhance a specialist landmark detector without target-domain fine-tuning. We propose VLMark, a VLM-guided grounding framework that bridges coarse facial geometry from a fine-tuned VLM and pixel-level evidence from the pretrained detector. The VLM provides a coarse landmark prediction, which is stabilized across equivalent image presentations and selectively grounded through the detector's coordinate or heatmap predictions. This enables the detector to preserve precise localization while benefiting from transferable structural knowledge. Experiments on 300W, COFW, ArtFace, and CariFace demonstrate consistent improvements across landmark protocols and detector architectures. With the same decoding parameters on both targets, VLMark reduces NME relative to STAR by 12.0% on ArtFace and 11.0% on CariFace, showing that VLM-based geometric guidance can effectively improve landmark localization under severe appearance and shape changes. Code: https://github.com/Tony-yzj/VLMark.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

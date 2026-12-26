@@ -1,0 +1,13 @@
+{
+  "id": "6638965fcb1f321a",
+  "title": "PRG-GDRNet: Physics- and Reliability-Guided Monocular Spacecraft 6D Pose Estimation across Hardware-in-the-Loop Domain Gaps",
+  "link": "https://arxiv.org/abs/2612.07141",
+  "description": "arXiv:2612.07141v1 Announce Type: new \nAbstract: Monocular 6D pose estimation of non-cooperative spacecraft is vital for autonomous rendezvous and on-orbit servicing, yet synthetic-trained estimators degrade severely on real cameras under harsh illumination, glare, self-shadowing, and truncation. Generic attention modules often overfit synthetic appearance statistics and impair cross-domain transfer. We propose PRG-GDRNet, a physics- and reliability-guided geometry-driven pose network trained strictly on synthetic data without target images or test-time adaptation, adding only 0.99M parameters (+2.4%) to a convolutional baseline. First, an illumination-invariant structural geometry refinement module fuses affine-illumination-invariant contrast and normalized gradients with instance-normalized anisotropic strip context to preserve silhouettes and elongated appendages across radiometric shifts. Second, a heteroscedastic uncertainty head learns calibrated dense geometric reliability without extra labels and injects a log-reliability key bias into multi-head patch self-attention to suppress shadowed or specular patches. Third, a differentiable perspective reprojection self-consistency loop couples dense 3D coordinates with the regressed pose during training at zero inference overhead, reusing its residual with predicted reliability at test time for ground-truth-free GNC fault gating. Evaluated end-to-end with a real 2D detector on two hardware-in-the-loop benchmarks and an orbital stress benchmark, it reduces mean pose error on SPEED+ lightbox and sunlamp from 0.6013 to 0.5052 and 0.5622 to 0.5064, reduces SHIRT approach error from 0.4828 to 0.3909, and reaches 0.903-0.964 fault-detection AUROC at 74.6 FPS (28.6 end-to-end) on a single GPU. Limitations include reliance on a known 3D target model, single-frame inference, and long-range rotational symmetry ambiguity.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

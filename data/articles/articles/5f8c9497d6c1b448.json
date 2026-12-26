@@ -1,0 +1,13 @@
+{
+  "id": "5f8c9497d6c1b448",
+  "title": "SC-KAN: Selective Conditional Injection for Pansharpening with Kolmogorov-Arnold Networks",
+  "link": "https://arxiv.org/abs/2612.28920",
+  "description": "arXiv:2612.28920v1 Announce Type: new \nAbstract: Pansharpening fuses spectral information from low-resolution multispectral (LRMS) images with spatial details from panchromatic (PAN) images to reconstruct high-resolution multispectral imagery. Kolmogorov-Arnold networks (KANs) introduce learnable univariate splines on network edges, providing flexible nonlinear representation for modeling cross-modal injection that varies with local spatial structure and spectral bands. However, directly applying KANs to pansharpening faces two key challenges: role mismatch, where replacing dense convolutional projections with KANs weakens local spatial bias and adds heavy cost with minimal accuracy gain; and scale mismatch, where deploying conditional KAN modules at high resolutions is vulnerable to high-frequency pixel fluctuations, leading to noticeable performance degradation. To address both issues, we propose the Selective Conditional Injection Network (SC-KAN), which keeps gated convolutional backbones for dense feature extraction and focuses KANs on compact channel calibration and low-resolution cross-modal interaction. Specifically, dual branches first extract PAN and upsampled LRMS features and calibrate them with a KAN Channel Attention Block (KAN-CAB). Next, a five-level U-shaped KAN Multiscale Conditional Injection (KMCI) module selectively deploys KAN Conditional Modulation (KCM) at low-resolution encoder stages and KAN Local Aggregation (KLA) at corresponding decoder stages, while finer scales retain convolutional conditioning. Finally, residual fusion combines the refined features to reconstruct the output. Experiments on WorldView-II, WorldView-III, and GaoFen-2 demonstrate state-of-the-art reconstruction quality. Ablation, scale, and cost analyses further confirm SC-KAN's dual advantage in accuracy and efficiency over direct projection replacement and full-scale KAN deployment.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

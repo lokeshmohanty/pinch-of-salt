@@ -1,0 +1,14 @@
+{
+  "id": "fa65f36238589a64",
+  "title": "Many Steps, One Pass: Latent Trajectory Simulation for Efficient LiDAR Scene Completion",
+  "link": "https://arxiv.org/abs/2612.32394",
+  "description": "arXiv:2612.32394v1 Announce Type: cross \nAbstract: Diffusion-based LiDAR scene completion unlocks the potential to transform sparse scans into rich, detailed 3D geometry. However, traditional iterative denoising requires invoking the full denoising backbone at every step, burdening inference with substantial computational cost. While some distillation methods aims to streamline this process, most of which reduces the nuanced evolution of reconstruction to a single endpoint, discarding the valuable intermediate states. To achieve a better trade-off between accuracy and efficiency, we introduce LiTE (LiDAR Trajectory Evolution), which performs multiple teacher-aligned latent updates at a deep feature interface within each student transition, decoupling internal geometric evolution from repeated full-backbone evaluation. Within this framework, we propose Visibility-Conditioned Latent Transport (VCLT) to execute these latent updates while maintaining robust local scan conditioning as the trajectory unfolds; it dynamically updates scan-to-point correspondences at the feature level and leverages sensor-ray visibility to precisely guide geometric refinement. Experiments on SemanticKITTI and KITTI-360 show that LiTE achieves the best Chamfer distance and JSD among few-step distillation methods, while reducing denoising time by 15x relative to the 50-step LiDiff teacher and by 2.8x relative to 8-step ScoreLiDAR. Code and the trained model are available at https://github.com/Chandery/LiTE-LiDAR-Trajectory-Evolution.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

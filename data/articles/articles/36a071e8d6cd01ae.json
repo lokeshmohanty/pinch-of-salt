@@ -1,0 +1,14 @@
+{
+  "id": "36a071e8d6cd01ae",
+  "title": "NORTH: a training-free Near-identical Object mask Recovery and Tracking Harness improves SAM3 precision on look-alike mice",
+  "link": "https://arxiv.org/abs/2612.09021",
+  "description": "arXiv:2612.09021v2 Announce Type: replace \nAbstract: Segment Anything Model 3 (SAM3) segments and tracks objects from a text prompt, but near-identical mice, occlusion and glass-wall reflections can produce false objects and identity errors. NORTH (Near-identical Object mask Recovery and Tracking Harness) combines frozen SAM3 with a training-free vision harness. Given the number of mice, the harness controls prompts, re-runs SAM3 when needed, filters masks and keeps identity records. It also links outputs across overlapping video chunks. We evaluated eight two-minute windows per view from one side-view recording of three mice and one top-view recording of five mice. Dense ground truth was made from NORTH proposals through AI-assisted editing and nonblinded human review using tail marks. A false object is an output mask with IoU below 0.1 with every ground-truth mouse. In the side view, versus SAM3, false objects fell from 43.3% to 3.8% of output masks, and frames with a false object fell from 91.1% to 10.0%. Detection accuracy increased from 49.1 to 75.1 and identity precision from 40.5% to 75.5%. A frame is fully matched when every mouse is matched one-to-one at IoU >= 0.5 with no extra output (defined post hoc). Fully matched frames increased from 7.7% to 66.1%, and from 5.5% to 42.8% when identities also had to agree. All six improvements occurred in every side-view window and were significant in both Holm-adjusted paired t and Wilcoxon tests. The cost was more missed mouse-frames (4.0% to 13.0%). Against a per-frame known-count area cap, NORTH also had a lower false-object share (3.8% vs 10.4%; both tests significant). Identity continuity (AssA, identity recall, switches) did not detectably change. No top-view contrast was significant. The area cap alone reproduced most of the detection gain (DetA 72.5 vs 75.1, n.s.).",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "q-bio.QM"
+  ]
+}

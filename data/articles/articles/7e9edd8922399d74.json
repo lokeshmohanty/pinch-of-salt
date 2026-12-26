@@ -1,0 +1,14 @@
+{
+  "id": "7e9edd8922399d74",
+  "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+  "link": "https://arxiv.org/abs/2612.22175",
+  "description": "arXiv:2612.22175v2 Announce Type: replace-cross \nAbstract: A pre-tool security guard can return a canonical Deny while executing an unauthorized side effect on the host. Production AI coding agents invoke user-authored lifecycle hooks with developer privileges, yet existing evaluations and tool sandboxes rarely treat the guard itself as a confined execution principal.\n  We introduce the Agent Enforcement Integrity Framework (AEIF), separating guard integrity from host mediation and tool authority via an evaluator-authored reference manifest and three-valued, coverage-scoped judgments. Our Linux ptrace oracle (aeif_tracer) monitors unmodified guards at the syscall boundary and abstains (Inconclusive) when coverage degrades. Auditing 2,639 public hook scripts across 7 reporting groups surfaces 10 source-verified Class I injection scripts across 9 repositories (6 in-model; 2 dynamically reproduced on verbatim upstream code) and 422 (16.0%) fail-open-prone scripts. Across 100 SHA-256-unique community Bash hooks under a frozen allow_network=false manifest, the oracle achieves 100% monitored coverage with 2/100 GIV alerts (both verified undeclared socket creations; 95% upper bound 7.04%), 94 CONFORMANT, and 4 MF_FAIL_OPEN (0/98 remaining GIV).\n  We build SafeHook v2, a static C shim combining FD closure, dynamic-ABI Landlock, PR_SET_NO_NEW_PRIVS, 47+2 seccomp-bpf, and fail-closed normalization (+0.29--1.11 ms median; 45x faster than a Python sandbox wrapper). In a 6-arm ablation on verbatim upstream guards, only full SafeHook v2 blocks guard writes (2/2) and malformed-input faults (30/30) while preserving 18/18 bare-compatible hooks. Across 92 live sessions on verbatim upstream guards (cortex-hub, smith) across Claude Code, Qwen Code, and Codex CLI, aeif_tracer observes 31/31 bare guard-PID openat canary writes vs. 32/32 kernel -EACCES refusals under SafeHook v2 (0/32 GIV; Fisher p=1.09e-18; attempted 31/40 vs. 0/40, p=3.82e-14).",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

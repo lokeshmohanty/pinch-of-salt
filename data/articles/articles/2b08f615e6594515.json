@@ -1,0 +1,14 @@
+{
+  "id": "2b08f615e6594515",
+  "title": "Cutting Tokens, Creating Threats: Evaluating Token Compression-Induced Vulnerabilities in Large Vision-Language Models",
+  "link": "https://arxiv.org/abs/2601.12042",
+  "description": "arXiv:2601.12042v2 Announce Type: replace-cross \nAbstract: Visual token compression accelerates large vision-language models (LVLMs) by retaining informative visual tokens, enabling deployment in latency-sensitive and resource-constrained settings. We show that these efficiency gains introduce an overlooked security risk: adversarial perturbations can induce incorrect or unsafe outputs under token compression while leaving full-token inference largely intact. We trace this compression-specific vulnerability to fragile token-importance rankings, which cause compression to discard task-critical evidence while retaining less relevant tokens. Existing adversarial attacks are unreliable probes of this vulnerability: some perturbations are suppressed by compression, creating a false sense of security, whereas others remain effective under both full-token and compressed inference, conflating compression-induced failures with vulnerabilities of the underlying LVLM. To expose this blind spot, we propose Compression-Aware Attack (CAA), a diagnostic red-teaming method that manipulates token-importance ranking and selection. This method helps attribute failures to compression and guides focused investigation and mitigation. We further extend CAA to black-box settings with T-CAA, enabling evaluation without access to target-model internals or compression configurations. Across multiple LVLMs, benchmarks, and compression methods, CAA exposes a distinct attack surface missed by prior attacks: it induces an average Compression Sensitivity Gap of 47.31%, compared with only 7.56% for existing attacks. We also examine possible defenses. These findings reveal an overlooked efficiency-security trade-off in visual token compression and highlight the need for more secure compression designs.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

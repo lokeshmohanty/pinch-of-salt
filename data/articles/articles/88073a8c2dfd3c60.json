@@ -1,0 +1,14 @@
+{
+  "id": "88073a8c2dfd3c60",
+  "title": "VLTF: Learning Transfer Functions from Volumes and Language",
+  "link": "https://arxiv.org/abs/2612.32013",
+  "description": "arXiv:2612.32013v1 Announce Type: cross \nAbstract: Transfer functions (TFs) determine which structures become visible in direct volume rendering. Designing them for specific observation goals requires balancing target visibility, surrounding context, and occlusion through iterative adjustment and visual assessment. Agentic systems automate this process but require repeated rendering and multimodal model calls, increasing latency and token consumption. We present VLTF, a conditional diffusion model that generates TFs from volumes and natural-language intents. To address the scarcity of paired supervision, we construct VLTFDataset through offline intent planning, agentic TF search, and vision-language review. VLTF jointly generates a compact set of B-spline coefficients conditioned on spatial, histogram, and language features, yielding continuous opacity TFs. Histogram-Coefficient Alignment links each coefficient to histogram statistics over its basis support, connecting volume content to scalar-domain parameters. Experiments on medical and scientific volumes demonstrate intent-dependent visualization, with TF generation averaging 0.453 s per task on a single A100 without online LLM calls.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.GR",
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "579de4aeeb07925c",
+  "title": "KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances",
+  "link": "https://arxiv.org/abs/2612.36911",
+  "description": "arXiv:2612.36911v2 Announce Type: replace \nAbstract: On multi-user Ascend appliances, agent sessions compete for limited cache space in NPU memory and host DRAM. For each prompt, the LLM inference engine's baseline CPU offloading policy writes all complete key--value (KV) blocks missing from DRAM, regardless of when the session may return. Once DRAM fills, evicting the least recently used eligible blocks can displace a prefix another session needs sooner, forcing recomputation. To reduce such evictions, we propose KV Revisit, a session-aware write admission policy. Under DRAM pressure, it bases write admission on the number of prompt blocks observed across the pool during a session's last pause. In high-contention replays, KV Revisit reduced DRAM writes by 57.57\\% and prefill tokens by 17.50\\% relative to the baseline. In tests on Ascend hardware, the largest P95 reductions were 19.50\\% for time to first token, 9.18\\% for time per output token, and 18.75\\% for end-to-end latency.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

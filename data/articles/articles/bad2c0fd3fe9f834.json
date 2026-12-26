@@ -1,0 +1,13 @@
+{
+  "id": "bad2c0fd3fe9f834",
+  "title": "RFAssigner: Receptive-Field-Assisted Label Assignment for Cross-Scale Dense Object Detection",
+  "link": "https://arxiv.org/abs/2601.01240",
+  "description": "arXiv:2601.01240v2 Announce Type: replace \nAbstract: Label assignment is critical for training dense object detectors, but an\n  assigner that works well under one object-scale distribution may not transfer\n  to another. Tiny-object-oriented strategies can lose their advantage on\n  general-purpose benchmarks, whereas general soft assigners may provide\n  insufficient positive coverage for tiny objects. We propose RFAssigner to\n  improve overall detection performance across these regimes without\n  dataset-specific assignment tuning. RFAssigner initializes positives using a\n  point-based prior and computes a Gaussian receptive-field (GRF) distance to\n  measure the correspondence between unassigned candidate locations and\n  ground-truth objects. Guided by this metric, it adaptively supplements the\n  positive support while retaining DW-style soft weighting and its original\n  negative branch. With shared default settings and the same standard P3--P7\n  architecture, RFAssigner improves FCOS by 2.1, 3.8, and 3.8 overall AP on\n  AI-TOD-v2, VisDrone-2019, and MS-COCO-2017, respectively. It also achieves the\n  highest single-run overall AP among the compared label-assignment methods on\n  all three benchmarks. The method is used only during\n  training and adds no inference-time modules.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

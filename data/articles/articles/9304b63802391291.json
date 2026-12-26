@@ -1,0 +1,13 @@
+{
+  "id": "9304b63802391291",
+  "title": "A calibrated mirror contrast-to-noise ratio localizes intracranial hemorrhage on non-contrast CT without labels or fine-tuning",
+  "link": "https://arxiv.org/abs/2612.20688",
+  "description": "arXiv:2612.20688v2 Announce Type: replace \nAbstract: Background. Lesion localization on non-contrast head CT (NCCT) requires models trained on pixel or box labels, and medical vision-language models place their boxes poorly. Purpose. To test whether the contralateral hemisphere and the size dependence of CT noise suffice to localize and detect intracranial hemorrhage without target-domain labels or fine-tuning. Methods. Mirror-CNR proposes candidate boxes from a mirror-difference map, segments each with a frozen MedSAM2 and keeps the candidate with the highest contrast-to-noise ratio (CNR), whose noise term is a noise-area law fitted once without labels; the Rose criterion (CNR >= 3 or 5) sets the detection threshold. The frozen, preregistered method was tested on the TEKNOFEST-2021 test set, the external PhysioNet CT-ICH set and two ischemia sets. Results. The noise exponents (-0.44, -0.52) were close to the -1/2 of uncorrelated noise. All six hemorrhage hypotheses held: Dice was 0.764 versus 0.440 for a fixed half-brain box on TEKNOFEST and 0.361 versus 0.156 on CT-ICH, slice AUROC was 0.936 versus 0.791 and 0.783 versus 0.479, and the label-free selection matched a label-tuned map. On CT-ICH, Dice was within 0.03-0.10 of published supervised in-domain networks, and at matched sensitivity it was 0.538 versus 0.412 for a box-trained detector with MedSAM. MedGemma 2's boxes reached Dice 0.356. In ischemia, gains required a lesion-mirror contrast of at least 7 HU. Conclusions. A noise-calibrated hemispheric test localizes intracranial hemorrhage on NCCT without target labels or fine-tuning and comes close to supervised in-domain models. Slice-level false positives and CT-invisible ischemia remain its limits.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

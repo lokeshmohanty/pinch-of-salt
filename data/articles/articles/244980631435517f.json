@@ -1,0 +1,13 @@
+{
+  "id": "244980631435517f",
+  "title": "Ebb: Event-Level Token Budgets for Streaming Video LLMs",
+  "link": "https://arxiv.org/abs/2612.23948",
+  "description": "arXiv:2612.23948v1 Announce Type: new \nAbstract: Visual token compression for streaming video LLMs operates causally, before the question is known. Existing methods decide how many tokens each frame keeps when the frame arrives. We show that this per-frame budget assumption misallocates tokens: under a feature-coverage measure of conditional token demand, frames that receive more tokens than they need and frames that receive fewer frequently coexist within the same event. Sharing a budget within an event seems to conflict with streaming, because a question may arrive before the event ends, but streaming only requires the model to be answerable at any moment, not every frame to be finalized on arrival. Building on this, we propose Ebb, a training-free, query-agnostic method that makes the event the unit of budgeting, finalization, and memory. Event residual selection lets the frames of an event compete for one budget, and a revisable tail keeps the unfinished event ready for answering. Keeping about 25% of the visual tokens, Ebb reaches 53.7 on OVO-Bench and 69.8 on StreamingBench, 1.0 and 1.4 points above the strongest prior method, with gains on three offline benchmarks and a second backbone, and its revisable tail lowers the time to first token to 288 ms, below that of per-frame methods.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

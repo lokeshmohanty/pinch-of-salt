@@ -1,0 +1,13 @@
+{
+  "id": "bfbdc114aac69022",
+  "title": "Keeping Objects in Step: Coherent Query-State Advancement for Temporal Camera-Only 3D Detection",
+  "link": "https://arxiv.org/abs/2612.03417",
+  "description": "arXiv:2612.03417v1 Announce Type: new \nAbstract: Temporal camera-only 3D detectors exploit historical information by propagating sparse object queries across frames. However, existing methods mainly encode object dynamics as conditioning signals, while propagated reference points and their associated query states may remain inconsistent with the current frame. To address this issue, we propose KOS, a coherent query-state advancement framework for temporal camera-only 3D detection. KOS first employs a Prior-Residual Transition Estimator (PRTE), which combines a coordinate-aligned velocity--time prior, a query-dependent residual, and uncertainty-aware modulation to estimate a reliability-aware query-transition correction in the current ego frame. A Shared-Transition Coherent Update (STCU) module then advances the ego-aligned reference, recomputes its positional representation, and exposes the corrected reference as a common geometric anchor for feature sampling and reference-relative center regression. The host decoder subsequently refines this advanced historical prior using current-frame image evidence. On the nuScenes validation set, KOS improves StreamPETR by 2.43 NDS and 2.76 mAP, reaching 58.90 NDS and 49.63 mAP with only 3.4% latency overhead, while also delivering consistent improvements across other sparse temporal detectors.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

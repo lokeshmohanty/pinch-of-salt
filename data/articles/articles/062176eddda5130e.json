@@ -1,0 +1,13 @@
+{
+  "id": "062176eddda5130e",
+  "title": "DF$^3$-3DGS: Learning from Cross-View Inconsistency for Distractor-free Feed-forward 3D Gaussian Splatting",
+  "link": "https://arxiv.org/abs/2612.32404",
+  "description": "arXiv:2612.32404v1 Announce Type: new \nAbstract: Existing geometry backbone-based feed-forward neural rendering methods exhibit strong geometric modeling capabilities but remain vulnerable to unreliable observations in distractor-corrupted scenes, causing reconstruction degradation; although distractor-free feed-forward methods can handle transient distractors, they rely heavily on external semantic or pose priors. We propose DF$^3$-3DGS, a feed-forward 3D Gaussian Splatting (3DGS) framework that directly recovers static 3D Gaussians from unposed multi-view images containing distractors. Our key observation is that pretrained geometry backbones implicitly encode discriminative cues related to geometric consistency, yielding distinguishable feature responses between transient distractors and static structures, which enables reliable distractor awareness without external priors. Driven by this, we design a distractor-free training strategy: we train a lightweight distractor head on the geometry backbone's output features in a self-supervised manner to localize distractors; then use its predictions to restrict distractor propagation in cross-view interactions while gating the opacities of their corresponding Gaussians to eliminate residual distractors. Importantly, to prevent such explicit intervention from degrading reconstruction performance in static scenes, we distill this robust modeling capability into the base feed-forward model, achieving effective distractor suppression while preserving the model's original geometric modeling capability and inference efficiency. Experiments show that DF$^3$-3DGS outperforms existing baselines in distractor-corrupted scenes while maintaining performance comparable to the base feed-forward model on static scenes, exhibiting broad scene applicability.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

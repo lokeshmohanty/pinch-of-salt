@@ -1,0 +1,13 @@
+{
+  "id": "d740817aa37861a1",
+  "title": "ResidentFPS: Cross-Platform Ordered-Exact Farthest Point Sampling via Resident Dataflows",
+  "link": "https://arxiv.org/abs/2612.32550",
+  "description": "arXiv:2612.32550v1 Announce Type: new \nAbstract: Hierarchical point-cloud networks repeatedly downsample points before local feature aggregation, making sampling important to spatial coverage and model execution efficiency. Farthest point sampling (FPS) provides greedy coverage, but its $O(NM)$ work grows with input size and sampling budget. Moreover, every new center depends on an exhaustive nearest-distance update and deterministic global reduction, serializing the recurrence. To address this challenge, we propose ResidentFPS for ordered-exact acceleration of the complete 32-bit floating-point (FP32) recurrence through resident dataflows. It retains coordinates and nearest-distance state across rounds and executes all $N(M-1)$ updates through parallel per-round scans. Hierarchical reduction applies the reference comparator to reproduce the ordered index sequence. This principle supports graphics processing units (GPUs) and field-programmable gate arrays (FPGAs), with capacity-aware exact fallback on GPUs. Experiments on an RTX 2080 Ti demonstrate $2.984\\times$-$3.559\\times$ full-forward speedups across four workloads on the S3DIS and ScanNet datasets, with reference task accuracy preserved. Without retiming or refitting, the fixed PointNeXt-L policy transfers to an RTX 4090, reaching $3.063\\times$ and $3.770\\times$. FPGA-board validation confirms that all output sequences match the FPS-CUDA reference exactly. At $N=8,192$ and $M=2,800$, relative to the matched external-state endpoint with eight processing elements, fully resident execution cuts end-to-end board-call latency by $48.261\\times$ and measured traffic through the HP0 high-performance port by $4,189\\times$. The source code will be made available at github.com/MingfanZhao/ResidentFPS.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "d3b2e60fb822fbc5",
+  "title": "MonoLoss: A Training Objective for Interpretable Monosemantic Representations",
+  "link": "https://arxiv.org/abs/2602.12403",
+  "description": "arXiv:2602.12403v2 Announce Type: replace \nAbstract: Sparse autoencoders (SAEs) aim to decompose polysemantic neural representations into interpretable, monosemantic features, yet standard objectives only weakly encourage this property. Existing monosemanticity metrics also require pairwise comparisons across dataset samples, making them costly during training and evaluation. We derive an exact, single-pass algorithm for MonoScore that reduces its complexity from quadratic to linear in the number of images. On OpenImagesV7, it provides up to $1200\\times$ faster evaluation and $159\\times$ faster training, with only $\\sim$4\\% per-epoch overhead. Building on this efficiency, we introduce Monosemanticity Loss (MonoLoss), a plug-in objective that rewards semantically consistent latent activations. Across CLIP, SigLIP2, and ViT features with BatchTopK, TopK, and JumpReLU SAEs, MonoLoss improves MonoScore for most latents and consistently increases class purity, with gains of up to $4.9\\times$ over the baseline. As an auxiliary regularizer for ResNet-50 and CLIP-ViT-B/32 finetuning, MonoLoss further improves ImageNet-1K accuracy by up to 0.6\\% while producing more monosemantic activation patterns.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

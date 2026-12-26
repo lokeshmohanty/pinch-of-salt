@@ -1,0 +1,13 @@
+{
+  "id": "a7f98dd0bc28ff31",
+  "title": "TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes",
+  "link": "https://arxiv.org/abs/2612.28023",
+  "description": "arXiv:2612.28023v1 Announce Type: new \nAbstract: Open-vocabulary domain generalization in semantic segmentation (OVDG-SS) aims to segment objects under unseen categories and domains. Previous methods primarily address domain shifts by optimizing visual representations, either through source-domain training or training-free refinement. However, as visual representations become increasingly reliable, little attention is paid to whether text guidance remains reliable for image-text alignment under domain shifts. In this work, we address OVDG-SS from the perspective of text guidance in a training-free manner. Building on frozen dino.txt, which provides reliable visual representations, our analysis reveals that the static text template is a key bottleneck for image-text dense alignment under various domain shifts. To address this issue, we propose a simple yet effective Template Evolution-and-Allocation (TEA) framework. TEA first uses a large language model (LLM) to generate diverse candidate text templates, and then performs anchor-gated selection to construct a compact evolved template pool without annotated supervision. To further adapt the evolved templates to diverse visual representations under domain shifts, TEA introduces an adaptive-weighted allocation strategy, which dynamically reweights templates according to patch-template relations to reduce cross-modal mismatch. Extensive experiments across various benchmarks show that TEA substantially enhances image-text alignment, outperforming the training-free state-of-the-art (SOTA) method by 5.4% mIoU.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

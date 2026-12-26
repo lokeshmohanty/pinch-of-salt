@@ -1,0 +1,15 @@
+{
+  "id": "0a65d99d232c2de3",
+  "title": "VLAAD: Learning Collision-Aware Representations from Driving Failures for Closed-Loop Autonomous Driving",
+  "link": "https://arxiv.org/abs/2603.25946",
+  "description": "arXiv:2603.25946v2 Announce Type: replace-cross \nAbstract: High infraction rates remain a major bottleneck for end-to-end (E2E) autonomous driving, as evidenced by the persistent gap between strong open-loop performance and limited closed-loop driving performance on the CARLA Leaderboard. Although collision-related infractions account for the majority of closed-loop failures, using these failures to learn a signal for a driving policy remains underexplored. We propose VLAAD (Video-Language-Augmented Anomaly Detector), a collision-aware module trained on recorded driving failures to provide an additional input to pretrained E2E driving agents. VLAAD uses frozen PE-Core features and a 0.5M-parameter trainable head, with multiple-instance learning (MIL) and auxiliary caption supervision to localize collision-related events in video. We also introduce CARLA-Collide, a large-scale multimodal dataset of collision and normal-driving clips collected from closed-loop TransFuser++ (TF++) rollouts across diverse CARLA Leaderboard scenarios. Frame-level annotations are used for evaluation, not training. On the 1,245 held-out Town 13 clips from CARLA-Collide, VLAAD obtains 0.918 frame AUROC, compared with 0.898 for the strongest baseline using the same frozen features. We use the same frozen VLAAD model to condition TF++, LEAD, and SimLingo through policy-specific inputs. On LEAD, the mean driving score (Leaderboard 2.1) rises from 8.27 to 11.08 and collisions per kilometer decrease from 0.507 to 0.403 relative to matched fine-tuning without VLAAD. We observe similar improvements with TF++ and SimLingo.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

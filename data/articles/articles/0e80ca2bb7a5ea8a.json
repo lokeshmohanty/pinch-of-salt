@@ -1,0 +1,13 @@
+{
+  "id": "0e80ca2bb7a5ea8a",
+  "title": "VAE-Loop: Reducing Reconstruction Drift in Autoencoders via Efficient Inference-Time Scaling",
+  "link": "https://arxiv.org/abs/2612.35139",
+  "description": "arXiv:2612.35139v1 Announce Type: new \nAbstract: Modern autoencoders can reconstruct images and videos with high fidelity, yet details preserved on the first pass can disappear over repeated reconstructions, even without edits. To reduce this reconstruction drift, we introduce VAE-Loop, a framework that scales inference computation while keeping the autoencoder weights fixed. Our central idea is to keep the input encoding fixed as a target while refining the latent representation passed to the decoder. Richardson Latent Refinement (RLR) re-encodes each reconstruction and uses the discrepancy from this target to guide the next update. Since corrections estimated independently at adjacent rounds tend to align, CrossRound Richardson Latent Refinement (RLR-C) carries the correction forward and updates it periodically. Increasing RLR from one to two steps per round lowers final LPIPS on all four image and four video autoencoders tested; after 100 image reconstruction rounds, four steps reduce mean final LPIPS by 81.8% relative to one. With one update every four rounds, RLR-C reduces the encoder and decoder budgets by 58.3% relative to two-step RLR while achieving lower final LPIPS on all four image models.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "def56d145589d4d8",
+  "title": "DIVE-Bench: Codec-Style High-FPS Video Understanding",
+  "link": "https://arxiv.org/abs/2509.14199",
+  "description": "arXiv:2509.14199v3 Announce Type: replace-cross \nAbstract: High temporal resolution is essential for capturing fine-grained dynamics in video understanding, yet current video large language models (VLLMs) and benchmarks predominantly rely on low-frame-rate sampling, discarding dense temporal information. This design compromise is driven by the high cost of frame-wise tokenization, which incurs redundant computation and linear growth in token count with video length. While effective for slowly changing content, such engineering trade-offs severely limit tasks where information is distributed across nearly every frame, such as educational or high-motion videos that require frame-by-frame reasoning. To address this gap, we introduce High-FPS Video Understanding, the first task specifically designed to evaluate video comprehension at high frame rates. We further propose the first benchmark, DIVE-Bench (Dense Information Video Evaluation Benchmark), to expose the limitations of existing benchmarks whose question-answer pairs are not sensitive to dense temporal variations. To enable efficient high-FPS processing, we propose Gated Residual Tokenization (GRT), a codec-style inter-tokenization framework that operates not only after but also during tokenization. First, Motion-Compensated Gated Inter-Tokenization applies pixel-level motion estimation to gate static regions during tokenization, achieving sub-linear growth in both tokenization time and token count. Second, Semantic-Scene Token Merging further reduces redundancy by merging semantically similar static tokens while preserving dynamic content. Extensive experiments on DIVE-Bench show that GRT improves high-FPS efficiency while preserving or improving answer quality under dense temporal perception tasks. These results highlight the importance of dense temporal modeling and establish codec-style inter-tokenization as a practical direction for scalable high-FPS video understanding.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ]
+}
