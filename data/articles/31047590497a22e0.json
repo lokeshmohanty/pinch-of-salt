@@ -1,0 +1,15 @@
+{
+  "id": "31047590497a22e0",
+  "title": "ASD: Auditing Source Dependence in LLM Judges For Scientific Benchmarking",
+  "link": "https://arxiv.org/abs/2612.41116",
+  "description": "arXiv:2612.41116v1 Announce Type: cross \nAbstract: LLM judges are widely used to evaluate AI agents on open-ended scientific benchmarks, where expert grading is prohibitively costly. These benchmarks are often constructed from published papers, which raises the question of whether a verdict reflects the quality of the answer or access to the source paper, since judges can often consult the same literature. This question is critical for scientific tasks, where often no source paper or mark scheme exists and judges must rely only on other information such as relevant knowledge databases. We propose Auditing Source Dependence (ASD), a two-stage pipeline that measures source dependence as the change in a judge's verdict when the source content in its evidence is varied. ASD first builds a catalog of relevant and irrelevant papers for each task and splits all the papers into passages (paragraphs and topic blocks) labeled by rhetorical role. It then judges the same answer while swapping the source paper in and out of the judge's evidence. To locate source dependence within the paper, it further applies counterfactual edits to single passages of the source paper. Across BiomniBench, BixBench, and LABBench2, replacing a relevant paper with the source paper raises judge accuracy in 70 of 72 cases, and a judge passes only 4.9\\% of the LABBench2 reference answers without the source paper, compared to 52.5\\% with it. Moreover, editing a single passage can reverse the verdict on an unchanged answer and removing a passage changes 5.0\\% of the verdicts, compared to 0.3\\% when the same input is judged again and 0.5\\% when the passage is paraphrased. Among topic blocks, results blocks change verdicts most often (17.9\\% compared to 10.1-13.6\\% for other roles), whereas paragraphs change verdicts at similar rates across roles. These findings motivate reporting the evidence given to LLM judges and their source sensitivity alongside agent performance.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bb1a998a70e5ecee",
+  "title": "Authorization-Preserving Context for AI Agents",
+  "link": "https://arxiv.org/abs/2612.40743",
+  "description": "arXiv:2612.40743v1 Announce Type: new \nAbstract: Long-horizon AI agents assemble provider requests from instructions, tool results, summaries, checkpoints, and handoffs. Source authentication alone cannot prevent the final request from becoming incomplete, role-elevated, cross-scope, stale, or detached from a later effect.\n  We present a request-complete protocol for authorization-preserving context lifecycles. Typed fragments retain source authority, native-role ceilings, scope, purpose, validity, obligations, lineage, and revocation epochs outside lossy text. Proof-carrying transformations preserve their meet; a current-state gate seals an exhaustively covered request and a uniquely claimable outbox entry; a response certificate binds to the successful claim; and effect certificates bind a local committed-state marker to that request. Formal semantics establish non-amplification, obligation preservation, scope-safe mobility, freshness, and effect confinement under complete-mediation assumptions.\n  Our evaluation implementation provides a reference lifecycle, an independent checker, and closed-world logical-request adapters for frozen Codex CLI and Gemini CLI versions. A source audit verifies 30 hook anchors, 30 unique source blobs, and 23 fail-closed exclusions. The checker accepts two valid 15-event complete-lifecycle traces and one valid 10-event cross-scope migration trace, and rejects 78 traces from 39 mutants. An external audit covers 50 license-eligible public Skills with 914 closure entries, 15 COMPINT units, and a deterministic 256-unit GitSkills sample. All 963 transformations preserve six audited capsule relations; all 4,815 field-removal controls are rejected. These provider-free results establish the stated logical and static evidence boundaries. The unique claim is not a network-send observation, and the committed-state marker is not an external effect.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CR"
+  ]
+}

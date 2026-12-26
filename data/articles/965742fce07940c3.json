@@ -1,0 +1,14 @@
+{
+  "id": "965742fce07940c3",
+  "title": "$\\xi$-DPO: Direct Preference Optimization via Ratio Reward Margin",
+  "link": "https://arxiv.org/abs/2605.10981",
+  "description": "arXiv:2605.10981v3 Announce Type: replace-cross \nAbstract: Reference-free preference optimization offers an efficient alternative to reinforcement learning from human feedback (RLHF), with Simple Preference Optimization (SimPO) achieving strong performance without an explicit reference model. However, jointly tuning its hyperparameters $\\beta$ and $\\gamma$ remains challenging. Our analysis reveals that $\\beta$ implicitly controls sample filtering across the reward-gap distribution, while $\\gamma$ depends on the dataset's intrinsic gap structure. Motivated by these insights, we propose $\\xi$-DPO: Direct Preference Optimization via Ratio Reward Margin. We first reformulate the preference objective from maximizing reward-gap likelihood into minimizing the distance to a target margin, and then redefine rewards in a normalized ratio form between chosen and rejected responses. This cancels out $\\beta$ and yields a single bounded, interpretable ratio reward margin $\\xi$ that explicitly represents the desired relative separation. Paired with LeakyReLU, the upper boundary of $\\xi$ monotonically controls relative gradient weights among active pairs, allowing it to be set directly from initial distribution quantiles according to dataset reliability rather than joint trial-and-error tuning. Extensive experiments across open benchmarks and evaluation metrics show that $\\xi$-DPO substantially outperforms existing preference optimization methods.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

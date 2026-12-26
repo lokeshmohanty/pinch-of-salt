@@ -1,0 +1,14 @@
+{
+  "id": "86b8d66760bda853",
+  "title": "SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents",
+  "link": "https://arxiv.org/abs/2609.34518",
+  "description": "arXiv:2609.34518v2 Announce Type: replace-cross \nAbstract: Language model agents increasingly perform complex tasks through sequences of tool calls that modify the state of external environments, including file contents, access permissions, and database records. The safety of each action therefore depends on the environment state shaped by earlier actions. However, tool outputs often reveal only partial information about the resulting state, making it challenging for attackers to coordinate actions toward harmful outcomes and for defenders to assess their safety from the interaction history alone. In this work, we present SEAD, a unified framework for state-aware attack and defense in tool-using language model agents. For attacks, we introduce DART, an adaptive attacker that decomposes harmful goals into seemingly benign subtasks and progressively steers the target agent's execution toward a harmful environment state using execution feedback. For defense, we introduce SAGE, a pre-execution defender that identifies and blocks potentially harmful actions by actively investigating the environment states through read-only queries. Across 187 malicious tasks and four target models, DART outperforms the strongest competing baseline by 18.8-35.9 percentage points in semantic attack success rate. In online attack-defense evaluations, SAGE reduces DART's verified attack success rate from 48.0% to 4.0%. The strongest competing defense, TS-Guard, achieves 20.0%. In offline evaluations, SAGE preserves 95.79% of benign trajectories. SAGE remains effective across four attack methods and further generalizes to tool domains unseen during fine-tuning. Code and data for the experiments are available in the https://github.com/EverywhereSafety/SEAD. Fine-tuned SAGE weights are available on https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

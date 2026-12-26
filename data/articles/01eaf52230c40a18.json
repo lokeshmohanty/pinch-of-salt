@@ -1,0 +1,14 @@
+{
+  "id": "01eaf52230c40a18",
+  "title": "ProxyKV: Cross-Model Proxy Pruning for Efficient Long-Context LLM Inference",
+  "link": "https://arxiv.org/abs/2605.16360",
+  "description": "arXiv:2605.16360v2 Announce Type: replace-cross \nAbstract: Efficient long-context inference in Large Language Models (LLMs) is severely constrained by the Key-Value (KV) cache memory wall, yet existing pruning methods force a choice between\n  low-latency heuristics that sacrifice precision and high-precision reconstruction methods that incur prohibitive prefilling overhead. To bridge this scoring-cost--accuracy gap, we propose\n  ProxyKV, a cross-model proxy pruning framework that offloads importance scoring to a lightweight intra-family Small-Model Proxy executed asynchronously to the Large-Model Target. To bridge\n  the architectural gap between heterogeneous models, we design the HybridAxialMapper, which disentangles temporal feature extraction from cross-head alignment, together with a\n  Multi-Granularity Hybrid Loss that shifts the learning objective from rigid regression to relative ranking consistency. Across the Llama-3.1, Qwen-2.5, and Qwen-3 families spanning targets\n  from 7B up to 32B parameters on LongBench, SCBench, and RULER, ProxyKV matches KVZip on aggregate (recovering $\\sim$$98.7\\%$ of its mean accuracy) while delivering up to a $3.21\\times$\n  prefilling speedup on Llama-3.1-8B (dual-GPU; $\\sim$$1.5\\times$ shared single-GPU) and sustaining the speedup at contexts up to 170k tokens on Qwen-2.5-7B.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bbc44f0c30f8cbd3",
+  "title": "RIO: Recursively Self-Improving Cloud Operations Agent via Evolving Its Ontology",
+  "link": "https://arxiv.org/abs/2612.39831",
+  "description": "arXiv:2612.39831v1 Announce Type: cross \nAbstract: Cloud operators resolve incidents through cross-source investigations over independently built CMDBs, alarm services, and metrics stores. On 298 investigations in Huawei Cloud, a standard ReAct agent answers only 41.6% correctly and returns well-formed yet wrong answers on 38.3%. No single source records how entities correspond across systems, and queries built on wrong joins, misnamed indexes, or truncated pages still return valid responses without errors. Manuals and hand-built semantic layers are incomplete and costly to maintain, while unverified memories of past agent runs cannot distinguish a broken query from empty data. We present RIO, a deployed cloud operations agent that achieves recursive self-improvement by evolving an executable ontology verified against live sources. Our key insight is that verified items serve as calibrated instruments for probing new candidates, expanding what the agent can learn as verified knowledge accumulates. RIO answers queries via deterministic execution over verified items and abstains, naming missing items, rather than guessing. It admits an item only when a falsifiable probe fails to refute it, restricts validity to the verified population, and selectively revalidates the items resting on a revised one. Across six rounds of production use in Huawei Cloud's management plane, RIO raises held-out accuracy from 58.1% to 83.9% (versus 69.8% for the strongest self-learning baseline) while cutting wrong answers from 24.5% to 5.4% (7 times lower than ReAct). We release RIO with a benchmark built on real production configuration data at https://github.com/yinwu01/RIO.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI"
+  ]
+}

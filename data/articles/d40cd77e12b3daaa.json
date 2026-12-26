@@ -1,0 +1,15 @@
+{
+  "id": "d40cd77e12b3daaa",
+  "title": "Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts",
+  "link": "https://arxiv.org/abs/2611.25191",
+  "description": "arXiv:2611.25191v3 Announce Type: replace-cross \nAbstract: LLM judges supply rewards where no answer key exists, on the premise that what they know reaches the model. We find the opposite. What a judge knows about an answer stays with its question; what it doubts about a category travels: the model says \"I don't know\" about facts it still knows. Refusal carries the doubt: block it at decoding and the right answers return; train without it and the same verdicts take nothing. Different models fall silent on the same facts, from capitals to dates in real search queries, a homogenization that accuracy and abstention rates hide. Neither another strict judge nor a jury restores them: judges from different developers doubt the same answers. The loss can be forecast before training, fact by fact, and avoided without a judge: rewarding the answer a model's own samples agree on matches the answer key and keeps each model's knowledge its own. Across 1,417 GRPO runs and five model families, flipping twelve of 750 training verdicts raises Llama's refusal of known former-state capitals from 5% to 90%; strict judges, shared or not, leave about 60% of those Llama and Qwen both knew withheld by both, against 11% under equally strict random rejection.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ]
+}
