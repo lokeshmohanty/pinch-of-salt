@@ -1,0 +1,14 @@
+{
+  "id": "f96b90b3b173f38a",
+  "title": "REFLEX: Rethinking MoE Inference as Refinement-Aware Compute Allocation in Diffusion Language Models",
+  "link": "https://arxiv.org/abs/2608.01784",
+  "description": "arXiv:2608.01784v2 Announce Type: replace \nAbstract: Mixture-of-experts (MoE) models increase parameter capacity by activating only a small subset of experts for each token. This conditional-computation paradigm has enabled autoregressive language models to scale model capacity without a proportional increase in per-token computation. In diffusion language models (DLMs), however, each denoising forward jointly revisits all token positions despite their sharply different refinement demands, while the default fixed token-choice routing assigns them a uniform expert budget, creating a mismatch between expert computation and refinement demand. We argue that MoE inference in DLMs should therefore be viewed as refinement-aware compute allocation across heterogeneous token refinement states. We propose REFLEX (\\textbf{RE}finement-aware \\textbf{FLEX}ible expert allocation), a training-free method that keeps the default router unchanged while reorganizing expert computation around the evolving refinement process. Specifically, REFLEX introduces a coarse-to-fine hierarchy that aligns expert budgets with block-relative refinement roles via smooth exponential decay while using a commitment-safe Frontier-Progress Score to resolve active-block priorities. Across multiple widely used benchmarks on two representative MoE-based DLMs, LLaDA-MoE and LLaDA2.0-mini, REFLEX reduces selected expert-token pairs by 25.0\\% and 14.9\\%, respectively, without noticeable degradation in generation quality relative to default top-8 routing. Compared with autoregressive-style variable-expert routing methods, REFLEX lies on the empirical Pareto frontier on both models, further supporting the importance of allocating expert computation according to the heterogeneous refinement demands exposed within each denoising forward.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "8654682f204a9958",
+  "title": "MedDriftWM: One-Step Medical World Models via Multi-Positive Drifting for Treatment Planning",
+  "link": "https://arxiv.org/abs/2612.33778",
+  "description": "arXiv:2612.33778v1 Announce Type: new \nAbstract: Choosing a cancer treatment means comparing how a tumor would evolve under each option, yet a retrospective cohort records only one treatment and one follow-up scan per patient. Medical world models tackle this by generating treatment-conditioned follow-up images and scoring them for outcome, but current models rely on multi-step diffusion, so each simulated follow-up costs tens to hundreds of network evaluations, limiting how many treatments a planner can try. We present MedDriftWM, an action-conditioned 3D medical world model trained with generative modeling via drifting, which simulates a follow-up scan in one forward pass. Drifting estimates its training field from many data samples per condition, but in a world model each condition is observed once, so prior drifting world models use a single positive. We show this gives sample spread that carries no information about the true response spread, which makes risk-aware planning ill-posed. We therefore borrow, for the tumor-change feature of each sample, the responses of comparable patients who received the same treatment, weighted by a kernel on their histories; its equilibrium is a Nadaraya-Watson estimate of the conditional response law, with an explicit bias-variance trade-off. We characterize the bias of null-sample accentuation at the correct answer and give a planning regret bound in which one-step generation shrinks the Monte Carlo term by $\\sqrt{T}$ at equal compute, where $T$ is the number of diffusion steps. On HCC-TACE-Seg and MU-Glioma-Post, MedDriftWM gives the lowest tumor error at the cost of a deterministic network (15-47x faster than latent diffusion), the most stable multi-visit rollouts, the best energy score of the response distribution, and the expected lipiodol difference between TACE regimens; on a semi-synthetic benchmark with known counterfactuals, it has the lowest counterfactual error and planning regret.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

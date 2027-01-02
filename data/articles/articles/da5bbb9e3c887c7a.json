@@ -1,0 +1,13 @@
+{
+  "id": "da5bbb9e3c887c7a",
+  "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+  "link": "https://arxiv.org/abs/2612.29418",
+  "description": "arXiv:2612.29418v1 Announce Type: new \nAbstract: Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

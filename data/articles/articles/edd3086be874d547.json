@@ -1,0 +1,14 @@
+{
+  "id": "edd3086be874d547",
+  "title": "Fast Object Removal Attacks on Safety-Critical Video-based Perception Systems",
+  "link": "https://arxiv.org/abs/2608.02806",
+  "description": "arXiv:2608.02806v2 Announce Type: replace-cross \nAbstract: Intelligent transportation systems (ITS) rely on video-based perception for safetycritical applications, but adversaries can manipulate the video data being transmitted to compromise downstream perception, causing failures in safety-critical functions and increasing risks to vulnerable road users. This study develops and evaluates a nearreal-time attack that removes targeted objects while preserving visual consistency of the frames. The end-to-end attack pipeline consists four stages: localizing targets, retrieving coherent patches from earlier frames, blending them with surrounding image using context aware alpha compositing, and reconstructing the attacked frames. Experiments at an intersection on the South Carolina Connected Vehicle Testbed (SCCVT) show high global similarity between reconstructed and original frames, with frame-level peak signal-to-noise ratio (PSNR) above 40 dB and structural similarity index measure (SSIM) above 0.996. Reconstructed regions also show high fidelity to independent clean-background references, with PSNR around 30 dB and SSIM of 0.80. For a YOLO-based detector, the attack reduces object detection performance by up to 97.6% and achieves a 94.5% frame-level attack success rate. For the object detection models and resolutions used in experiments, mean execution time is 74 to 172 milliseconds per frame on GPU hardware, demonstrating near-real-time performance. Several pretrained forensic models show limited ability to distinguish reconstructed from authentic frames. The proposed end-to-end framework demonstrates a targeted object-removal attack on video-based perception systems in near real time, which prior studies had not demonstrated. The findings expose a vulnerability that can reduce performance of safety-critical applications and can help develop mitigation strategies against adversarial object removal attacks.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "1f72d7e77ca79f7b",
+  "title": "Vicinal Latent Diffusion with Covariance-Aware Distillation for Efficient Continuous Conditional Image Generation",
+  "link": "https://arxiv.org/abs/2610.39277",
+  "description": "arXiv:2610.39277v2 Announce Type: replace \nAbstract: Continuous conditional generative modeling (CCGM) aims to synthesize high-dimensional data conditioned on continuously valued scalar labels. Sparse and imbalanced coverage of the label domain makes conditional distribution learning challenging, potentially leading to visual artifacts and condition inconsistency. Moreover, inference-time classifier-free guidance and iterative pixel-space denoising introduce substantial sampling overhead. To address these challenges, we propose CAViLD, an efficient latent diffusion framework for continuous conditional generation. CAViLD first constructs a purified condition-aware latent space through density-adaptive vicinal learning, auxiliary label regression, and NIQE-guided negative data augmentation. Using an exponential moving average teacher, CAViLD incorporates the conditional--unconditional reference direction into its training targets, enabling single-branch conditional inference. Covariance-aware progressive distillation further accelerates sampling under label-dependent probability-flow ODEs, reducing the sampling budget to four denoiser function evaluations (NFEs). Experiments on RC-49, UTKFace, and Steering Angle demonstrate a favorable balance among generation fidelity, continuous condition consistency, and sampling efficiency. Notably, on Steering Angle at $64\\times64$, CAViLD generates 577.41 images per second with four NFEs, achieving $45.0\\times$ the throughput of iCCDM while reducing SFID from 0.501 to 0.358, a $28.5\\%$ reduction.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

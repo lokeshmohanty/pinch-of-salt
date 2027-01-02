@@ -1,0 +1,14 @@
+{
+  "id": "11b770ec8df6de04",
+  "title": "Form, Shape, Alignment: What Should 3D Face Distances Preserve?",
+  "link": "https://arxiv.org/abs/2612.29015",
+  "description": "arXiv:2612.29015v1 Announce Type: new \nAbstract: Comparing face meshes is essential for studying facial variation, retrieving similar faces and recognizing individuals. As differences in mesh topology make direct comparison difficult, existing methods typically align surfaces before comparing them. Yet, alignment can conceal meaningful differences in size and shape. We investigate this problem and define two geometric references without pairwise registration: form, which preserves physical size, and shape, which removes it. We show that standard alignment choices dictate whether a distance measures form or shape: on unseen real subjects, removing size lowers agreement with the form reference. Retaining size can improve identity verification, whereas human resemblance judgments rely primarily on shape. Building on Kendall's size-and-shape decomposition, we propose a recipe that combines a size estimate per face with a shape distance per pair into a form distance in millimeters, improving rigid Iterative Closest Point (ICP) and morphable-model fits across 14 of 15 settings. Furthermore, we introduce FORMA, a learned encoder that distills this formulation into a single forward pass per mesh. Its fastest variant computes all pairwise distances across 10,000 meshes in about a minute, with an error similar to that of morphable-model fits, which take at least ten times longer, while rigid ICP takes days.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.GR"
+  ]
+}

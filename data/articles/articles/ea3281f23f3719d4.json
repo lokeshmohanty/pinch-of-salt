@@ -1,0 +1,15 @@
+{
+  "id": "ea3281f23f3719d4",
+  "title": "Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning",
+  "link": "https://arxiv.org/abs/2610.26507",
+  "description": "arXiv:2610.26507v3 Announce Type: replace-cross \nAbstract: A bimanual demonstration specifies both what the robot should do and one particular schedule for when each arm should act. Standard imitation learning does not distinguish task-required cross-arm constraints from incidental scheduling choices, and may therefore exploit opposite-arm progress as a shortcut cue, creating spurious cross-arm coupling even where relative timing is irrelevant to the current task phase. We introduce Constraint-preserving Temporal Recombination (CTR), a training-time data augmentation method that preserves recorded arm-local sensorimotor content while retiming the corresponding segments to realize admissible schedules that respect task-required cross-arm constraints. We use CTR to train Diffusion Policy, Action Chunking with Transformers, and $\\pi_{0.5}$, and evaluate them on four simulated and four real-robot tasks. Relative to the unretimed demonstrations, CTR raises the mean success rate over six bimanual progress states from 42.1% to 74.7% on a simulated task and from 77.8% to 92.3% on a real-robot task. With $\\pi_{0.5}$ on an Independent task, a 4 s pause transfers 2.56 s of delay to the opposite arm under the Concurrent schedule distribution, but only 0.25 s with CTR. On real robots, policies trained with CTR violate task constraints in only 0--4% of trials, versus 36--98% for the narrow-schedule baselines. Code is available at https://github.com/MINT-SJTU/CTR.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

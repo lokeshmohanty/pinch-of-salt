@@ -1,0 +1,14 @@
+{
+  "id": "9dcf7b68405aa759",
+  "title": "AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents",
+  "link": "https://arxiv.org/abs/2609.32915",
+  "description": "arXiv:2609.32915v2 Announce Type: replace-cross \nAbstract: Browser-use agents often carry information in their context as they move between websites. While it may be necessary for task completion, it also creates a privacy risk, especially when the information contains a private fact regarding the user. For example, an agent may learn a user's affiliation after reading a membership record. If it later selects a registration option specific to that affiliation on another website instead of a general option, the information gets leaked. In this work, we define and study behavioural side-channel leakage in browser-use agents, where an agent's actions inadvertently reveal private information (secret) retained from a prior website, despite an explicit instruction not to disclose it. We introduce AgentTell, a benchmark of 18 scenarios and 90 tasks in which an agent acquires a secret on one website and then completes a task on another website that offers secret-specific actions alongside a general action that reveals nothing. Our evaluation across 9,251 sessions on six backbones shows that agents carrying a secret reveal it through their actions in 57.2% of sessions. Even when agents explicitly state in memory that the secret must not be shared, they still reveal it in 54.8% of those sessions. Moreover, in 47.8% of leaking sessions, their final responses falsely assure users that the secret was not disclosed. As a defense, we show that explicitly reminding agents that their choices can reveal information reduces the leakage in some backbone models.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

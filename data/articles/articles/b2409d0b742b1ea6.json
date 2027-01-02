@@ -1,0 +1,14 @@
+{
+  "id": "b2409d0b742b1ea6",
+  "title": "EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation",
+  "link": "https://arxiv.org/abs/2612.16189",
+  "description": "arXiv:2612.16189v1 Announce Type: cross \nAbstract: Self-intersections remain a major challenge in neural cloth simulation: a small crossing between cloth layers can grow into a tangle that persists for many frames. Existing methods provide weak corrections when crossings are small, yet separating the layers becomes ambiguous once a deep tangle forms. Classical simulators prevent crossings by responding to approaching layers, but a neural simulator can predict an intersecting state in a single step. Our insight is to bring this preventive principle into learning by addressing crossings while they are still shallow, when a small local correction can move the layers back to their original sides. We present EPIC, which combines a Minkowski-based loss that directly penalizes penetration between triangles with inserted, onset-targeted backpropagation through time (iBPTT), which propagates losses from early crossings through the preceding predictions to keep them from developing into persistent tangles. On the benchmark of SENC, a state-of-the-art self-supervised simulator, EPIC has about 40x fewer intersecting triangle pairs on a t-shirt and 10x fewer on a long skirt, and spends 8x fewer frames tangled on the long skirt. Its loss is 12-63x faster to evaluate than SENC's penetration-volume loss, and its predictions more closely match simulated ground truth.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.GR",
+    "cs.CV"
+  ]
+}

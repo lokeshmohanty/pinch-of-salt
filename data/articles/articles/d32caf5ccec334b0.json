@@ -1,0 +1,15 @@
+{
+  "id": "d32caf5ccec334b0",
+  "title": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+  "link": "https://arxiv.org/abs/2612.17878",
+  "description": "arXiv:2612.17878v2 Announce Type: replace-cross \nAbstract: Self-training improves a language agent by fine-tuning it on its own trajectories. Questions that the agent fails to solve provide no verified trajectories for self-training. Existing methods obtain verified trajectories for these questions through additional guidance derived from the agent's failed trajectories. However, deriving guidance from failed trajectories faces two challenges: where a trajectory fails and how to correct it. We introduce HARVEST, a self-training framework that guides the agent on each failed question by analogy to similar situations in its verified trajectories on other questions. In each iteration, the agent first attempts the unsolved training questions without guidance. For the questions that it still fails, HARVEST performs analogical rescue: at every step, it guides the agent with actions retrieved from its verified trajectories on other questions, according to the similarity of the question, the previous action, and the previous observation. We retain the guided trajectories that pass verification and remove the guidance before training. The agent is then trained on these trajectories together with the verified trajectories of its attempts. We evaluate HARVEST on five benchmarks with three models. Compared with the strongest baseline for each setting, HARVEST raises average pass@1 by 4.9, 3.7, 2.3, 4.9, and 0.4 percentage points, pass@2 by 6.2, 4.3, 2.4, 3.8, and 0.7 points, and pass@3 by 6.3, 3.9, 1.9, 2.5, and 0.9 points on ToolQA-D, ToolQA, MATH, FinQA, and BIRD, while reducing training compute by 88%.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

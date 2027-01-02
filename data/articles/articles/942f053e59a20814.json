@@ -1,0 +1,14 @@
+{
+  "id": "942f053e59a20814",
+  "title": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
+  "link": "https://arxiv.org/abs/2612.22782",
+  "description": "arXiv:2612.22782v2 Announce Type: replace-cross \nAbstract: End-to-end driving planners predominantly rely on imitation learning, which implicitly entangles safety, progress, and other driving objectives within expert trajectories. Motivated by the distinct roles of safety constraints and progress optimization, we propose an asymmetric learning framework that combines explicit physical safety supervision with imitation learning. Inspired by the first-order structure of constrained optimization, we establish gradient-oriented design principles for safety penalties (boundary sensitivity, far-field gradient decay, and bounded constraint activation) and construct continuous, physically grounded penalties with state-dependent optimization behavior. For progress, we transfer coordinated safety-progress behaviors from offline scored trajectories, selecting near-optimal targets that minimize initial imitation discrepancy within a bounded quality tolerance. Controlled experiments reveal a positive interaction between explicit safety supervision and near-optimal expert learning, without additional network parameters or inference overhead. On NAVSIM, our supervised lightweight planning head achieves 92.3 PDMS, the highest among compared single-view direct planners. Code is available at https://github.com/lechenh/KKT-Driving",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

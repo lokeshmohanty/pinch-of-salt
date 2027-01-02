@@ -1,0 +1,15 @@
+{
+  "id": "5c98d998a73f75cf",
+  "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+  "link": "https://arxiv.org/abs/2612.08720",
+  "description": "arXiv:2612.08720v2 Announce Type: replace-cross \nAbstract: Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet fluency cannot distinguish faithful descriptions from plausible confabulations. We separate two questions for an inherited NLA write-back channel: whether contrasting descriptions carry channel-level causal coupling to refusal, and whether that certifies instance-level faithfulness of individual readings. On Qwen2.5-7B-Instruct, encoding two human-authored refusal and compliance sentences through the NLA reconstructor moves refusal across doses at layer 20 (median $\\rho = +0.612$) and layer 21 ($+0.412$, zero degenerate outputs), while placebos and ActAdd on the same sentences read $+0.000$. Writing back the class-mean difference of 183 NLA readings also moves refusal ($+0.756$ vs. $+0.000$ shuffled), both directions preserve matched GSM8K accuracy at $\\alpha = -0.75$ before degrading at $-1$, and the written pair lifts refusal from 38% to 70% on hedged replies missed by an output monitor. Crucially, these two effective directions are nearly orthogonal (cosine $-0.02$), with only the readings vector aligning with a fitted refusal direction ($+0.61$) and driving majority compliance (29 of 37 items)---showing that aggregate write-back tests channel grounding, not single-reading faithfulness. Finally, isotropic random controls place only 0.024 to 0.035 of their squared norm inside the activation subspace, the written pair fails on Gemma-3-12B, and retraining removes harm vocabulary, yielding a geometric critique of steering controls and a portable, pre-registered audit protocol.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

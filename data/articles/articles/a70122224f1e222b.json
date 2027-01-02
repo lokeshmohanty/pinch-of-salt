@@ -1,0 +1,13 @@
+{
+  "id": "a70122224f1e222b",
+  "title": "Not Every ROI Is Reliable Evidence: Graph-Guided Counterfactual Calibration for Medical Hallucination Mitigation in Multimodal Large Language Models",
+  "link": "https://arxiv.org/abs/2612.32899",
+  "description": "arXiv:2612.32899v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) can generate clinically plausible content that is weakly supported by the image. Existing mitigation methods introduce textual or visual evidence through prompting, calibration, or visual interventions, but such evidence is often coarse, loosely coupled across modalities, and not isolated as a compact anchor for verifying candidate medical claims. We introduce \\textbf{Med-GraphCURE}, a training-free framework that constructs graph-guided \\textbf{C}ompact and \\textbf{U}nified \\textbf{R}egion \\textbf{E}vidence (CURE) for counterfactual calibration. Med-GraphCURE organizes MedSAM-derived region proposals into a semantic-spatial evidence graph, converts task contexts into Medical Semantic Units, and retrieves a compact Evidence Core for each unit. The selected core is projected into two complementary views: a concise graph prompt that exposes candidate evidence to the MLLMs, and three visual counterfactual branches that remove the core, retain only the core, or perturb its two-dimensional organization. During generation, a confidence-gated decoder activates counterfactual calibration only for high-risk medical tokens and adjusts their logits according to evidence necessity and structure sensitivity. Across four closed-ended benchmarks, Med-GraphCURE improves mean accuracy from 62.0\\% to 69.9\\%. On open-ended generation, it reduces CHAIR from 19.7\\% to 11.9\\%, while improving RadGraph from 5.0\\% to 10.2\\% and RaTEScore from 39.5\\% to 50.8\\%. Cross-backbone experiments further demonstrate consistent hallucination reduction across different MLLMs. These results establish compact and unified region evidence as an effective training-free interface for grounding and correcting visually unsupported medical generation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

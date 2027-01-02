@@ -1,0 +1,16 @@
+{
+  "id": "700ff693efb4103f",
+  "title": "Correctable Means Corruptible: How the Reasoning Chain Moves the Actions of Vision-Language-Action Policies",
+  "link": "https://arxiv.org/abs/2607.17786",
+  "description": "arXiv:2607.17786v2 Announce Type: replace-cross \nAbstract: Vision-language-action policies map camera images and natural-language instructions to a robot's motor actions. Some of these policies reason before they act, writing a reasoning chain in text and decoding their actions conditioned on it. That chain is offered as an interface that an operator can read to understand the robot's behavior and rewrite when the behavior is wrong. However, anyone who reaches that interface can also rewrite the chain. We therefore ask whether an edit to the chain can corrupt the robot's actions as well as correct them, and whether the effect comes from the change in the chain's meaning. We answer on DeepThinkVLA and CoTinyVLA, two such policies that write their reasoning chains at different times, in four simulated task suites of the LIBERO benchmark. On every suite of both policies, a chain corrupted by renaming its objects lowers task success, even with an intact instruction. Conversely, injecting the clean chain under a corrupted instruction recovers part of what that instruction cost. To find what in the renaming lowers success, we also reword the chain while keeping its meaning, and replace one object in the chain with another object in the scene. Rewording costs clearly less than half of what the renaming costs on both policies, so most of that cost comes from the change in the chain's meaning. Replacing one object cannot be told apart from the renaming on DeepThinkVLA and costs less than it on CoTinyVLA. On these two policies, then, correctable means corruptible: the channel used to correct the robot can also be used to corrupt it.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-17T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ]
+}

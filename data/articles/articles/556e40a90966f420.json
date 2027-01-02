@@ -1,0 +1,14 @@
+{
+  "id": "556e40a90966f420",
+  "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+  "link": "https://arxiv.org/abs/2612.24279",
+  "description": "arXiv:2612.24279v1 Announce Type: cross \nAbstract: Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise. A coding agent with tools judges such scenes well but writes slower, less human-like plans than the VLAs, so we average VLA samples within a mode and let the agent choose across modes: we pool 64 samples from each of five diverse VLA models, and where the mean is far from every sample, the agent investigates the scene via tool calls to pick one maneuver. This lifts test planning from 0.7845 (greedy) to 0.8292; with expanded VQA training (0.8373), our entry ranks 1st at 0.8312.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

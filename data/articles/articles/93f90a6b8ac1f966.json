@@ -1,0 +1,13 @@
+{
+  "id": "93f90a6b8ac1f966",
+  "title": "FPV-Hands: Lens-Aware, Temporally Smooth 3D Hand Tracking for Egocentric Video",
+  "link": "https://arxiv.org/abs/2612.32795",
+  "description": "arXiv:2612.32795v1 Announce Type: new \nAbstract: Robot policies are increasingly pretrained on egocentric human video, with action labels taken from a 3D hand pose estimator. Much of this video is recorded at real work, where the hands are often occluded, the camera moves with the wearer's head and there are no 3D labels. We present FPV-Hands, a video-based 3D hand pose estimator for head-mounted pinhole and fisheye cameras, and compare it with eight publicly released methods. On unannotated video from industrial workplaces it has the lowest wrist jitter of all nine methods, 80 against 129 m/s$^3$ for the next method, and on 590 one-minute clips of workplace video from seven sources it makes the fewest large wrist steps of the four methods we ran there, in every source. On nine annotated benchmarks, the acceleration error of FPV-Hands, which penalizes jitter, is the lowest or level with the lowest on all nine. Its root-aligned pose error (RA-MPJPE) is the lowest outright on two benchmarks, by 2.4 and 4.8 mm, and level with the lowest under a paired test on three more. Six of the eight other methods accept fisheye footage only after reprojecting it to a pinhole image, which loses the edge of the view. Robot-learning pipelines filter hand trajectories before training, so we also measure correct-label recall: the share of hands whose estimate passes a published curation filter and is accurate. Pooled over the five benchmarks used during development, FPV-Hands yields the most correct labels under each of the ten filters we reproduce (88.3% of annotated hands at a 20 mm error threshold under our primary filter, against 74.9% for the next method).",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

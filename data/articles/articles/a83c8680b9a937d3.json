@@ -1,0 +1,13 @@
+{
+  "id": "a83c8680b9a937d3",
+  "title": "SDFer: A Feed Forward Signed Distance Function Model",
+  "link": "https://arxiv.org/abs/2612.07916",
+  "description": "arXiv:2612.07916v1 Announce Type: new \nAbstract: Recovering accurate 3D geometry in real-time is essential for scene understanding in computer vision and robotics. A Signed Distance Function (SDF) represents a surface implicitly by mapping each point in space to its distance to the nearest surface. Existing methods to construct an SDF are either optimization-based, requiring minutes per surface to converge to an accurate representation, or single-image feed-forward models that generate point clouds, NeRFs, or meshes, which must be post-processed into an SDF. This paper presents SDFer, a feed-forward model which takes one RGB image of an object and returns a continuous Truncated SDF (TSDF) in less than a second. Rather than relying on a rendering loss, SDFer is supervised directly in 3D. It regresses the truncated ground-truth signed distance, regularized by an Eikonal term that keeps the field's gradient at unit norm near the surface and a normal term that aligns this gradient with the ground-truth surface normal. To ensure the model is fast, SDFer uses a single vision encoder and transformer to generate a latent triplane and an MLP to project a bilinear interpolation of the triplane into a TSDF value. Experiments illustrate that SDFer is more accurate than existing single-image feed-forward models, and both faster and more accurate than per-scene optimization methods given a single view.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

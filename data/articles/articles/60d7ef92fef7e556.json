@@ -1,0 +1,14 @@
+{
+  "id": "60d7ef92fef7e556",
+  "title": "Wetland mapping from sparse annotations with satellite image time series and temporal-aware segment anything model",
+  "link": "https://arxiv.org/abs/2601.11400",
+  "description": "arXiv:2601.11400v2 Announce Type: replace-cross \nAbstract: Accurate wetland mapping is critical for ecosystem monitoring and management, yet acquiring dense pixel-level annotations is prohibitively costly. In practice, only sparse point labels are typically available. Existing deep learning-based models face challenges in capturing accurate wetland extents under weak supervision, particularly given strong seasonal dynamics that make single-date imagery insufficient and cause omission and commission errors. Although the Segment Anything Model (SAM) provides promising generalization from point prompts, it is designed for static natural images, resulting in spatially fragmented masks in heterogeneous wetland environments, and cannot exploit satellite image time series. We propose WetSAM, a SAM-based framework that leverages satellite image time series to enhance wetland mapping from sparse point annotations. WetSAM adopts a dual-branch design: (1) The temporal branch extends SAM to learn temporal contexts from satellite image time series via hierarchical adapters and a dynamic temporal aggregation module, capturing temporal patterns and phenological changes; (2) The spatial branch reconstructs distinct boundaries via a temporal-constrained region-growing strategy, iteratively expanding sparse points into reliable dense pseudo-labels; (3) A bidirectional consistency regularization enforces minimizing the discrepancy between predictions from the two branches' segmentation heads. Across eight study regions of approximately 5,000 km2 each, WetSAM reaches an average F1-score of 85.57% on four wetland classes, illustrating the potential of satellite image time series for wetland mapping with sparse point annotations.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

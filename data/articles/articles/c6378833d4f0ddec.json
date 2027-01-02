@@ -1,0 +1,14 @@
+{
+  "id": "c6378833d4f0ddec",
+  "title": "PallasBench: Can Agents Beat Expert TPU Kernels?",
+  "link": "https://arxiv.org/abs/2612.31396",
+  "description": "arXiv:2612.31396v1 Announce Type: cross \nAbstract: JAXBENCH established a TPU-native benchmark for autonomous kernel optimization in which agents rewrite XLA-compiled JAX workloads as Pallas kernels. Its headline result was double-edged: conditioned on curated TPU documentation, agents beat XLA on 48 of 50 workloads, yet on the eight workloads with hand-tuned Pallas references they recovered only about 77% of the expert speedup and produced no correct kernel at all for paged and ragged attention. We present PALLASBENCH, which raises the bar from the compiler to the expert. The baseline of every PALLASBENCH task is a production Pallas kernel, and the task is to beat it. PALLASBENCH comprises 23 workloads with 84 input configurations. The eight hand-tuned kernels of JAXBENCH are promoted to baselines, and 15 new operators are drawn from the frontier of TPU inference: the DeepSeek-V4 long-context stack, ragged paged attention v3 and its batched variant, FP4$\\times$FP8 grouped matmul for expert-parallel MoE, SparseCore ragged gather, Gated DeltaNet prefill and decode kernels, a vocabulary-chunked fused linear-cross-entropy, and FP8 splash attention. The PALLASBENCH baselines span 42K lines of expert kernel code and exercise the SparseCore, sub-byte packed formats, stateful in-place caches, scalar-prefetched metadata, hand-rolled DMA pipelines, and multi-kernel dispatch. A candidate must be correct on every declared configuration, from single-token decode to 8K-token chunked prefill, before any speedup counts. We describe the construction, interface, characterization, and evaluation protocol of PALLASBENCH, catalogue the headroom that remains in each expert kernel, and release the suite and harness.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI"
+  ]
+}

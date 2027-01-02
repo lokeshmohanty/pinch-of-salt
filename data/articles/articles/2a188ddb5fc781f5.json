@@ -1,0 +1,14 @@
+{
+  "id": "2a188ddb5fc781f5",
+  "title": "LaBraM at Scale: Scaling Data and Models for EEG Pretraining",
+  "link": "https://arxiv.org/abs/2611.03165",
+  "description": "arXiv:2611.03165v2 Announce Type: replace-cross \nAbstract: Large-scale self-supervised pretraining has emerged as a central paradigm for EEG foundation models, yet how far a fixed architecture scales across orders of magnitude in data and parameters, and where its gains break down, remains poorly understood. Holding LaBraM's Transformer encoder and masked neural-token objective fixed, we train ten models (5.8M-1.97B parameters) across three progressively broader corpora (25,067-79,910 hours, over 500 datasets) and evaluate them on 23 tasks against 16 pretrained baselines and three supervised models. Scaling this fixed architecture delivers consistent gains: scaled LaBraM achieves the strongest overall performance in both full fine-tuning (58.02% last checkpoint with Molecule-H; 59.05% along Atom-L's trajectory) and linear probing (54.33% with Quark-G), with margins widening on overlap-free subsets (+3.15 pp FT-9, +3.56 pp LP-9). At the macro level, pretraining loss obeys a Chinchilla-form power law on same-tokenizer Atom endpoints ($R^2 = 0.994$) and closely predicts cross-model Full-FT gains ($R^2 = 0.914$, $\\rho = -0.975$). Diagnostic analyses, however, identify three structural factors governing how EEG scale translates into transfer: (i) corpus breadth outweighs raw duration and requires matched capacity ($H_* \\propto P^{0.292}$); (ii) in contrast to cross-model alignment, prolonged within-run optimization decouples from downstream transfer and specializes the final layer away from intermediate semantic features; and (iii) readout geometry determines whether frozen scale is accessible, as spatial averaging bottlenecks linear probing. To further investigate scaling, we introduce LLM size as an additional dimension and evaluate unified 23-task EEG-Qwen3 (0.6B-32B) decoding across pretraining data and EEG encoder scales, finding that scaling and preserving EEG representations matter more than enlarging the language backbone.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

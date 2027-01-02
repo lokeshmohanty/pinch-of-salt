@@ -1,0 +1,15 @@
+{
+  "id": "19f69ba11d4c2380",
+  "title": "RACER2: Proving AI Kernels Equivalent Across Hardware Vendors",
+  "link": "https://arxiv.org/abs/2612.32508",
+  "description": "arXiv:2612.32508v1 Announce Type: cross \nAbstract: AI kernels are increasingly written for diverse accelerators, such as AMD GPUs and AWS Trainium, and increasingly by AI agents. Both trends make kernel bugs more likely and harder to catch. The standard check, differential testing, compares a kernel's outputs with those of a reference kernel within a tolerance. Across hardware, this tolerance must absorb benign numeric differences; as a result, it hides small bugs, misses inputs that no one sampled, and cannot tell a bug from a rounding difference.\n  This paper presents Racer2, which replaces differential testing with symbolic equivalence checking across hardware. Racer2 builds on two insights: today's LLMs use a small set of operators, and kernels for very different chips agree at the level of mathematical expressions. Racer2 runs each kernel with a symbolic executor for its chip (PTX, AMDGPU LLVM IR, or Trainium's NISA MLIR), and all executors build one shared expression graph that is exact, canonical, and hash-consed. Data-dependent decisions are resolved concolically, and each output equality is decided by a split prover that divides the work between Z3 and SymPy. Racer2 has found 13 new bugs in AMD's official GPU kernel repositories and AWS's official Trainium NKI-library.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.SC",
+    "cs.AI",
+    "cs.PL"
+  ]
+}

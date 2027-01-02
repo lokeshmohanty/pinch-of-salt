@@ -1,0 +1,13 @@
+{
+  "id": "268fd6a302d1e3f7",
+  "title": "Locating the Root Apex and Root-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline",
+  "link": "https://arxiv.org/abs/2612.33550",
+  "description": "arXiv:2612.33550v1 Announce Type: new \nAbstract: The distance from the end of a root canal filling to the radiographic apex is the main radiographic criterion of endodontic technical quality, yet published deep-learning tools mostly output a quality class rather than the two endpoints. We treat this as multi-instance landmark localisation (root apex and filling end for every root in a periapical radiograph) and ask whether heatmap regression or a YOLO detector is the better representation, as a methods comparison without clinical validation. On 261 public radiographs of undocumented origin we compare a bottom-up heatmap network with nine pseudo-box YOLO configurations and a keypoint-pose model, using 5x5-fold cross-validation grouped by tooth, validation-selected operating points and bootstrap confidence intervals. The median apex-to-filling distance is 21.6 px, so only strict matching radii bear on measurement. At those radii a heatmap advantage over the best detector, YOLOv8n, is not established: F1 66.9% vs. 64.5% at 8 px (difference 2.4, 95% CI 0.5 to 4.3; p = 0.19 after adjustment for 18 tests) and 49.1% vs. 48.7% at 4 px. At the loose, pre-specified 20 px radius the heatmap network leads (81.4% vs. 76.9%; difference 4.5, CI 2.8 to 6.3), in all five repeats and when each source set is held out. Pose regression is clearly worse at strict radii; a learned pairing head and a larger encoder do not help. The filling end is located far more reliably than the apex (mean error 2.7 vs. 7.0 px), which cannot simply be inferred from it (F1 42-46%); root recovery falls from 75% of pairs below 10 px to 38% at 40 px or more. On 1233 external radiographs (RCT-PEARL), F1 at 20 px fell to 73.7% (heatmap) and 70.6% (YOLOv8n), and under-filling screening reached only 20-30% sensitivity. No clinical utility is established: the data lack documented provenance, pixel spacing, a second annotator and patient identifiers.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

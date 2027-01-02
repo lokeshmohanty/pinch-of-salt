@@ -1,0 +1,15 @@
+{
+  "id": "d3d47e5eeed54700",
+  "title": "Pixel-Space Flow Matching for Optical Inverse Problems: Dehazing and PSF-Guided Fluorescence Restoration",
+  "link": "https://arxiv.org/abs/2612.34029",
+  "description": "arXiv:2612.34029v1 Announce Type: cross \nAbstract: Restoring images directly in pixel space avoids frozen autoencoder bottlenecks and allows a known optical forward operator to be applied at each sampling step. We evaluate pixel-space flow-matching Transformers against frozen-VAE latent diffusion and deterministic baselines in atmospheric dehazing (direct restoration) and fluorescence microscopy (with per-step Fourier data consistency). Across four real-camera fog datasets, 4-step pixel-space flow matching improved 3-seed average PSNR by 0.36 dB over an identical deterministic network, while a classical dark-channel prior achieved the highest average PSNR. At 1600 x 1200 pixels, the tiled transformer ran 16.5 times faster than ResShift on the same GPU with matched precision and tile batching. In microscopy with simulated blur on experimental confocal images, a network trained on Gaussian blur incorporated a simulated circular-pupil diffraction operator at inference without retraining. Interleaving Fourier updates at each step increased Canny edge overlap (Edge-F1) and lowered out-of-band spectral power error relative to a single final projection, but degraded PSNR, SSIM, and LPIPS while Fourier ring correlation remained near zero beyond the cutoff (and broadband confocal shot noise confounded Edge-F1).",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV",
+    "physics.optics"
+  ]
+}

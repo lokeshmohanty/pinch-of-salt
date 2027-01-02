@@ -1,0 +1,14 @@
+{
+  "id": "123e0d3028d02756",
+  "title": "EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination",
+  "link": "https://arxiv.org/abs/2612.06921",
+  "description": "arXiv:2612.06921v1 Announce Type: new \nAbstract: Motion blur and low illumination degrade tracking and mapping. Neuromorphic event cameras encode brightness changes as asynchronous events. We present EventGS-SLAM, an event-guided RGB-D Gaussian SLAM system coupling luminance reconstruction, learned tracking, and multi-submap optimization. An adapted event--image reconstruction network estimates latent luminance as a shared structural observation. Gaussian mapping decouples luminance and chrominance supervision: reconstructed luminance supervises rendered luminance, RGB observations provide chrominance, and depth constrains geometry. For tracking, we adapt a foundation model-based tracking network through event-guided training on event-camera sequences containing motion-blurred image observations. Its learned cross-view predictions provide a camera-motion estimate, which is refined against the active Gaussian submap using pixel-level luminance, chrominance, and depth residuals. For global consistency, an incremental frame-level pose graph combines sequential odometry, multi-baseline constraints, and loop closures across submaps. Loop candidates are re-searched and re-validated after trajectory correction to recover additional long-range constraints. Corrected frame poses then guide internal Gaussian re-optimization within each submap, propagating trajectory corrections into local map structure rather than only rigid submap placement. Experiments on motion-blurred and low-light sequences demonstrate improved trajectory accuracy and dense reconstruction quality relative to the evaluated baselines.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "86a93ae07039abe2",
+  "title": "TAS-Prune: Improving the Chain-of-Thought Compressibility of Pruned Reasoning Models via Thought-Aware Structured Prune",
+  "link": "https://arxiv.org/abs/2610.34336",
+  "description": "arXiv:2610.34336v2 Announce Type: replace-cross \nAbstract: Large reasoning models are costly to serve due to both their large parameter counts and the long chains of thought (CoTs) they generate. Weight pruning reduces the computational cost per token but can inadvertently lengthen reasoning traces, even on problems solved correctly before and after pruning. These additional tokens can offset the efficiency gains from pruning. We attribute this limitation to the inability of conventional pruning criteria to distinguish channel contributions to concise and prolonged reasoning. We propose TAS-Prune, a structured weight pruning method for jointly reducing model size and CoT length without fine-tuning. TAS-Prune contrasts long and short correct solutions to the same problem and identifies MLP channels with distinct activation patterns across aligned stages of reasoning. It then uses gate gradients to estimate each channel's relative contribution to longer solutions. Within a fixed pruning budget, TAS-Prune preferentially removes channels favoring longer reasoning while protecting those with substantial contributions to correct reasoning and answer completion. This approach addresses both sources of inference cost through structured pruning alone.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ]
+}

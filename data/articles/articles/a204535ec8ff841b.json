@@ -1,0 +1,13 @@
+{
+  "id": "a204535ec8ff841b",
+  "title": "StreamDelta: Computing Only What Changes in Streaming Video LLMs",
+  "link": "https://arxiv.org/abs/2612.28013",
+  "description": "arXiv:2612.28013v1 Announce Type: new \nAbstract: Streaming video LLMs re-encode every frame and prefill every visual token, so an always-on camera costs the same whether or not anything in front of it changes. Yet most of each frame has been seen before: in surveillance streams a median of 6\\% of the frame changes from one second to the next. Token dropping and feature caching remove part of this work, but both still pay a fixed amount of computation for every frame. We present \\sys, a training-free system that makes the per-frame cost of a streaming video LLM proportional to visual change. A pixel-space detector finds the changed regions, an incremental vision encoder recomputes only these regions against cached keys and values, and the language model appends only the changed tokens at their full-frame multimodal positions. Because such appends are small and vary in size, we make padding inert in the Gated DeltaNet recurrence of hybrid LLMs, so that appends of any size replay from CUDA graphs and batch across streams. On surveillance video, \\sys raises the median per-video throughput of Qwen3.5-4B by 3.2\\x and lets one H100 serve 64 real-time streams instead of 26, with accuracy statistically unchanged on four of five benchmarks and within 1.5\\% on the fifth. It outperforms token dropping and feature caching re-implemented in the same executor: at equal accuracy, it runs about twice as fast.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

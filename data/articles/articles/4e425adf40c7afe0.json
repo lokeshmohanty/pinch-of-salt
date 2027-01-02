@@ -1,0 +1,13 @@
+{
+  "id": "4e425adf40c7afe0",
+  "title": "Non-Player Track Removal Using Group-Level Spatial and Motion Features for Multi-Object Tracking in Sports Videos",
+  "link": "https://arxiv.org/abs/2612.32863",
+  "description": "arXiv:2612.32863v1 Announce Type: new \nAbstract: Player tracking is important for analyzing individual movements and team behavior in sports. However, tracking-by-detection systems may also track referees, spectators, and other non-players. Fine-tuning a detector for one recording environment can reduce these false positives, but domain shift may degrade performance in others. Some track filters rely on manually delineated playing areas and hand-crafted rules, complicating deployment in new settings. We propose a learning-based post-processing method that exploits individual track behavior and collective motion patterns characteristic of team sports to identify and remove non-player tracks. The Track Observation Ratio measures how often a track appears, while the In-Area Observation Ratio measures the fraction of its observations within the player activity area. We infer this area from the tracks' spatial distribution without manual annotation. To distinguish players from others sharing this area, our Relative Motion Histogram (RM-Hist) captures each individual's movement direction and magnitude relative to the group. Using these features, an XGBoost classifier learns which tracks to retain, replacing hand-crafted exclusion rules. The method requires no modifications to existing detectors or trackers. We evaluated the method on TeamTrack and TrackID3x3 basketball videos under four recording conditions. Using the two ratios increased mean Higher Order Tracking Accuracy (HOTA) from 44.41 for unfiltered tracking to 54.87. This configuration improved HOTA in all four cross-condition transfers without retraining the classifier on target data, raising the mean from 45.73 to 55.64. In both TrackID3x3 transfer directions, adding RM-Hist increased mean HOTA and reduced its standard deviation across four source-side training and validation splits.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

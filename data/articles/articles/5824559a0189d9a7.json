@@ -1,0 +1,14 @@
+{
+  "id": "5824559a0189d9a7",
+  "title": "When to Synchronize, How Much to Repair: Cache Control for Autoregressive Video Diffusion",
+  "link": "https://arxiv.org/abs/2610.15922",
+  "description": "arXiv:2610.15922v2 Announce Type: replace \nAbstract: Autoregressive (AR) video generation makes long-horizon visual synthesis possible, but every generated chunk requires repeated forward passes through a large diffusion transformer. Training-free caching reduces this cost by reusing intermediate computation. However, existing cache controllers often couple two decisions: when the cache is synchronized exactly and how much approximate computation is spent in between. Our characterization motivates separating these two decisions. For reactive staleness signals, exact synchronization should be scheduled before measured drift accumulates, while measured drift should decide only how much repair to spend between synchronizations. Based on this separation, we introduce Frequency-Step Cache (FSC), a training-free controller that performs exact synchronization at full-computation anchors on a dense-to-sparse schedule and adaptive repair between them. A lightweight latent-space risk combining frequency-resolved drift with token age routes each non-anchor step from whole-step replay to selective token repair or full repair without changing the synchronization schedule. We show on SkyReels-V2 that whole-step reuse provides the main acceleration, while selective token computation is most effective as fidelity repair. In a controlled ablation, using one reactive signal for both synchronization and repair reduces fidelity at matched latency, with the separation advantage also observed on FramePack and Matrix-Game. Across multiple AR video backbones, FSC provides favorable speed-quality trade-offs. On SkyReels-V2, FSC-Speed reaches a 2.36x speedup, above MotionCache's 2.275x, while improving SSIM by 0.019 and PSNR by 0.5 dB. At MotionCache's speed, FSC-Quality improves SSIM by 0.031 and PSNR by 1.0 dB, while lowering LPIPS by 0.024. Without retuning, FSC-Quality transfers to the 14B SkyReels-V2 model at 2.12x speedup, versus 1.79x for MotionCache.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ]
+}

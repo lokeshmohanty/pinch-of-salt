@@ -1,0 +1,13 @@
+{
+  "id": "b5700c693f0b1a5b",
+  "title": "ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations",
+  "link": "https://arxiv.org/abs/2612.24039",
+  "description": "arXiv:2612.24039v1 Announce Type: new \nAbstract: We present ScatterFoam, a physically-based approach for reconstructing and relighting translucent objects from multi-view images under known point lights. Translucent appearance depends on light scattering inside the material, so an opaque reconstruction mistakes the scattered light for shape, while neural rendering methods learn the appearance without modeling light transport or recovering accurate geometry. ScatterFoam represents the object as a signed distance field on an adaptive centroidal Voronoi tessellation, whose cells both define the geometry and discretize light diffusion inside the object. While the surface forms, the scattered light is a diffusion of the irradiance along the surface cells, and the image loss is back-propagated through this diffusion to the SDF; on the recovered shape, the same cells become the finite-volume mesh of the volumetric diffusion equation, through which a physical material is fitted without any network. Geometry, material and illumination are explicitly separated, so the object is relit under unseen point lights and environment maps without retraining. Experiments show that ScatterFoam recovers surfaces several times more accurate than those fused from relightable Gaussian splatting and generalizes better to new lighting.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

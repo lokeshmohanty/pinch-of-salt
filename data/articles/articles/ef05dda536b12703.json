@@ -1,0 +1,16 @@
+{
+  "id": "ef05dda536b12703",
+  "title": "Multi-Band Variable-Lag Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific Delays",
+  "link": "https://arxiv.org/abs/2508.00658",
+  "description": "arXiv:2508.00658v2 Announce Type: replace \nAbstract: Granger causality states that a time series X causes a time series Y if the past of X improves the prediction of Y. The standard test assumes a fixed delay between the cause and the effect, and variable-lag Granger causality allows one time-varying delay for the whole signal. In many systems, the slow and the fast components of the cause act with different delays. Moreover, the standard test often reports causation in both directions for strongly related series, and the direction stays unknown. We propose Multi-Band Variable-Lag Granger Causality (MB-VLGC), a model selection framework over four prediction models of Y. The first model uses the past of Y only. The other three models add fixed lags of X, or X shifted by one time-varying delay, or each frequency band of X shifted by its own time-varying delay. The framework chooses the simplest adequate model on the first half of the record and tests this model on the second half. If the standard test reports both directions, then the framework decides with the two delay-based models only. The only user input is the maximum delay. We show that fixed lags recover only the fraction $\\sum_k \\pi_k^2$ of a signal whose delay takes the value $k$ with probability $\\pi_k$, and that one time-varying delay cannot fully recover a signal with band-specific delays. In simulations with long or time-varying delays, MB-VLGC gives the correct direction for 334 of 360 pairs with a known cause, and it makes a false claim on 3 of 60 unrelated pairs. No baseline is better on both counts. On rainfall and streamflow records of 90 river basins, MB-VLGC gives the correct direction in 55 basins and makes a false claim on 15 of 180 unrelated pairs. The only baseline with more correct basins (58) makes a false claim on all 180 unrelated pairs.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.LG",
+    "econ.EM",
+    "stat.ME"
+  ]
+}

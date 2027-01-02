@@ -1,0 +1,14 @@
+{
+  "id": "092b4315f108e250",
+  "title": "Ideogram 4.0 Technical Details: Open model at the forefront of design",
+  "link": "https://arxiv.org/abs/2612.32393",
+  "description": "arXiv:2612.32393v1 Announce Type: cross \nAbstract: We present Ideogram 4.0, our first open-weight foundation model: a 9.3B-parameter single-stream Diffusion Transformer (DiT) for text-to-image generation, trained from scratch. Text and image tokens share one self-attention sequence across 34 transformer layers. Two design choices distinguish it from peer open-weight releases. First, the text encoder is a vision-language model, Qwen3-VL-8B-Instruct, and the DiT consumes hidden states from 13 of its intermediate layers concatenated along the feature dimension. Second, the model is trained exclusively on structured JSON captions with per-element descriptions, a style block, and optional bounding boxes and color palettes, and the reference pipeline validates every prompt against the same schema at inference time. We also introduce an asymmetric classifier-free guidance scheme whose unconditional branch drops the text tokens entirely. Ideogram 4.0 reaches 0.69 mIoU on 7Bench layout control, 0.97 English OCR accuracy on X-Omni text rendering, 0.76 on SpatialGenEval and 0.89 on the PRISM-Bench alignment track, and ranks second of nine pipelines (first among open-weight models) in a blind designer-preference study. Weights (fp8 and nf4) and inference code are publicly available.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "53dff4e08c731fa5",
+  "title": "Reconstruct to Retain: Reinforced Visual Token Compression via Semantics-Preserving Rewards",
+  "link": "https://arxiv.org/abs/2612.03818",
+  "description": "arXiv:2612.03818v1 Announce Type: new \nAbstract: Long-video understanding incurs high inference costs due to visual token redundancy. Visual token compression mitigates these costs by retaining a representative subset of tokens, typically employing attention or similarity as heuristics for importance. Ideally, the retained subset should preserve the visual information contained in the discarded tokens; however, such heuristic scores often fail to align with this objective. Rather than relying on these ad-hoc criteria, a more direct approach is to evaluate information preservation via feature reconstruction, utilizing the reconstruction error as a learning signal to guide token selection. Building on this insight, we introduce Re2Re, which Reconstructs discarded visual features to learn how to Retain optimal visual tokens. We first train a masked feature reconstruction model to predict missing visual features from a visible token subset. Subsequently, we freeze this model to serve as a reward model to train a lightweight selector via reinforcement learning that assigns higher rewards to subsets with lower reconstruction error. At inference, the selector scores all visual tokens in a single forward pass and feeds the selected features directly to the language model. Experiments across diverse model families and video benchmarks show that Re2Re preserves accuracy, even outperforming uncompressed baselines in several settings, while achieving a $4.32\\times$ end-to-end speedup with a marginal compression overhead of 87ms. Furthermore, Re2Re generalizes effectively across model sizes within the same family, enabling plug-and-play selector transfer without retraining.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

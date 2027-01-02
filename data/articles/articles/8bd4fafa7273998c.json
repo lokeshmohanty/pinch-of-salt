@@ -1,0 +1,13 @@
+{
+  "id": "8bd4fafa7273998c",
+  "title": "NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation",
+  "link": "https://arxiv.org/abs/2612.24126",
+  "description": "arXiv:2612.24126v1 Announce Type: new \nAbstract: End-to-end driving planners are trained and evaluated on real-world logs recorded under safe, everyday driving, which rarely contain safety-critical scenarios such as a pedestrian stepping out from behind a parked vehicle or crossing outside a marked crosswalk. In NAVSIM v1, only 3.5% of training sequences contain a pedestrian crossing event, and a much smaller percentage happen outside of designated locations such as crosswalks---too few to provide a reliable training signal for high-risk contexts. We introduce NavHumans, a benchmark and data generator for pedestrian-ego conflicts in photorealistic closed-loop simulation. The benchmark contains 277 scenes, scored with a closed-loop protocol on general driving (PDMS) and pedestrian collision avoidance. The data generator procedurally inserts pedestrians into 3D Gaussian Splatting reconstructions of real driving scenes in a way that ensures a collision along the recorded trajectory while leaving sufficient response time to prevent it. This approach produces safety-critical training scenarios at scale for both RL and supervised fine-tuning. Training on generated scenes reduces pedestrian-collision rates from 28.9% to 7.2% for VADv2 and from 47.3% to 20.1% for DriveVLA-W0, while improving driving scores and maintaining performance on the original scenes without inserted pedestrians.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

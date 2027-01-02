@@ -1,0 +1,14 @@
+{
+  "id": "33065a6cfb399d8e",
+  "title": "Initializing Kolmogorov-Arnold Networks by Weight-Space Programming",
+  "link": "https://arxiv.org/abs/2612.23884",
+  "description": "arXiv:2612.23884v1 Announce Type: cross \nAbstract: Kolmogorov-Arnold Networks (KANs) learn a univariate function on every edge, and where their training ends depends strongly on where it starts. Rigas et al.\\ showed this dependence and improved training by choosing the scale of the initial weights, which they linked to a well-conditioned neural tangent kernel (NTK). A scale, however, carries no information about the target, so every random start must still find the univariate pieces the target is made of. We instead initialize KANs by weight-space programming (WSP): a large language model (LLM) sees 40 samples of the target and writes all KAN weights in one reply, without tools or gradients, and standard training starts from these weights. In exploratory experiments on 57 random compositions generated for this study, with 100 training points, WSP initialization makes KAN training more reliable. Under L-BFGS, 2\\% of written runs end above half the error of a constant predictor, against 10\\% from the \\texttt{pykan} default and 13--27\\% from our reimplementation of the schemes of Rigas et al., and a single written start ends at 1.09$\\times$ the error of the best of ten random restarts (95\\% CI [0.74, 1.61]), so neither is clearly better. Under Adam, the optimizer Rigas et al.\\ used, it beats that best of ten (0.36$\\times$). KANs are also easier to write than MLPs: in a pre-registered contrast at equal parameter count and equal structural information, written KANs have 0.71$\\times$ the error of written MLPs before training; after training, both with L-BFGS, WSP-initialized KANs have 0.11$\\times$ the error of WSP-initialized MLPs (exploratory).",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

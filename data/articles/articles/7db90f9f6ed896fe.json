@@ -1,0 +1,14 @@
+{
+  "id": "7db90f9f6ed896fe",
+  "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+  "link": "https://arxiv.org/abs/2612.17024",
+  "description": "arXiv:2612.17024v1 Announce Type: cross \nAbstract: Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.AI"
+  ]
+}

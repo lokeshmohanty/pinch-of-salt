@@ -1,0 +1,14 @@
+{
+  "id": "eb8dd4c0fff87f0e",
+  "title": "When does sequence alignment still matter? Exact coarse-to-fine alignment of repeated vehicle drives, from HOG to foundation-model descriptors",
+  "link": "https://arxiv.org/abs/2612.32570",
+  "description": "arXiv:2612.32570v1 Announce Type: new \nAbstract: Vehicles that repeat a route can localise a new drive by aligning it to a stored drive of that route. Foundation-model place-recognition descriptors now match single images across strong appearance change, raising the question of whether sequence alignment is still worth its cost. We revisit a minimum-cut formulation of this alignment, show that its energy is a chain, and minimise it exactly over the whole drive by dynamic programming at a coarse and a fine resolution. On a year of drives along one Toronto route (Boreas), we compare it with single-frame matching, SeqSLAM and a tuned exact path search under night, rain, snow and seasonal change, with four descriptors from HOG to MegaLoc. The weaker the descriptor, the more alignment matters. With HOG our alignment places 89% of frames within 25 m, against 80% for the path search and 42% for single frames, and 67% of night frames against 26%. Solving whole drives instead of overlapping windows adds 13 to 15 points at night with HOG and ResNet-101, because windows break the coarse alignment at their seams. MegaLoc matches 98% of single images, but only 87% and 93% on two night drives in falling snow on a second route, where both exact alignments reach at least 98%. In rain and seasonal change with weak descriptors, and with MixVPR in falling snow, the path search is as good or better. Aligning one drive takes 2-8 s on two CPU threads.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

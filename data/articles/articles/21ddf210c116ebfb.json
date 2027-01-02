@@ -1,0 +1,13 @@
+{
+  "id": "21ddf210c116ebfb",
+  "title": "Evolving Prompts with Visual Evidence for Abnormality Grounding in Rare Neurological Diseases",
+  "link": "https://arxiv.org/abs/2612.34736",
+  "description": "arXiv:2612.34736v1 Announce Type: new \nAbstract: Abnormality grounding localizes abnormal regions in medical images. However, training a grounding model requires paired images and expert annotations, which are scarce for rare neurological diseases. Prompting frozen large vision-language models offers a training-free alternative, but existing prompting strategies can underperform a plain task instruction, and text-based prompt optimizers never see where a prediction goes wrong. Our key insight is that a visual task needs visual feedback: a performance metric tells how well a prompt works, but only an image shows where it fails. We propose dual-momentum, a prompt evolution framework where linguistic momentum refines prompts from their performance history, and visual momentum shows the meta-optimizer its grounding failures. In rare and common disease settings, dual-momentum improves mAP@50 by up to 5.5 points (62% relative) with fewer optimizer calls, and its visual feedback shrinks the grounded region from 1.7-2.0x to 1.1x the lesion area. On unseen rare diseases, dual-momentum outperforms full fine-tuning without updating model weights. Moreover, frontier orchestrators (e.g., GPT-6-Astra) that call it as a tool reach 8.5% higher mAP@50 at half the inference cost.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

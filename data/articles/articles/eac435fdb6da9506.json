@@ -1,0 +1,13 @@
+{
+  "id": "eac435fdb6da9506",
+  "title": "KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models",
+  "link": "https://arxiv.org/abs/2612.34143",
+  "description": "arXiv:2612.34143v1 Announce Type: new \nAbstract: Video world models require precise, disentangled 3D control over both camera ego-motion and dynamic foreground objects. However, existing 3D-aware frameworks typically represent each object as a single monolithic proxy, leaving fine-grained articulated motion to the generative prior, while point-based and parametric alternatives either lack compact part-level handles or remain restricted to specific categories. We introduce KinePart, a video world model for part-level 4D control that jointly directs camera trajectories and articulated part dynamics from a reference image. At the core of our approach is the Kinematic Part State (KPS), a compact representation pairing a static background point cloud with oriented part ellipsoids governed by continuous-time SE(3) trajectories in a shared world frame. Given monocular videos, we discover category-agnostic, piecewise-rigid parts by partitioning 3D point tracks via motion-rigidity spectral clustering, and parameterize each part trajectory with a dual polynomial-Fourier basis to suppress tracking jitter and interpolate occlusions. Using canonical principal-axis color coding to resolve axial rotational ambiguities, we then project the KPS into pixel-aligned RGB, depth, and mask control maps, conditioning a frozen video diffusion backbone via a lightweight adapter. This explicit formulation naturally supports training-free part-level edits, including motion freezing, amplification, and temporal retiming. For scalable training and benchmarking, we build an automated monocular annotation pipeline and curate KineParts-106K, a dataset of 106.5K real-world video clips annotated with captions and 4D part trajectories. Extensive experiments show that KinePart achieves an FVD of 28.8 and reduces endpoint tracking error by 65.4% and 67.2% relative to 4Director and VerseCrafter, respectively, while preserving object identity and camera fidelity.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

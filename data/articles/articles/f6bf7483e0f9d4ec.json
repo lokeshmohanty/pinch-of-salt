@@ -1,0 +1,13 @@
+{
+  "id": "f6bf7483e0f9d4ec",
+  "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+  "link": "https://arxiv.org/abs/2612.14050",
+  "description": "arXiv:2612.14050v2 Announce Type: replace \nAbstract: Medical images often contain nested anatomical structures or multiple pathological targets within the same region, and geometric cues may not be sufficient to uniquely identify the intended segmentation target. Text can convey target identity without repeated spatial interaction, but enabling text guidance in a pretrained, geometry-prompted segmentation model remains challenging. We propose GroupMedSAM, a parameter-efficient framework that enables class-specific text-guided segmentation with LiteMedSAM. Keeping LiteMedSAM and BiomedCLIP text encoder frozen, we train only a 4.64M-parameter, dataset-specific adapter. Our approach first organizes image features into spatially informed visual memories through hierarchical competitive grouping, independently of the target text. A text-conditioned readout then retrieves target-relevant information from these memories and combines it with individual memory representations to generate cooperative soft prompts for the frozen mask decoder. This design connects independently encoded visual and textual features without requiring an additional large, jointly pretrained vision-language encoder. Across five medical datasets, GroupMedSAM achieves higher mean Dice than LiteMedSAM, SAM3, and dataset-adapted OpenWorldSAM, consistently outperforms standard cross-attention fusion, and achieves competitive performance with dataset-trained BiomedParse, while achieving substantially greater computational efficiency. Controlled target-pair confusion analyses and bounding-box perturbation experiments highlight the value of explicit textual target specification in spatially ambiguous medical regions. These findings demonstrate the effectiveness of lightweight adaptation for extending pretrained medical segmentation models to text-guided segmentation. The code will be made publicly available upon acceptance at https://github.com/AnghongDu/GroupMedSAM.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

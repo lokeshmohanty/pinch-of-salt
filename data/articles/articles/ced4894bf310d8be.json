@@ -1,0 +1,15 @@
+{
+  "id": "ced4894bf310d8be",
+  "title": "Replica Ensembles Across and Beyond the Grokking Transition",
+  "link": "https://arxiv.org/abs/2609.25634",
+  "description": "arXiv:2609.25634v2 Announce Type: replace-cross \nAbstract: Grokking is the delayed jump from memorization to generalization. We train a one-layer transformer on modular addition using independently seeded replicas, with the data split fixed within each ensemble, and ask which features of the jump are shared and which vary among replicas. Whether a replica groks within a fixed budget tracks the train fraction in the same way on three splits, and near the boundary it varies among seeds and between repeated runs of a seed. Changing the constant logit multiplier alters the result: among 16 seeds that grok twice at multiplier 1, only 8 to 11 grok within budget at 0.25, 0.5 and 0.7, whereas all grok at 2 and 4. Through the transition, replicas reach agreement on nearly all held-out predictions, but the similarity of their hidden activations, which starts narrowly distributed, becomes strongly dependent on the pair. The standard deviation of pairwise overlaps grows 11.7-fold across grokking (95% interval 8.8 to 16.3) in a test fixed before its 32 replicas were trained, while that of paired random-label controls remains unchanged; a second test on 64 further replicas yields a 10.9-fold increase. The mean overlap is 0.0088 for pairs sharing no strong Fourier frequency and 0.160 for those sharing one. For each replica, the spread of its overlaps covers a tenth of its change a median of 3,596 epochs before its held-out accuracy covers a tenth of its own; its order relative to the fall of the held-out loss is not determined. With single-precision loss, loss spikes and structural hops occur in 31 of 32 replicas long after grokking, whereas with double-precision loss they appear in 13 and 11 of 32.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cond-mat.dis-nn",
+    "cs.AI"
+  ]
+}

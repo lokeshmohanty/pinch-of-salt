@@ -1,0 +1,13 @@
+{
+  "id": "0c29a9d6fc4ea853",
+  "title": "SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation",
+  "link": "https://arxiv.org/abs/2612.03538",
+  "description": "arXiv:2612.03538v1 Announce Type: new \nAbstract: Scientific applications use Earth observation (EO) imagery to inventory facilities, monitor environments, and assess disasters. Costly expert pixel annotations make open-vocabulary segmentation (OVS) valuable for obtaining target masks from pretrained models through text queries. Existing remote sensing benchmarks expand dataset scale and category diversity, but lack systematic coverage and evaluation for scientific applications. We introduce SciOVS, a benchmark linking zero-shot evaluation, failure diagnosis and few-shot adaptation across six scientific application domains, 24 datasets, 30 tasks and 7,072 queries. Across 30 models, zero-shot mIoU peaks at only 33.97%, while high positive-query success can accompany substantial target-absent false positives. Broadly pretrained foundation models transfer better than narrow EO specialists. Query formulation tests reveal persistent region confusion, while response tracing identifies a key bottleneck in spatial mask formation: localized target signals often spread into background or fall below the decision threshold. To validate this diagnosis, we propose SciAdapt, which uses target-background criteria from five annotated examples per task to guide target selection before spatial aggregation. Across three compact models, it raises mean mIoU from 27.11% to 45.72% and lowers target-absent false-positive rate from 17.34% to 5.02%. With the same annotated examples, these models outperform a leading multimodal model in mIoU and process queries 2.4-3.3 times as fast. SciOVS establishes a common basis for assessing and improving OVS for scientific applications.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

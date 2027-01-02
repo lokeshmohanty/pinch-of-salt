@@ -1,0 +1,13 @@
+{
+  "id": "0ea850365ddfa70e",
+  "title": "Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction",
+  "link": "https://arxiv.org/abs/2612.16728",
+  "description": "arXiv:2612.16728v1 Announce Type: new \nAbstract: Joint Embedding Predictive Architectures (JEPAs) learn representations through latent-space prediction, but can favor easy-to-predict features while suppressing other task-relevant information. Prior approaches to mitigate feature suppression are typically modality-specific and either use supervised signals or rely on pixel-derived signals. In contrast, we present a unified self-supervised framework for images and videos that supplements representation learning with auxiliary classification objectives with supervisory targets derived from temporal proximity and the model's own alignment errors. For video, temporal discrimination (TD) classifies whether two frames from the same sequence are adjacent or distant, encouraging the encoder to retain features that change over time. For images, where temporal structure is unavailable, Corrective Attribute Recovery via Error (CARE) trains an auxiliary classifier to predict whether each token's alignment error is high or low; when weakly encoded features help predict this difficulty, the auxiliary task encourages their retention. On BridgeData V2, adding TD and CARE to LeWM reduces average linear- and MLP-probe NMSE for robot-state decoding by 4\\% and 18%, respectively, relative to MotionJEPA, including a 45% reduction in gripper-state NMSE with an MLP probe. On Colored MNIST and Shapes3D, CARE improves DINOv2's mean attribute-wise linear-probe accuracy by 3.16 and 9.16 percentage points, respectively.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

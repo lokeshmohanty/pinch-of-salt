@@ -1,0 +1,14 @@
+{
+  "id": "8d470b826de314b2",
+  "title": "Semantic Segmentation Through Aligned Generation",
+  "link": "https://arxiv.org/abs/2612.08380",
+  "description": "arXiv:2612.08380v2 Announce Type: replace-cross \nAbstract: Unified models promise to combine visual perception and synthesis within a single network, yet their understanding often lags behind specialized models. We investigate this gap through semantic segmentation and semantic image synthesis, two complementary mappings between images and semantic layouts. We identify two key limitations of existing flow-based approaches: generative representations lack the spatially resolved semantics needed for dense prediction, and autoencoders trained on natural images struggle to decode segmentation masks. To address these limitations, we introduce 2Symm2Flow, a bidirectional model built on a pretrained flow transformer. Image and mask tokens share spatial coordinates and are aligned with features from a frozen vision foundation model. A lightweight segmentation decoder, jointly optimized with the transformer, enables one-step segmentation while preserving multi-step image synthesis. On CelebAMask-HQ, 2Symm2Flow achieves state-of-the-art semantic image synthesis (FID 4.9) and competitive segmentation performance (80.5 mIoU), substantially outperforming previous models. When extended to a larger unified multimodal model, these core principles achieve state-of-the-art results, reaching an FID of 5.3 and 49.2 mIoU on COCO-Stuff. These results demonstrate that representation alignment can close the gap between visual understanding and generation without compromising synthesis quality.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

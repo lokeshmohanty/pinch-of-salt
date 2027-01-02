@@ -1,0 +1,14 @@
+{
+  "id": "ae049b510239a803",
+  "title": "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs",
+  "link": "https://arxiv.org/abs/2611.41181",
+  "description": "arXiv:2611.41181v2 Announce Type: replace-cross \nAbstract: A program that improves itself works in rounds: it proposes a batch of edited copies of itself as candidates, scores them and the program it currently runs, the parent, on a fixed set of tasks, and keeps at most one candidate. Each score costs one execution of a program on a task, so scoring every candidate on every task makes a round expensive, and deciding from a small sample risks keeping the wrong program. We present BranchCert, a certificate that decides a round from part of its score table. It returns ACCEPT for a named candidate that meets the required improvement over the parent, NONE BETTER when no candidate does, or UNDECIDED when the budget runs out first. BranchCert reads every candidate and the shared parent along one random order of the tasks, so each parent score is paid for once and the tasks read so far form a uniform random sample. Confidence sequences for sampling without replacement then let the round stop as soon as it is decided, and they bound the error of both verdicts at any stopping time. A second form also reuses the scores that earlier rounds already paid for. Before the round starts it predicts the score difference of every candidate on every task, and it tests only what the prediction misses. Any prediction fixed in advance keeps the guarantee, and an accurate one lowers the cost. On public evaluation tables, recorded rounds of a running self-improvement loop and live re-executions, BranchCert decides each round from part of its table with fewer wrong verdicts than the stated level allows, and its mean cost falls as the loop accumulates paid scores. On six recorded loops in which Qwen3.5-9B rewrites its own system prompt, the second form decides every round after reading 19.4% of the score table on average, with no wrong verdict, against 39.9% when every unread score is bounded only by its lowest and highest value.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

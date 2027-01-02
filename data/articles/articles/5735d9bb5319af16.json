@@ -1,0 +1,13 @@
+{
+  "id": "5735d9bb5319af16",
+  "title": "WorldZero: Mastering Camera Control from Its Own Dreams",
+  "link": "https://arxiv.org/abs/2612.31390",
+  "description": "arXiv:2612.31390v1 Announce Type: new \nAbstract: Accurate camera control is difficult in autoregressive video world models because small motion errors can accumulate across generated blocks. Supervised correction requires videos paired with reliable camera poses. We present WorldZero, which constructs supervision for post-training from the model's own rollouts. In each round, we estimate camera motion and depth, then reproject generated frames to target poses and supervise the regions supported by the warp. Our curriculum with two stages first uses corrected histories and absolute pose targets to reduce the initial rotation deficit. When an update fails to improve camera control, the next stage learns from recorded rollout histories and defines targets relative to the poses already reached. Color matching and a frequency-based detail constraint support visual quality during training. Across 60 held-out prompts, mean rotation error on the 44 prompts with rotation falls from $11.99^\\circ$ to $4.13^\\circ$, and return orientation error on the 52 prompts with a return leg falls from $12.73^\\circ$ to $4.78^\\circ$. WorldZero significantly outperforms the six evaluated baselines using the same backbone and records the lowest mean rotation and return orientation errors among evaluated models without 3D reconstruction at inference. It preserves imaging quality and keeps the base model's inference and runtime.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

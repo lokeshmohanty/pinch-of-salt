@@ -1,0 +1,14 @@
+{
+  "id": "a1d74cdaca3d0ef1",
+  "title": "The Nature of Optimization in Deep Learning",
+  "link": "https://arxiv.org/abs/2612.12284",
+  "description": "arXiv:2612.12284v3 Announce Type: replace-cross \nAbstract: Consider a setting that isolates optimization dynamics from generalization and data distribution shifts. Classical optimization theory treats training as a local convergence problem near a stationary minimum. In this work, we argue and demonstrate that a defining regime of deep learning optimization is instead stability-constrained traversal: preserving net progress along a hidden, persistent descent path buried inside violent transverse canyon oscillations under a strict step budget. We formalize this principle as Output-Space Descent Shaping, seeking parameter updates that maximize a relative descent floor ($Z_{\\mathrm{YH},\\phi}$) across all identifiable output directions. This formulation directly resolves the mechanism of Muon: under isotropic inputs at zero signal scale and identical step budgets, exact Muon emerges as the unique optimum, delivering a quantifiable descent speedup over normalized SGD even when the persistent downhill direction is unaligned with any singular axis and the singular basis rotates at every step. Lifting the isotropic-input assumption leads to a Sylvester equation whose unique solution defines a new optimizer family, YHO, unifying normalized SGD and exact Muon as its isotropic endpoints. Crucially, rather than inheriting the Newtonian paradigm of inverting local curvature, YHO uses the input feature second-moment matrix solely to measure how parameter-space budgets translate into output-space displacements.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

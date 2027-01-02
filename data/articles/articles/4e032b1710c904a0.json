@@ -1,0 +1,13 @@
+{
+  "id": "4e032b1710c904a0",
+  "title": "KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration",
+  "link": "https://arxiv.org/abs/2612.03702",
+  "description": "arXiv:2612.03702v1 Announce Type: new \nAbstract: Embodied vision-language tasks require scene question answering, visual reasoning, and spatial grounding. We present KnowinBrain-1.5, built on Qwen3-VL-8B-Instruct, along with its training and evaluation recipe. We first train a shared foundation on approximately 1.05 million examples of multisource embodied supervision and then train a reasoning expert on 10,000 multiple-choice examples spanning eight capability groups. We initialize the student from this expert and use the original backbone and a scene question-answering expert to supervise mixed embodied prompts and scene prompts, respectively. Distillation matches hidden representations on student-generated responses, with equal base weights for the two domains. KnowinBrain-1.5 ranks first by average score in both views of the official Embodied-Arena Question Answering leaderboard, with 60.89 in the capability view and 66.42 in the benchmark view. Our studies of data composition, parameter merging, and teacher distillation show that increasing replay does not always improve scores, merging methods change performance across tasks, and continued distillation can improve individual tasks while lowering the overall average. These results reveal trade-offs between specialization and capability retention across tasks. We provide the training recipe and task-level evaluations and plan to release the model weights.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

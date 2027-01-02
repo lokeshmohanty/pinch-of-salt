@@ -1,0 +1,14 @@
+{
+  "id": "092c9f8d1d66b05f",
+  "title": "A prevention-repair framework for individual chicken tracking using adaptive detection selection and dynamic identity reconnection",
+  "link": "https://arxiv.org/abs/2612.32840",
+  "description": "arXiv:2612.32840v1 Announce Type: cross \nAbstract: Missed and surplus detections can fragment trajectories and interrupt individual chicken monitoring. We developed a prevention-repair framework with two independently switchable modules. Adaptive detection selection (ADS) learns a count target from stable detector outputs and removes surplus candidates through distance-confidence assignments before native associations. Dynamic identity reconnection (DIR) retains persistent identities in an expiring pool and reconnects eligible fragments after association. Neither module requires a prescribed flock size, a fixed numerical identity range, appearance features, or detector retraining. Native association rules remain unchanged. We evaluated the modules separately and jointly using DeepSORT with horizontal-bounding-box (HBB; image-axis-aligned) and oriented-bounding-box (OBB; rotated with body orientation) detections, ByteTrack, and BoT-SORT. Six leave-one-video-out folds contained different groups of 15 unmarked chickens, with 61 annotated frames per 10-min video. ADS and DIR increased mean identity F1 score (IDF1) by 0.0737-0.1456 and 0.0597-0.2616, respectively. Combined use increased IDF1 by 0.1192-0.2815, improved multiple-object tracking accuracy by 0.0162-0.0557 and reduced mean identity switches by 14.50-48.67. IDF1 improved in all 24 paired tracker-video comparisons. One-sided Dunnett multiple comparisons with the best included all four combined-module pipelines in a nine-configuration simultaneous 95% best set. Processing speed effects depended on the tracker. These results support count-guided prevention and persistence-guided repair under the tested fixed-group conditions. Adaptation to population changes and downstream behavioral accuracy remain untested.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "6b22e9384fdbce96",
+  "title": "How Useful Are Vision Foundation Model Features for Out-of-the-Box Disease Progression Prediction?",
+  "link": "https://arxiv.org/abs/2503.16842",
+  "description": "arXiv:2503.16842v2 Announce Type: replace-cross \nAbstract: Medical vision foundation models have shown strong performance across a range of tasks, including medical image segmentation and registration. In this work, we investigate their potential for disease progression prediction, a clinically important and challenging problem. We evaluate intermediate feature representations from pretrained segmentation and registration models using a simple linear probe, without fine-tuning. We study two distinct clinical domains: knee osteoarthritis on the Osteoarthritis Initiative (OAI) dataset and Alzheimer's disease on the ADNI brain Magnetic Resonance Imaging (MRI) dataset. We hypothesize that segmentation models, trained to delineate anatomical structures, primarily capture structural information, whereas registration models, trained to align images, can inherently encode temporal change. Our results support this hypothesis across both domains. On the OAI dataset, registration features are robust to spatial misalignment and outperform segmentation features on unaligned inputs, while segmentation features require careful alignment to achieve competitive performance, with ROI cropping providing particularly large gains for pairwise progression detection. Notably, the foundation registration model (uniGradICON) achieves higher classification accuracy than its knee-specific counterpart (GradICON), especially without spatial alignment, suggesting that diverse pretraining produces more robust features than domain-specific training. For long-horizon future progression prediction, registration features benefit from additional longitudinal context in both domains, while SAM-Med3D provides the strongest segmentation features. These findings hold across two anatomical regions and disease domains, highlighting the practical value of foundation model features for clinical progression prediction.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV"
+  ]
+}

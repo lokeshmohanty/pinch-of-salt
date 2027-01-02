@@ -1,0 +1,13 @@
+{
+  "id": "a4601902f32b1e0a",
+  "title": "Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection",
+  "link": "https://arxiv.org/abs/2612.16943",
+  "description": "arXiv:2612.16943v1 Announce Type: new \nAbstract: Few-shot industrial inspection must rank an image for rejection and localize defects using only a few normal references. We compare nearest-template difference, official AnomalyDINO, and a resolution-routed variant on six VisA categories. All three methods share the same support filenames at 1, 2, 4, and 8 shots for three seeds. Our variant scores every image at 448 pixels, screens low-score candidates at 224 before updating the 448 memory bank, and replaces maps at 896 only for images flagged by the final 448 score. In the one-shot setting, mean image AUROC is 62.66 for template difference, 94.66 for official AnomalyDINO, and 95.35 for the variant. The variant raises pixel AUROC from 97.67 to 98.46. We compare the 448 scores before and after candidate admission and rescoring. At the fixed one-shot threshold, updates lower the false-positive rate from 48.07% to 26.46% and reduce recall from 94.22% to 90.17%. Five observed errors show which defects the 448 alarm misses and where normal items still trigger 896 maps. Code and experiment details are in our https://github.com/snowgoose1975/Few-Shot-Industrial-Visual-Anomaly-Detection.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

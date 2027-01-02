@@ -1,0 +1,13 @@
+{
+  "id": "3b78d449eb03e826",
+  "title": "Gentection: Generative Priors for Label-Free Multi-Sensor Detection",
+  "link": "https://arxiv.org/abs/2612.32242",
+  "description": "arXiv:2612.32242v1 Announce Type: new \nAbstract: Degraded images are a pain point for many practical detection scenarios. Typical approaches require training a detector or a restorer for each degradation, with dedicated losses, and large amounts of labeled data. The extensive knowledge of generative priors can be employed to circumvent training, but current literature using generative models strays away from the prior through training and hallucination-reducing restrictions. We present Gentection, a generative framework for improved detection under degradation with little training and no labels. A lightweight adapter trained on a small set of clean and synthetically degraded pairs suffices to restore various degradations, and naturally supports additional modalities through conditioning. Gentection further leverages the model's noise as a signal for confidence: we restore each image several times, and objects the restorations agree on are far more likely to be real. This raises accuracy and suppresses hallucination. Experiments across synthetic haze with an infrared or depth reference, super-resolution and real haze show that Gentection outperforms state-of-the-art restoration and fusion methods trained on the same data even when including labels. In the medical domain, Gentection is demonstrated to bridge the gap between non-invasive and accurate imaging in breast lesion detection. Our code and trained adapters are available at: https://gentection.github.io",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

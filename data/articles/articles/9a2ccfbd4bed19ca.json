@@ -1,0 +1,13 @@
+{
+  "id": "9a2ccfbd4bed19ca",
+  "title": "DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.23924",
+  "description": "arXiv:2612.23924v1 Announce Type: new \nAbstract: Speculative decoding reduces large language model (LLM) inference latency by drafting tokens that a target model verifies in parallel. In code editing, program repair, and multi-turn dialogue, outputs often copy long passages from the request's context, but a few newly generated tokens can break the prefix match that retrieval-based drafting needs. We introduce DraftBridge, a drafter-agnostic retrieval extension that attaches to an existing neural drafter (the host). DraftBridge uses prefixes of the host's draft as exact-match queries into the prompt and committed output, merges the retrieved continuations with the host's candidates into one shared-prefix tree under a common verification budget, and skips the host draft when a retrieved continuation is available and the host's measured drafting cost is high. One fixed rule serves every host. We attach DraftBridge to five hosts from four drafter families (independent draft model, EAGLE-3, SWIFT, DFlash, and CaDDTree) on two 8B targets. On CanItEdit and HumanEvalFix, it speeds up all 20 host-model-dataset settings by 1.05-3.83x over the unmodified host, reaching 8.73x over autoregressive decoding on Llama-3.1-8B. On the general-purpose Spec-Bench suite, DraftBridge accelerates seven of ten host-model settings by up to 1.15x (and up to 1.17x on multi-turn and input-grounded subtasks) while preserving baseline throughput on the remaining block-diffusion hosts. With EAGLE-3, DFlash, and CaDDTree, the augmented host is faster than all five retrieval methods we run standalone.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

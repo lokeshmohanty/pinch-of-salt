@@ -1,0 +1,14 @@
+{
+  "id": "03411efe11d0e873",
+  "title": "Settlement-Safe Serverless Compute: Verifying Exactly-Once Metering in Dyson, and Where It Still Over-Bills",
+  "link": "https://arxiv.org/abs/2612.29598",
+  "description": "arXiv:2612.29598v1 Announce Type: cross \nAbstract: Metered serverless compute promises to bill only what a job consumes, yet the mechanisms that make such a bill correct under crashed controllers, lost responses and eventually consistent provider APIs are rarely described, let alone verified. We analyse Dyson, a production service that runs bounded Python workloads as single Cloud Run Jobs on fixed CPU and NVIDIA L4 profiles and settles measured usage against an external credit ledger. Dyson reserves a credit ceiling before launch, binds one provider execution to the job by a private identity, and freezes an immutable settlement intent from provider timing before it moves money. We extract the protocol from the shipped code, formalise it in TLA+ and an executable model and exhaustively verify nine invariant families plus liveness over all 7,333 reachable states: a job is charged at most once and only for a provider-recorded execution in every configuration, and every job settles under five stated assumptions, each load-bearing one yielding a counterexample when removed. The analysis exposes two gaps that 600 unit tests had not caught. Measurements on the production channel, joined with the provider's execution and task records, put settlement at about 0.35 s of control-plane work per settlement and expose a third gap, in the metering itself: Dyson anchors on the time a task was scheduled, not started, so an account pays for 60-88 s of provisioning per job, a third to two thirds more than the one-minute minimum, and for cancellations that never ran. We derive design rules for metered job services on at-least-once cloud primitives.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI"
+  ]
+}

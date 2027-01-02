@@ -1,0 +1,13 @@
+{
+  "id": "1436510ea4e422ac",
+  "title": "ReFT: Recursive Reconstruction of Parametric Feature Trees from B-Rep Models",
+  "link": "https://arxiv.org/abs/2612.33158",
+  "description": "arXiv:2612.33158v1 Announce Type: new \nAbstract: Recovering construction history from Boundary Representation (B-Rep) models is essential for downstream tasks such as parametric editing and simulation. Existing approaches typically recover either Constructive Solid Geometry (CSG) decompositions over simple primitives, which provide Boolean structure but are not readily editable as parametric features, or sequence representations, which often require extensive supervision, lack interpretability, and express feature relations only in a linear form. We propose ReFT, a recursive framework that reconstructs executable parametric feature trees from B-Rep models. ReFT represents construction history as a recursively defined feature tree, where each node explains the current portion of the shape and propagates the remaining residual geometry to child subproblems whose additive or subtractive roles are determined by the tree topology. At each node, a B-Rep feature proposal network first groups boundary faces into candidate operations. For each proposed group, ReFT recovers an executable sketch-based operation by treating extrusion and revolution uniformly as planar profiles swept over a motion family; the sweep frame is inferred from analytic surface types in the face group, and the profile is reconstructed from trimmed boundary evidence by projecting out the sweep direction. Experiments show that ReFT achieves an IoU of 99.44% on a challenging benchmark and generalizes well across multiple additional datasets, significantly surpassing existing state-of-the-art learning-based and geometry-based methods. Beyond geometric fidelity, ReFT recovers plausible feature decompositions with explicit Boolean relationships, producing interpretable and executable CAD programs that support feature-level editing.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

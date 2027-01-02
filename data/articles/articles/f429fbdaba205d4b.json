@@ -1,0 +1,13 @@
+{
+  "id": "f429fbdaba205d4b",
+  "title": "ViGen: Learning to Navigate Generated Video Trajectories for Dynamic Image Editing",
+  "link": "https://arxiv.org/abs/2612.34284",
+  "description": "arXiv:2612.34284v1 Announce Type: new \nAbstract: Instruction-guided image editing remains difficult when an instruction describes a process and correctness depends on its completion stage, such as an action milestone, pose transition, camera motion, or staged semantic change. We call this setting dynamic editing and introduce DynEdit, a four-class protocol that evaluates completion-stage correctness rather than appearance similarity alone. We present ViGen, which treats editing as temporal navigation over frames synthesized by a frozen video generator. ViGen jointly learns an Instruction Generation Module (IGM) that converts the instruction into a video-adaptive prompt and a Frame Selection Module (FSM) that selects the target completion stage. Both policies are trained with a GRPO-style group-relative policy gradient using a multidimensional Vision-Language-Model (VLM) reward and bias-aware shuffle-and-remap procedure. Controlled experiments separate learning from reranking. On identical trajectories and candidate frames, ViGen's 8B FSM reaches 76.9% category-balanced stage-completion accuracy, compared with 65.6% for a single-call 235B VLM selector. With the backbone, candidate budget, and selector fixed, learned instruction mapping also outperforms fixed prompting. Blind human judgments are consistent with these gains, and frames selected by the same pipeline improve a downstream editor. Together, the results show that learned prompt mapping and completion-stage selection turn generated video trajectories into an effective representation for dynamic image editing and data construction.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

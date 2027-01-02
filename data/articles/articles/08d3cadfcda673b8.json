@@ -1,0 +1,13 @@
+{
+  "id": "08d3cadfcda673b8",
+  "title": "Benchmarking Video Reward Models Against Human Preference",
+  "link": "https://arxiv.org/abs/2612.24019",
+  "description": "arXiv:2612.24019v1 Announce Type: new \nAbstract: Reinforcement learning (RL) post-training for video generation relies heavily on automatic reward models, yet their ability to recover human preference rankings across modern generators and how they compare with frontier multimodal LLMs (MLLMs) remains poorly understood. We audit 15 open-source reward and quality models (7 video RL reward models, 5 image preference scorers, 2 MLLM quality models, and DOVER) alongside 3 frontier pairwise MLLM judges (GPT-6.3 Astra, Gemini 4 Neon, and vision-only Qwen4-Max) on 3,915 videos from 50 generators across 113 unique prompts against 6 Artificial Analysis (AA) human Elo leaderboards, using unified same-prompt Bradley--Terry maximum likelihood estimation (BT-MLE). Three findings emerge: (1)~Across the four primary generation tracks (Main-4), native video reward models (VideoScore-v1.1 and VisionReward-Video) outperform image scorers and perceptual quality judges. (2)~On a common 2,883-battle cross-generator schedule, reference-conditioned MLLM judges substantially exceed all open-source baselines: GPT-6.3 Astra reaches Main-4 $\\rho = +0.862$ ($+0.321$ over matched VideoScore-v1.1), with no statistically resolved model-level difference vs.\\ Gemini 4 Neon ($+0.842$; $\\Delta\\rho = +0.020$), while vision-only Qwen4-Max ($+0.722$) drops to $38\\%$--$58\\%$ agreement with Astra on audio-decisive battles vs.\\ $73\\%$--$80\\%$ otherwise. (3)~When quality gaps among generators narrow within the Top-15 frontier (Elo spread $44$--$56$ points), fine-grained ranking discrimination remains difficult and statistically uncertain for all evaluators, including frontier MLLMs.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

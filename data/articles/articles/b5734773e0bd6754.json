@@ -1,0 +1,14 @@
+{
+  "id": "b5734773e0bd6754",
+  "title": "Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models",
+  "link": "https://arxiv.org/abs/2612.18710",
+  "description": "arXiv:2612.18710v2 Announce Type: replace-cross \nAbstract: Deployment of streaming vision-language models (VLMs), especially on edge devices, is constrained by strict memory, power, and latency budgets. Processing videos at a fixed frame rate is computationally inefficient, particularly for videos with long static periods and brief task-relevant events. Prior work has shown that the optimal frame rate is highly task-dependent: denser sampling can capture fine-grained motion but may also introduce redundant visual context, reducing accuracy on static-content tasks. In this paper, we present a training framework that teaches streaming VLMs two coupled online controls: sensing, which selects the frame rate for the next second of video, and discourse, which decides whether to generate a response at any given frame. We implement these controls through dedicated sensing and discourse control tokens, allowing the model to adapt its visual sampling rate and determine when to answer. To train these controls, we convert temporally grounded video annotations into multi-turn streaming conversations with frame-level control labels. Fine-tuning Qwen3 and Qwen3.5 models on this data yields StreamODA (Observe, Decide, Attend). On OVO-Bench and StreamingBench, StreamODA matches the accuracy of a fixed-frame-rate streaming model while processing far fewer input tokens, and its learned sensing policy is substantially more accurate than a random policy that uses the high rate equally often.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

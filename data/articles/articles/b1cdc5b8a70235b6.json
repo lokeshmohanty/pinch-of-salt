@@ -1,0 +1,14 @@
+{
+  "id": "b1cdc5b8a70235b6",
+  "title": "RIVEL: Target-Rival Contrast for Open-Vocabulary Audio-Visual Event Localization",
+  "link": "https://arxiv.org/abs/2612.24100",
+  "description": "arXiv:2612.24100v1 Announce Type: new \nAbstract: Open-vocabulary audio-visual event localization (OV-AVEL) identifies jointly audible and visible events, including events from classes unseen during training. We present RIVEL, a target-rival localization method that compares segment-level evidence for a retrieved target with evidence from high-scoring non-target alternatives. A temporal decoder maps this comparison to a scalar target-rival contrast score $\\tau$, which adjusts the target and background logits. RIVEL achieves a benchmark average (Avg) of 64.1% on OV-AVEBench, improving on the fine-tuned ImageBind baseline reported in the original benchmark by 6.3 percentage points. Under a role-group intervention that swaps the target and rival evidence groups and their role features, the sign of $\\tau$ changes from positive to negative for $76.7 \\pm 4.4$% of all foreground segments, showing sensitivity to the assignment of target and rival roles. When retrieval is correct, the mean per-video foreground true-positive rates computed from the sign of $\\tau$ are statistically equivalent for seen and unseen classes within a $\\pm 2$ percentage-point margin. Our gap analysis shows that retrieval and target-conditioned localization both contribute to the seen-unseen gap. An oracle indicator of foreground presence, combined with validation-selected calibration, raises retrieval accuracy from 70.9% to an upper bound of 89.1%, identifying foreground-background detection as the main retrieval bottleneck. When transferred zero-shot from OV-AVEBench to AVE, RIVEL achieves $64.4 \\pm 0.5$% accuracy.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.MM"
+  ]
+}

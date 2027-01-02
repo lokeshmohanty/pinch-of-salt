@@ -1,0 +1,14 @@
+{
+  "id": "4ee247a89cdde156",
+  "title": "Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks",
+  "link": "https://arxiv.org/abs/2612.32792",
+  "description": "arXiv:2612.32792v1 Announce Type: new \nAbstract: Rendering code as an image and feeding it to a vision-language model (VLM) has recently emerged as an alternative to text compression, since some vision encoders can represent text far more cheaply than a tokenizer does. However, vision encoders differ fundamentally in tokenization strategy: fixed-length encoders allocate a uniform token budget regardless of image size, whereas variable-length encoders scale token counts proportionally with image area. We present a controlled study of image versus text input within the same VLMs, evaluating one fixed-length encoder (Gemma-4 26B-A4B) and one variable-length encoder (Qwen3.8-27B) across four code tasks (single-file completion, cross-file completion, module summarization, and repository-level question answering; 4,526 instances total). We find that: 1. Feasibility diverges sharply by encoder type: fixed-length encoder consumes only about one-quarter of the tokens for an image compared to text, extending the effective context to approximately 4x that of text input within the same context window; whereas an image read by a variable-length encoder consumes more tokens than its text counterpart and thus overflows earlier than text. 2. Effectiveness: On instances that can be fully fit in the window under both modalities, image input never outperforms text. Image is statistically indistinguishable from text for the variable-length encoder, and statistically significantly worse (by up to 8 points) for the fixed-length encoder. 3. Cost-effectiveness trade-off: these two results compound in opposite directions. Our results yield encoder-conditioned, actionable guidance: use text by default with a variable-length encoder, and reserve image input for a fixed-length encoder only when context does not fit within the window as text.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.SE"
+  ]
+}

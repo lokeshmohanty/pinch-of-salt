@@ -1,0 +1,13 @@
+{
+  "id": "aa544acfd4c75b49",
+  "title": "Hi-OPD: Hierarchy-Aware Open-Prompt Detection for Remote Sensing Images",
+  "link": "https://arxiv.org/abs/2609.25584",
+  "description": "arXiv:2609.25584v2 Announce Type: replace \nAbstract: In remote sensing open-prompt detection, aggregating multi-source datasets with inconsistent label granularity and missing annotations leads to cross-level detection failures: objects localized under atomic prompts such as car or van can be missed under their ancestor prompt vehicle, an inconsistency hidden by flat AP. To address this issue, we first construct RS153-HierOPD, a unified remote sensing benchmark of 175,644 training images and 3.48M boxes spanning 153 atomic categories with explicit hierarchy and alias relations. Built upon this benchmark, we propose Hi-OPD, a hierarchy-aware open-prompt detector that combines hierarchy-safe negative sampling with per-source risk exclusion, path multi-positive supervision, and one-way upward consistency to enable direct ancestor retrieval. Furthermore, we introduce ConvVPE, a lightweight visual prompt encoder that maps K-shot support boxes from detector-native features into the shared text-prompt space without an external visual encoder. For atomic detection, Hi-OPD achieves 79.7 and 72.3 AP50 on DIOR and DOTA-v2.0, outperforming OpenRSD at 76.7 and 71.8. Compared with flat training under the same architecture, our hierarchy-aware training raises DOTA-v2.0 parent AP50 from 7.2 to 71.5 and FAIR1M grandparent AP50 from 31.6 to 71.4, while improving DOTA-v2.0 atomic AP50 from 71.4 to 72.3. It further attains 99.7% and 99.9% conditional ancestor recall (CAR50) on direct-parent and grandparent benchmarks, and reaches 75.9 AP50 on held-out VEDAI, 6.2 points above OpenRSD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "e80aebae5771dec3",
+  "title": "A Concept-Based Interpretability Benchmark for Pathology Foundation Models",
+  "link": "https://arxiv.org/abs/2612.32435",
+  "description": "arXiv:2612.32435v1 Announce Type: cross \nAbstract: Pathology foundation models are usually compared by downstream accuracy, which can hide differences in what their representations encode and what downstream predictors use. Existing concept-based methods often use concepts or explanations that depend on the model being analysed, which makes direct cross-model comparison difficult. We introduce a model-independent framework that compares foundation models using the same predefined pathology concepts. We derive 23 morphology factors from structured pathology reporting standards and ground them in 9,672 caption-asserted factor-panel examples from 4,586 open-access articles. Using factor-specific probes on 21 frozen encoders, comparing vision-only and vision-language models, we measure factor accessibility, or how well each factor can be linearly recovered from a representation. Encoders differ in both overall accessibility and their factor-level profiles, and models with similar overall accessibility can differ substantially in which factors are most accessible. We then remove factor-associated information using the corresponding factor directions and measure factor sensitivity, or how much downstream performance changes after removal. Across nine melanoma and colorectal prediction settings, accessibility is only weakly related to sensitivity, and sensitivity patterns are consistent across retraining but differ across encoders and tasks. Finally, we build a factor concept bottleneck that predicts from the 23 factor scores alone, allowing each prediction to be inspected as a sum of named factor contributions. Our framework therefore provides a common concept space for comparing both what foundation models represent and what factor-associated information downstream predictors are sensitive to, turning concept-based interpretability into a tool for comparative foundation-model analysis.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.CV"
+  ]
+}

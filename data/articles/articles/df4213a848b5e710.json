@@ -1,0 +1,13 @@
+{
+  "id": "df4213a848b5e710",
+  "title": "Temporal Context for Robust Echocardiographic Key-Frame Segmentation",
+  "link": "https://arxiv.org/abs/2612.24249",
+  "description": "arXiv:2612.24249v1 Announce Type: new \nAbstract: Accurate left ventricular segmentation at end-diastole and end-systole is required for echocardiographic chamber quantification. Robustness to missing details at test time due to acquisition limitations is critical to clinical adoption of automatic segmentation of heart anatomy. In this work we investigate whether temporal context supports key-frame segmentation when target-frame visual information is weakened at inference. Using EchoNet-Dynamic dataset, we train target-only and temporal segmentation models on clean videos with three seeds. At test time, we apply centered 32x32 and 56x56 blackouts only to the annotated target frame while preserving neighboring frames. We compare temporal direction, context quantity, sampling stride, and temporal reasoning architectures. Target-only 2D U-Net and eight-context-frame bidirectional 2.5D U-Nets achieve similar Dice scores of 0.9155 and 0.9166, respectively on clean frames. However, under the high-occlusion condition, their Dice scores drop to 0.2606 and 0.8689 respectively. At a fixed eight-frame budget, bidirectional context exceeds past-only and future-only context by 0.1971 and 0.1015 Dice, respectively. Increasing bidirectional context to sixteen frames yields 0.8949 Dice, while dense adjacent sampling outperforms sparse longer-span sampling. The channel-stacked 2.5D U-Net also retains higher Dice under high occlusion than ConvLSTM U-Net with greater throughput. These controlled experiments characterize temporal context as a source of redundant evidence for recovering weakened echocardiographic key frames and present a comparison of the ability of temporal context models to support segmentation when target frames are occluded.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

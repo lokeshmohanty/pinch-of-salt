@@ -1,0 +1,15 @@
+{
+  "id": "bc939e77a419ab50",
+  "title": "LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems",
+  "link": "https://arxiv.org/abs/2612.31405",
+  "description": "arXiv:2612.31405v1 Announce Type: cross \nAbstract: Complex real-world computing systems are hard to optimize because their performance emerges from many interacting components and depends on the hardware and workloads they serve. We introduce LMSysDojo, a toolkit that reconstructs sealed, reproducible playgrounds from merged performance pull requests in vLLM and SGLang: agents optimize live GPU deployments, and each patch is scored against the human expert's fix on the same setup. On the held-out LMSysDojo-100 splits, a Claude Code agent using Opus 5 reaches 57-60% of the expert's gain. Since a patch's worth is known only after costly deployment and measurement, we propose gap analysis: an analyzer locates a bottleneck, proposes a mechanism, and predicts its gain before an implementer builds it. Parallel gap analysis samples many analyses but implements and measures only the best-predicted one; structured gap analysis makes each prediction an executable program over profiles, evidence, and assumptions; iterative gap analysis checks and refines predictions before selection. With ten parallel tracks, iterative gap analysis reaches 73-83% of the expert's gain, and with fifty it reaches 103.8% on the held-out post-cutoff split. The playgrounds also support analysis reinforcement learning (RL): training only the analyzer, with the implementer frozen because it barely affects the outcome, raises the share of rollouts that carry a learning signal from 0% for a whole-solver policy to 67%. For the remaining GPU contention and long, uneven rollouts, we build an elastic, asynchronous infrastructure with 4.7x the training throughput of a synchronous loop on the same nodes. The trained Qwen3.5-9B analyzer matches an untrained Qwen3.5-27B. Project website: https://lmsysdojo.github.io.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.DC",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cc7add713f9c1122",
+  "title": "ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection",
+  "link": "https://arxiv.org/abs/2612.32018",
+  "description": "arXiv:2612.32018v1 Announce Type: cross \nAbstract: Accurate remote sensing change detection requires coherent recognition of changed regions and precise localization of their boundaries. These objectives emphasize different spatial characteristics and may benefit from different temporal representations. This paper presents ORBIT-Mamba, a binary change detection framework that independently configures temporal representations for region recognition and boundary localization using a shared visual state-space encoder. We introduce Differential Region Boundary Modulation (D-RBM), which combines residual region modulation with edge-informed boundary modulation, and a Weighted Adaptive Receptive Field Feature Pyramid Network (WARF-FPN), which integrates input-adaptive receptive fields with weighted multiscale feature fusion. An auxiliary boundary stream supervises the shared encoder during training and is removed at inference. We characterize projection equivalences among temporal operators and systematically evaluate 49 region--boundary operator combinations on DSIFN-CD. The region operator accounts for 66.41% of the observed variation in test F1. Controlled experiments across three matched seeds demonstrate that propagating boundary gradients to the encoder improves mean changed-class F1 and boundary F1 by 1.39 and 2.08 percentage points, respectively, over detached supervision. ORBIT-Mamba achieves the highest image-averaged boundary F1 across four benchmarks among the evaluated methods. On WHU-CD, it achieves 85.14% object-level F1 and reduces mean absolute changed-area error per tile by 40.9% relative to the best competing result. These findings demonstrate the value of objective-specific temporal modeling and training-only structural supervision for geometrically accurate change detection.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV"
+  ]
+}

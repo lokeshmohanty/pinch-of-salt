@@ -1,0 +1,13 @@
+{
+  "id": "1587b014ab0f31b6",
+  "title": "Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity",
+  "link": "https://arxiv.org/abs/2612.16679",
+  "description": "arXiv:2612.16679v1 Announce Type: new \nAbstract: Federated learning lets hospitals train gastrointestinal (GI) endoscopy classifiers without pooling images, and such models are routinely reported as both accurate and well-calibrated. We show that this reassurance is conditional: the standard evaluation, on identically distributed (IID) clients, overstates how reliable these models remain once clients differ, as they do in any real multi-institutional setting. Using a combined Kvasir set of 4,000 images across eight classes, we benchmark ten models under a single Federated Averaging protocol and audit the strongest, a fine-tuned federated ConvNeXt-Tiny, not only for accuracy but for calibration and explanation faithfulness. Under balanced IID clients the framework is trustworthy on every axis: it reaches 94.17% accuracy and a 0.996 macro AUC at an expected calibration error (ECE) of 0.007; a controlled comparison shows federated-IID training is statistically indistinguishable from centralized training (McNemar, not significant); and Grad-CAM, LIME, and SHAP agree that predictions rest on clinically meaningful mucosal and lesion regions. Under a realistic non-IID partition, however, reliability degrades faster than headline accuracy implies: for the same backbone, accuracy falls to 84.0% while ECE rises roughly four-fold (0.014 to 0.063), so the model becomes not merely less accurate but overconfident -- precisely the failure that undermines its intended use as a triage-ready second reader. We argue that calibration and interpretability, measured under heterogeneity rather than assumed from IID splits, should be reporting standards for federated clinical imaging.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

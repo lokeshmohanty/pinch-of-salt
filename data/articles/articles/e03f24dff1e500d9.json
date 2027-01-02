@@ -1,0 +1,13 @@
+{
+  "id": "e03f24dff1e500d9",
+  "title": "Towards Compression-Aware Image Fusion",
+  "link": "https://arxiv.org/abs/2612.03326",
+  "description": "arXiv:2612.03326v1 Announce Type: new \nAbstract: Image fusion supports reliable imaging and perception under challenging acquisition conditions by integrating complementary observations. In applications such as remote monitoring and mobile vision, resource-constrained acquisition devices often transmit captured images to a remote computing platform for high-quality fusion. Limited communication capacity and latency requirements motivate compression before transmission. However, the resulting compression distortion may suppress useful details and introduce artifacts, compromising the complementary information available for fusion. In this paper, we formulate and address the compression-aware image fusion (CIF) problem for resource-constrained acquisition and transmission scenarios. First, we construct CIF benchmark across three tasks: infrared-visible (IVIF), multi-focus (MFF), and multi-exposure fusion (MEF). Built upon ten public datasets, CIF benchmark provides 94,960 coded image variants at five compression levels using the practical H.265/HEVC codec (x265), each accompanied by seven types of coding metadata. Second, we propose a coding-prior-driven CIF framework that enables coding metadata to serve as four complementary conditional priors: structure, compression, direction, and boundary. The first three priors condition on the prior-modulated transformer to learn compression-aware image representations, while all four priors guide spatial fusion weighting through prior-guided aggregation, enabling fusion with awareness of local content and coding-induced distortion. Extensive evaluations on IVIF, MFF, and MEF tasks demonstrate that the proposed CIF framework achieves remarkable performance across multiple compression levels. Our work serves as a landmark in advancing image fusion toward practical deployment. The benchmark and code will be released.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

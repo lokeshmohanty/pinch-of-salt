@@ -1,0 +1,13 @@
+{
+  "id": "0c129b416484f2dc",
+  "title": "Drift Rehearsal: Learning Error Compensation for Multi-Turn Image Editing",
+  "link": "https://arxiv.org/abs/2612.17123",
+  "description": "arXiv:2612.17123v1 Announce Type: new \nAbstract: In multi-turn image editing, repeatedly modifying generated outputs can degrade image appearance and erase earlier edits. Paired training starts each edit from a reference image, giving the editor little exposure to the deviations it encounters in its own outputs. We introduce Drift Rehearsal to train the editor on both perturbed reference inputs and its own editing histories. Error-Recycling Compensatory Editing (ERCE) perturbs the reference input with recycled prediction residuals and retains the original edit target to supervise both the requested change and compensation for the perturbation. The same perturbed image conditions the edit and, for some samples, supplies the noised latent state, exposing input deviations during denoising. In a second stage, we continue ERCE and add Student-Rollout DMD, distilling the distribution of fully sampled student outputs at each turn under guidance from a teacher conditioned on the source image and accumulated instructions. We introduce MTER-Bench, which tracks the requirements that remain in effect across 1,200 instructions in 100 twelve-turn editing chains. Drift Rehearsal achieves 55% twelve-turn cumulative success on MTER-Bench, improving on Qwen-Image-Edit by 43 percentage points, with additional gains on MSE-Benchmark and LME-Bench.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

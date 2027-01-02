@@ -1,0 +1,14 @@
+{
+  "id": "652cdb3fe1808289",
+  "title": "An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting",
+  "link": "https://arxiv.org/abs/2611.41213",
+  "description": "arXiv:2611.41213v2 Announce Type: replace \nAbstract: Accurate lithium-ion battery temperature forecasting is essential for proactive thermal management. However, variations in battery chemistry, operating conditions and load profiles challenge the generalisability of conventional data-driven models, particularly when limited measurement histories are available. This study proposes an adaptive physics-guided framework for battery surface temperature forecasting. A second-order equivalent circuit model incorporating hysteresis is combined with an extended Kalman filter to provide historical electrical context beyond the observation window. An inverted Transformer integrated with a gated recurrent unit captures inter-variable dependencies and temporal dynamics. Low-rank adaptation (LoRA) further enables parameter-efficient online adaptation to individual cells using only previously observed temperature measurements. The framework is evaluated on five datasets covering four battery chemistries (LCO, LFP, NCA and NMC), constant-current cycling and dynamic drive profiles, ambient temperatures ranging from 5 to 45 degrees Celsius, and forecasting horizons of 10, 100 and 300 s. The proposed framework achieves the lowest root mean squared error (RMSE) in 13 of 15 dataset-horizon combinations compared with seven learned baselines. Online adaptation reduces RMSE by 1.3% to 41.8% across all 15 combinations. Although cross-dataset weight transfer yields no significant improvement over training from scratch, the proposed configuration generalises across the evaluated datasets without further hyperparameter tuning.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.LG"
+  ]
+}

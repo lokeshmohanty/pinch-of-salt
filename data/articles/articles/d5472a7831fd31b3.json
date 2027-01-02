@@ -1,0 +1,13 @@
+{
+  "id": "d5472a7831fd31b3",
+  "title": "CoverSVR: Coverage-Aware Slice-to-Volume Reconstruction for Adaptive Fetal MRI Acquisition",
+  "link": "https://arxiv.org/abs/2612.33324",
+  "description": "arXiv:2612.33324v1 Announce Type: new \nAbstract: Fetal brain magnetic resonance imaging is used to evaluate suspected central nervous system abnormalities when prenatal ultrasound is inconclusive. Clinical protocols acquire rapid two-dimensional slices with high in-plane resolution and greater slice thickness to limit motion artifacts. Slice-to-volume reconstruction (SVR) combines motion-corrected slices into a high-resolution isotropic volume, but unobserved anatomy may require additional acquisition. Existing methods typically run after scanning and do not estimate coverage to guide follow-up acquisition. We present CoverSVR, a feed-forward multi-stack SVR framework for coverage-guided acquisition. CoverSVR estimates motion from partial or complete stacks, splats the acquired slices into a shared three-dimensional reference frame, and estimates the brain extent. Comparing the splatted slices with the estimated brain extent identifies uncovered regions and guides follow-up slice placement. In simulation, calibrated coverage estimates tracked ground truth with a correlation of 0.97. By targeting the predicted gaps, follow-up acquisition exceeded the coverage of a complete 64-slice orthogonal stack using 25% fewer follow-up slices. After a simulated interruption, CoverSVR achieved coverage similar to that of an uninterrupted stack, using 42% fewer additional slices than a full repeat. Compared with the strongest baseline in each setting, it reduced three-stack endpoint error from 3.66 to 2.77 mm and more than halved the error for partial acquisitions containing only 20% of a stack's foreground slices. With optimized motion inference taking 48 ms on a single H100 graphics processing unit, CoverSVR offers a path from fixed acquisition protocols toward coverage-guided slice prescription during scanning.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

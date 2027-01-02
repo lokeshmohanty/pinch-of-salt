@@ -1,0 +1,13 @@
+{
+  "id": "38a278f301512879",
+  "title": "SDForcer: Cell-Local Surface-Distance Forcing for O-Voxel Shape Autoencoding",
+  "link": "https://arxiv.org/abs/2612.12775",
+  "description": "arXiv:2612.12775v1 Announce Type: new \nAbstract: The reconstruction fidelity of a shape variational autoencoder bounds the geometry available to a downstream 3D generator. Mesh decoders are either field-based, extracting the surface from a scalar field, or field-free, like O-Voxel in TRELLIS.2, which predicts each active cell's mesh attributes directly as a strong practical baseline. Yet nothing in a field-free decoder locates the surface relative to the cell's corners, edges, and dual vertex. Without this local geometric context, direct attribute and rendering losses leave sub-voxel vertex placement under-constrained, especially on occluded interior surfaces, and lack local cues to reject false-positive borderline voxels. We present SDForcer, which introduces corner query features into the O-Voxel decoder via a shared coordinate-conditioned operator on each active cell feature to predict the dual vertex and quad-splitting weight. During training, a linear readout on this operator forms an auxiliary cell-local distance field constrained at the eight corners by unsigned distance magnitudes, which also enter the encoder. Edge-zero and dual-point objectives add targeted supervision at surface crossings and dual vertices. Because these query features remain on the inference path without contouring the field, SDForcer improves geometric reconstruction while keeping mesh extraction field-free for open, non-manifold, and thin shapes. On Toys4k-PBR at resolution 512, under the same training budget and 32-channel latent width as fine-tuned TRELLIS.2, SDForcer lowers all-surface mesh distance by 4.4\\% (lower on 96\\% of shapes) and matches or exceeds it on all six metrics with a calibrated decoding threshold. Gains hold on a harder Sketchfab test set and transfer without retraining from resolution 512 to 1024, lowering mesh distance on both sets by 4.9\\% and 2.1\\% over the fine-tuned baseline (8.4\\% and 14.4\\% over official TRELLIS.2).",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

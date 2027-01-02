@@ -1,0 +1,13 @@
+{
+  "id": "47fefefe5020f17a",
+  "title": "Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision",
+  "link": "https://arxiv.org/abs/2612.32322",
+  "description": "arXiv:2612.32322v1 Announce Type: new \nAbstract: Multi-layer depth estimation predicts the depth of every layer along a camera ray, such as a glass surface and the scene behind it. Existing single-image methods for transparent surfaces predict a fixed number of depth maps, so the number of layers is not modeled. They are also trained on synthetic data alone, so the layers behind a transparent surface receive no supervision from real images. To address these limitations, we propose Ordered Depth (OrDepth), a formulation with explicit layer existence that assigns the k-th output to the k-th nearest layer. OrDepth sorts the predicted depths, matches them to the ground-truth layers by rank, and adds an existence head that predicts whether each layer exists. Because every output is either a specific layer or absent, the number of layers is given by the existence head and no longer by a fixed number of depth maps. Since the second output is the second layer, OrDepth adds raw-depth supervision on real images, where an RGB-D sensor measures the surface behind a transparent object without extra annotation. To the best of our knowledge, OrDepth is the first multi-layer depth estimation method that uses raw sensor depth to supervise the layer behind a transparent surface. OrDepth achieves higher overall accuracy than published methods on the LayeredDepth test set. Specifically, the gains reach 8.1 points on the layers behind a transparent surface. Furthermore, OrDepth predicts the correct number of layers at 91.6% of synthetic validation pixels, compared with 2.4% for a method that predicts a fixed number of depth maps. Ablation studies show that raw-depth supervision reduces the second-layer error on unseen real objects by 20%.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

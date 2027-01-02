@@ -1,0 +1,16 @@
+{
+  "id": "ec633dd0725b20d9",
+  "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+  "link": "https://arxiv.org/abs/2612.28663",
+  "description": "arXiv:2612.28663v1 Announce Type: new \nAbstract: Small vision models running on the sub-100 mW microcontroller units (MCUs) of gram-scale robots generalize poorly, so their accuracy often drops under domain shift. On-device fine-tuning can mitigate domain shift, but requires a supervisory signal during the in-field mission. We propose on-device knowledge distillation, where a 23.77 M-param DINOv3 vision transformer (ViT) teacher, running at 1.07 Hz, generates pseudo-labels to fine-tune a 98 k-param convolutional neural network student, running at 140.6 Hz, both on the same ultra-low-power GWT GAP9 MCU. We quantize DINOv3 to INT8 with per-token scaling (97% cosine similarity to FP32) and extend GAP9's deployment tools for student training. On the real-world PencilNet gate detection dataset for drone racing, distillation improves the student by 11.64 percentage points on average (joint accuracy 46.21% to 57.85%), on par with ground-truth fine-tuning (58.14%), for an on-device cost of 29.8 min and 148.27 J.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO",
+    "cs.SY",
+    "eess.SY"
+  ]
+}

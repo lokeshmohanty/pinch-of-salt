@@ -1,0 +1,13 @@
+{
+  "id": "b5686134607c8069",
+  "title": "Gaussian-JEPA: Probabilistic Latent Prediction for Self-Supervised Learning on 3D Gaussian Splats",
+  "link": "https://arxiv.org/abs/2608.15651",
+  "description": "arXiv:2608.15651v2 Announce Type: replace \nAbstract: 3D Gaussian Splatting is becoming a standard format for 3D assets, yet it is unclear what a self-supervised encoder of object-level splats should learn. Unlike a point cloud, which samples a surface, a splat is the solution of an inverse-rendering problem, and one object admits many solutions. We show that this makes masked reconstruction, the prevailing pretext for splats, parameterization-dependent: its target changes with the parameterization even when the object does not. Predicting representations reduces this dependence but exposes a second difficulty: a hidden region is genuinely uncertain, and a regressor returns the average of the possibilities without saying how far the visible part determines it. We therefore propose Gaussian-JEPA, which predicts a distribution over the representation of each hidden region; its mean has the direct gradient of latent regression, and its variance tracks prediction error, measuring how predictable the region is. Its target is three to five times less sensitive to the parameterization than the reconstruction target, and its representation is more stable under resampling and approximately render-preserving splits. With the same encoder, data and epochs as masked reconstruction, it matches it after fine-tuning and surpasses it in frozen classification and category retrieval, doubling retrieval accuracy with 55% missing (42.8% vs. 19.8%), while a direct port of point-cloud latent prediction recovers only a fraction of these gains. Our results suggest that for 3D data that are estimates rather than measurements, a pretext should predict what the data depict, not how they are parameterized.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

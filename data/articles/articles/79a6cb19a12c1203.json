@@ -1,0 +1,13 @@
+{
+  "id": "79a6cb19a12c1203",
+  "title": "Towards a Universal Optical Foundation Model for Earth Observation",
+  "link": "https://arxiv.org/abs/2612.28858",
+  "description": "arXiv:2612.28858v1 Announce Type: new \nAbstract: Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous optical imagery typically requires channel dropping, input-layer reinitialization, or separate model variants. To address this interface-level bottleneck, we propose Any-Optical-Model (AOM), a unified foundation model designed for joint spectral--scale compatibility. \\rev{AOM introduces a spectrum-independent tokenizer that applies shared single-band patch projection with explicit band-identity encoding, enabling a single backbone to accept arbitrary band subsets without architectural modification. To support varying resolutions and compute budgets, AOM employs multi-scale adaptive patch embedding to adapt a bank of pretrained patch kernels to target patch sizes via pseudoinverse kernel resizing.} During pretraining, AOM couples channel-wise masked reconstruction with in-batch cross-scale semantic alignment to preserve band-sensitive local structure while stabilizing global semantics across token granularities. Extensive experiments across 13 multi-sensor segmentation and classification benchmarks under partial fine-tuning, linear probing, and full fine-tuning show that AOM ranks first on 11 tasks, including gains of +4.53 mIoU overall on Geo-Bench and +10.9 mIoU on cross-sensor SPARCS segmentation, while maintaining consistent robustness under missing bands and varying patch sizes.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

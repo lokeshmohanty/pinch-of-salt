@@ -1,0 +1,13 @@
+{
+  "id": "9089045d5cbd491c",
+  "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+  "link": "https://arxiv.org/abs/2612.16326",
+  "description": "arXiv:2612.16326v1 Announce Type: new \nAbstract: Vision-language model (VLM) inference can be accelerated through visual-token reduction, structured pruning, quantization, and runtime optimization. However, optimizations effective in isolation may violate quality constraints or fail to deliver end-to-end (E2E) speedups when combined. Architectural heterogeneity, dependencies, and costly evaluation complicate joint optimization. We introduce Agent4FastVLM, a skill-centric agentic framework for quality-constrained VLM compression and deployment. The agent inspects model interfaces, adapts and repairs optimization skills, and accumulates validated adaptations and execution evidence across architectures. Evidence-Guided Stagewise Search (ESS) screens candidates using quality, compatibility, and hardware evidence, reducing search costs through task-level early rejection and verified artifact reuse. When independently qualified optimizations violate quality constraints after composition, Composition-Aware Paired Recovery (CPR) jointly restores FFN capacity and visual tokens using composition-level quality feedback. Closed-Loop Deployment Refinement (CDR) then refines runtime and key-value (KV) cache settings through hardware measurements and full-suite quality validation. Ablations demonstrate improved search efficiency and quality recovery, while standalone and naive-composition comparisons expose the limits of isolated speedups. Across seven VLM families and three GPU architectures, Agent4FastVLM achieves up to $7.82\\times$ E2E speedup while satisfying a 95% mean quality-retention constraint across five benchmarks. The code will be released.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "760cdc89b4dbb52e",
+  "title": "Loud Alarms, Missed Bugs: How Expert Personas and Prompt Framing Skew LLM Vulnerability Detection",
+  "link": "https://arxiv.org/abs/2612.31867",
+  "description": "arXiv:2612.31867v1 Announce Type: cross \nAbstract: Large language model (LLM) code reviewers rely on prompts that specify how to review code and when to raise concerns. Yet evaluations rarely disclose these prompts. Verdict-level scoring also conflates how often a reviewer raises an alert (alert propensity) with whether it identifies the actual defect (defect identification). We measure defect identification using a method validated against blinded human raters. We evaluate LLM reviewers on 540 C/C++ functions using nine authored prompts that vary persona, review procedure, and disposition, and on a 200-function subset using eleven prompts collected from deployed tools and publications. We report three main findings. First, verdict-level scoring can reward alerts that miss the labeled defect. For example, the static analyzer cppcheck flags 69.9% of vulnerable functions but identifies the labeled defect in none. Second, prompts primarily affect alert propensity. Across the nine authored prompts, three 7-8B LLM reviewers flag 31.7-76.1% of vulnerable functions. Among those flagged, they identify the correct CWE family in only 19.3-22.8% of cases (exact CWE, pooled: 7.4%). Adding an expert persona yields no statistically detectable improvement. For one 7B model, the collected prompts shift the share of functions flagged by 43.5 percentage points (3.07x). Third, prompt choice affects review workload and cost. For the same model, changing the prompt alone shifts the alert rate from 3.3 to 10.2 per thousand lines of code. The lowest-cost prompt depends on the relative costs of missed defects and false alarms. Prompt effects persist in larger open-weight models and two commercial models, although their magnitude and mechanisms vary by model. Evaluations should therefore disclose and vary prompts, score defect identification separately, and state their cost assumptions.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CR"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "7bbaf4c1989e1945",
+  "title": "Evidence-Guided Local Route Cooperation for Source-Free Cross-Domain Few-Shot Segmentation",
+  "link": "https://arxiv.org/abs/2612.34228",
+  "description": "arXiv:2612.34228v1 Announce Type: new \nAbstract: In source-free cross-domain few-shot segmentation, the top-ranked representation on the support set can still make local errors on a query image. Other representations can correct them, but uniform averaging gives helpful and harmful changes equal weight. We propose Evidence-Guided Local Route Cooperation (ELRC). Each route pairs a representation with its adaptation and prediction procedure. The route with the highest support score is the anchor. The other routes are challengers. ELRC groups each challenger's changes into four actions according to whether it adds or removes foreground and whether it is more confident than the anchor. In 5-shot segmentation, ELRC uses cross-fitting to construct, select, and adapt routes on four support images, holding out each image in turn. It evaluates each action on the held-out image and applies the resulting weight to the same challenger and action type on the query image. In 1-shot segmentation, all weights default to one because no independent held-out image is available, so fusion reduces to uniform averaging. We evaluate ELRC on 8,400 episodes using DINOv3 ViT-L/16. Foreground intersection over union, averaged across classes within each domain and then across domains, reaches 71.90\\% in 1-shot and 79.06\\% in 5-shot. On the same episodes, ELRC outperforms our reproduction of Hierarchical Exemplar Representation Adaptation (HERA) by 3.65 and 1.83 percentage points, respectively, with gains in every domain under both settings. In 5-shot segmentation, action evaluation further improves the four-domain mean over uniform averaging of the same candidate predictions.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

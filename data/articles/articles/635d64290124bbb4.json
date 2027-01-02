@@ -1,0 +1,15 @@
+{
+  "id": "635d64290124bbb4",
+  "title": "On the Interaction of Tokens in a Dynamic Field",
+  "link": "https://arxiv.org/abs/2612.34778",
+  "description": "arXiv:2612.34778v1 Announce Type: cross \nAbstract: Standard autoregressive Transformers face two structural ceilings: an $O(N)$ KV-cache that bottlenecks long-context decoding and length extrapolation, and a fixed depth $L$ that caps multi-step reasoning without verbose Chain-of-Thought (CoT) tokens. Reinterpreting attention as a many-body dynamical system inspired by Particle-Particle / Particle-Mesh (P3M) simulation, we introduce Potato (PFD-Net v2.0), a strictly causal $O(1)$-memory architecture. Potato anchors static token identity in a constant background invariant $Z$ and splits causal forces into two parallel tracks: a long-range live-weight operator potential field $\\Phi_W$ updated online via a chunk-parallel Gated Delta-Rule, and a local sliding window $\\mathcal{F}_{\\mathrm{PP}}$, superposed into a shared damped SwiGLU core iterated for $T$ latent steps. Across thirteen experiments on a single 8 GB RTX 4060 GPU, Potato achieves unified gains: on 35M FineWeb-Edu ($N_{\\mathrm{train}}=512$), it beats 8-layer SWA-TF across 512-4096 and surpasses Llama-TF's $1\\times$ optimum at $2\\times$-$8\\times$ context, scaling to 1.08B tokens at 28.46 PPL ($N=2048$) where zeroing $\\Phi_W$ raises PPL by +101.2%; on Zoology MQAR, it reaches 97.5%-93.7% recall ($K=4$-$16$) vs. 37.0%-12.2% for GLA; on zero-CoT iGSM math (trained on depth $\\le 5$), autonomous Potato scales $T$ at test time to reach 57.0% (depth 7) and 41.7% (depth 9) where 6-layer baselines collapse; at $B=32, N=8192$, it decodes $2.9\\times$ faster with $30.5\\times$ less VRAM than KV-cache Transformers; and it generalizes to $A_5/S_5$ algebra, global reversals, and 2D mazes (89.5% at $17\\times 17$ vs. 2D-ViT 0.0%). Code and checkpoints: https://github.com/NACHN/Potato",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.SY",
+    "cs.AI",
+    "cs.SY"
+  ]
+}

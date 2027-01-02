@@ -1,0 +1,16 @@
+{
+  "id": "29ef9f55fb142e47",
+  "title": "ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety",
+  "link": "https://arxiv.org/abs/2605.14152",
+  "description": "arXiv:2605.14152v3 Announce Type: replace-cross \nAbstract: Safety evaluations for large language models (LLMs) increasingly target high-stakes National Security and Public Safety (NSPS) risks, yet multilingual safety is mostly assessed through translation-only benchmarks that preserve the underlying scenario, leaving how language and geopolitical context interact largely unexamined. We introduce ROK-FORTRESS, a bilingual, culturally adversarial NSPS benchmark that uses the English-Korean language pair and U.S.-Republic of Korea (ROK) geopolitical axis as a case study. A transcreation matrix separates the effects of language and geopolitical grounding: adversarial intents are evaluated under controlled combinations of (i) English versus Korean language and (ii) U.S. versus Korean entities, institutions, and operational details. Each adversarial prompt is paired with a dual-use benign counterpart to quantify over-refusal, and responses are scored by a calibrated three-judge LLM panel using expert-crafted, prompt-specific binary rubrics. Across 14 frontier and Korean-optimized models, we find a consistent suppression effect in Korean variants, with the language effect about 2.65x the contextual effect. In a subset of models, Korean grounding reduces this language-driven suppression. At least for English and Korean, models appear to treat language as a risk signal whose effect depends on geopolitical context, which translation-only evaluations cannot detect. A direct-request ablation that strips jailbreak wrappers separates two components of this suppression: a small but persistent reduction for closed-source models and a larger effect for open-source models that depends on the wrappers and reverses without them, suggesting that part of the Korean suppression reflects prompt specialization rather than intrinsic language-based safety alignment. The transcreation matrix is designed to generalize to other language-culture pairs.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.CY"
+  ]
+}

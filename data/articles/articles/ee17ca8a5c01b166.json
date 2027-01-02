@@ -1,0 +1,13 @@
+{
+  "id": "ee17ca8a5c01b166",
+  "title": "Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection",
+  "link": "https://arxiv.org/abs/2612.27992",
+  "description": "arXiv:2612.27992v1 Announce Type: new \nAbstract: Incremental Vision-Language Object Detection (IVLOD) requires adapting a pre-trained open-vocabulary detector to sequential downstream tasks without accessing historical data, while learning new objects, mitigating catastrophic forgetting, and preserving inherited zero-shot generalization. Existing IVLOD methods mainly rely on parameter-efficient adaptation or modular updates, but largely overlook the discrete query selection process in GroundingDINO, which determines which visual tokens are forwarded to the decoder and supervised during training. Before current-task adaptation, the pre-update query policy is expected to retain more previous-task information, while directly optimizing deterministic Top-$N_q$ queries on current-task data may shift the query distribution toward the new task and cause forgetting. Inspired by the local KL-proximal property of on-policy reinforcement learning, we propose \\textbf{A}dvantage-guided \\textbf{Q}uery \\textbf{P}olicy \\textbf{O}ptimization (\\textbf{AQPO}), a plug-in training strategy that reformulates query selection as an on-policy discrete optimization problem. AQPO samples multiple query subsets from the detector-induced query policy with sequential probability decay, evaluates each subset by Hungarian-matched detection quality, and updates the query policy using group-relative advantages. This process can be interpreted as a soft local KL-proximal reweighting from the pre-update policy to the post-update policy, encouraging the adapted query policy to stay close to the original one and thereby helping preserve previous-task information to reduce forgetting. Meanwhile, advantage-guided reweighting reinforces detection-beneficial query subsets, largely maintaining current-task adaptation. Extensive experiments on multiple GroundingDINO-based IVLOD baselines demonstrate that AQPO improves overall performance.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

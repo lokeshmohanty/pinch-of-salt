@@ -1,0 +1,13 @@
+{
+  "id": "a3b0b2568d1835f5",
+  "title": "Does Group Robustness Survive a New Classifier Head? An Empirical Audit of Frozen-Backbone Reuse",
+  "link": "https://arxiv.org/abs/2610.06846",
+  "description": "arXiv:2610.06846v2 Announce Type: replace \nAbstract: Methods that mitigate spurious correlations are compared by worst-group accuracy (WGA), measured with the classification head trained together with the backbone. Yet practitioners often keep a backbone and replace its head. We audit how much of the reported robustness, and of the method ranking, survives this replacement. We freeze each backbone and refit a linear head with a fixed split, solver and regularization grid under three downstream label conditions: naturally distributed, class-balanced and group-balanced head-fitting data, where the first two use no group labels at any step. Methods with nearly identical original WGA diverge sharply. Over six paired seeds on CelebA, GroupDRO falls from 85.7% to 45.5% WGA under a raw head, close to ERM, while GroupDRO with a class-conditional centroid-alignment penalty falls only from 88.1% to 61.2%; UrbanCars shows the same ordering over four and eight groups, also with heads fit on held-out images. The gap narrows under class-balanced heads and largely closes under group-balanced heads, so upstream changes to the representation matter most when the downstream user has no group labels. Attribute probes do not explain the difference, and a post-hoc class-conditional concept erasure gives an overlapping benefit. A classifier-coupled regularizer with the highest original WGA keeps no advantage under any new head once BatchNorm is frozen as in its official code. The benefit also has limits: for new target attributes it becomes a cost under group-balanced heads, and full fine-tuning erases it. We recommend reporting retrained-head WGA alongside original-head WGA under stated downstream label conditions.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

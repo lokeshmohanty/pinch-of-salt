@@ -1,0 +1,13 @@
+{
+  "id": "d39c7d2f451879bf",
+  "title": "ASTRA: Architectural inSights for post-ToRnado damAge recognition",
+  "link": "https://arxiv.org/abs/2602.14523",
+  "description": "arXiv:2602.14523v2 Announce Type: replace \nAbstract: Rapid and accurate building damage assessment after tornadoes is critical for emergency response and recovery, yet automated methods struggle with the visual complexity of tornado-induced wreckage, primarily due to severe domain shift and extreme class imbalance. We introduce ASTRA, a large-scale framework evaluating 79 open-source models (67 CNNs and 12 Transformer-based architectures) across 2,420 experiments on an expertly curated Quad-State Tornado Damage (QSTD) benchmark of 5,517 street-view images annotated under the IN-CORE engineering taxonomy. We find that achieving strong performance hinges on the interaction among architecture, optimization, and pre-training source, not on architecture alone. Attention-based models were acutely optimization-sensitive: although bottom-tier under the default configuration, they recovered by +25 to +38 Macro-F1-points once optimization was corrected, either by switching from Adam to SGD or, equivalently, lowering the learning rate. A controlled ablation attributes this swing primarily to the learning rate, with a smaller optimizer effect specific to Vision Transformers; CNNs showed no comparable reversal. We also find that scene-centric Places365 pre-training did not surpass object-centric ImageNet after optimization, despite its closer semantic proximity to building and streetscape scenes and its competitive zero-shot performance. In a strict zero-shot test on the held-out Tuscaloosa-Moore Tornado Damage dataset of 2,393 images, naive baselines failed to transfer, while QSTD-optimized models achieved substantially better performance. The champion model, ConvNeXt-Base, achieved a +34.6 Macro-F1-point gain over its baseline, despite temporal, sensor, and geographic shifts. Consequently, ASTRA provides practical optimization guidelines and a rigorously validated, open-source foundation for automated tornado-damage assessment.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

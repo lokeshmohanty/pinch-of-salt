@@ -1,0 +1,15 @@
+{
+  "id": "5c4f4957d664df25",
+  "title": "Rethinking Forward Processes for Score-Based Nonlinear Data Assimilation in High Dimensions",
+  "link": "https://arxiv.org/abs/2604.02889",
+  "description": "arXiv:2604.02889v3 Announce Type: replace-cross \nAbstract: Data assimilation is the process of estimating the state of a dynamical system over time by combining model predictions with measurements. This task becomes challenging when the system is nonlinear and high-dimensional. To address this, score-based Bayesian filters have recently emerged. However, their performance can degrade under spatially sparse or nonlinear measurements. Such degradation stems from heuristic approximations of the likelihood score, whose errors can accumulate over time. This limitation arises because the methods simply adopt a classical forward process that transforms a data distribution toward a Gaussian distribution, which is independent of the measurement equation. Here, we propose a forward process tailored for filtering that transforms states to the measurement space, enabling a theoretically grounded formulation of the likelihood score. Based on this, we develop the Measurement-Aware Score-Based Filter (MASF). We evaluate MASF on Lorenz96 and Kolmogorov flow under diverse linear and nonlinear measurement operators, with the latter benchmark reaching state dimensions on the order of $10^5$. MASF shows improved performance over existing ensemble-type Kalman filters and score-based filters. MASF also achieves up to a $20.7\\times$ online wall-clock speedup compared with baselines when using amortized pretraining. Our implementation is available at \\texttt{https://github.com/tcnllab-oss/masf}.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "stat.ML",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

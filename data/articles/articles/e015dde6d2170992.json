@@ -1,0 +1,14 @@
+{
+  "id": "e015dde6d2170992",
+  "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
+  "link": "https://arxiv.org/abs/2612.16246",
+  "description": "arXiv:2612.16246v1 Announce Type: new \nAbstract: Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated by image noise and the limited availability of annotated data. Recent convolutional, Transformer-based, diffusion, and foundation-model approaches have improved segmentation performance, but often rely on larger models or computationally demanding inference procedures. Besides, most models are specialized for specific structures (e.g., blood vessels) limiting their generalization. We present DGCA-UNet, a lightweight encoder-decoder generalist network for 2D curvilinear structure segmentation. The model combines compact residual blocks with a decoder-guided coupled attention (DGCA) module on the skip connections. DGCA leverages decoder information to estimate spatial saliency, reuses this saliency to compute channel statistics, and employs an identity-preserving gate that leaves the skip pathway unchanged at initialization. This architecture preserves multi-scale spatial information and filters relevant information, while introducing only a small parameter overhead. We evaluate DGCA-UNet on retinal blood vessel, nerve fiber, coronary artery, and microtubule images, including noisy or low-contrast fluorescence microscopy images with limited data. Across these heterogeneous datasets, DGCA-UNet achieves competitive or leading segmentation performance with only 0.245 million parameters, requiring substantially fewer parameters and less computation than larger models. Our results demonstrate that a compact attention mechanism, which is decoder-guided and couples spatial and channel attention, can effectively improve skip-feature selection across different structures and imaging conditions, providing an efficient alternative for resource-constrained biomedical image segmentation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "q-bio.QM"
+  ]
+}

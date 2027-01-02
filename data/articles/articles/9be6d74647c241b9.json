@@ -1,0 +1,13 @@
+{
+  "id": "9be6d74647c241b9",
+  "title": "Human-in-the-Loop Dual-Branch Adaptation for Point Cloud Semantic Segmentation Under Domain Shift and Class Mismatch",
+  "link": "https://arxiv.org/abs/2612.03265",
+  "description": "arXiv:2612.03265v1 Announce Type: new \nAbstract: Deploying point cloud semantic segmentation models in real-world environments requires handling concurrent domain shift and class mismatch. However, existing methods typically focus on either known-class generalization or intra-domain label space expansion. To address this limitation, we propose Human-in-the-loop Dual-Branch Adaptation (HDBA), a framework that enables pre-trained models to jointly segment base and novel classes under domain shift. Guided by sparse point-level annotations on the test point cloud, HDBA employs two independent branches to accommodate the different adaptation requirements of base and novel classes and reduce their mutual interference. The base-class branch combines pre-trained classifier weights with scene-specific prototypes to preserve learned class knowledge. The novel-class branch constructs novel-class prototypes from human annotations and multiple prototypes for an auxiliary non-novel class using base-branch predictions. Both branches are iteratively optimized using superpoint-based adaptation objectives that extend point-level supervision and regularize feature distributions. HDBA then fuses dual-branch predictions using the auxiliary non-novel class probability to alleviate prediction bias caused by prototype discrepancies. The fused predictions are returned for user evaluation and further annotation, enabling progressive refinement. Experiments on bidirectional adaptation between S3DIS and ScanNetv2 demonstrate the effectiveness of HDBA in adapting pre-trained models to real-world environments.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

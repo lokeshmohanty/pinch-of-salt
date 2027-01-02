@@ -1,0 +1,13 @@
+{
+  "id": "7b18dc830ccf88fb",
+  "title": "RetractBench: Measuring, Explaining, and Repairing Answer Retraction Failures in Streaming Video MLLMs",
+  "link": "https://arxiv.org/abs/2612.12398",
+  "description": "arXiv:2612.12398v1 Announce Type: new \nAbstract: Streaming video MLLMs can answer while a scene unfolds, but later frames can invalidate an answer that was correct when emitted. Existing benchmarks evaluate the current video state without testing whether a model withdraws its own standing answer. We introduce RetractBench, the first benchmark that evaluates whether a streaming video MLLM retracts its own prior answer while that answer remains readable as a standing commitment. It contains 8,005 items from 6,141 videos and 869.5 hours across nine sources. Overturn items require commitment, correction after invalidating evidence, and persistence, while stable controls penalize unwarranted revision. RetractF1 balances persistent retraction with stable hold. Before intervention, RetractF1 ranges from 0.176 to 0.578 across backbone configurations and streaming systems. Matched replays that vary only the readable answer history show that the retained answer suppresses revision, which reveals self-commitment anchoring. Targeted attention knockout traces this failure to a causal read path from the current decision to the retained answer. Deleting answer history increases initial correction but destabilizes it. We therefore propose CLAIM, a training-free framework that preserves claims as records while removing their evidential authority through provenance-aware attention quarantine, contrastive execution, and lifecycle control. CLAIM improves RetractF1 on all 12 backbone configurations by 0.122 to 0.304 and on all nine streaming systems by 0.135 to 0.215.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

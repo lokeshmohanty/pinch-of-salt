@@ -1,0 +1,15 @@
+{
+  "id": "5c90b04ad6b2fc2c",
+  "title": "Accurate 3D Affine Transformations via Fourier-Domain Operations",
+  "link": "https://arxiv.org/abs/2612.34025",
+  "description": "arXiv:2612.34025v1 Announce Type: cross \nAbstract: Affine transformations of three-dimensional volumes, comprising rotations, shears, scalings, and translations, typically require resampling, which introduces interpolation errors and cumulative blurring. We present a method for realizing such transformations with near-perfect accuracy, implemented entirely through Fourier-domain operations. By operating in the Fourier domain, our method inherently achieves ideal sinc interpolation. The key idea is to decompose a general affine transformation into four shears, one scaling, and one translation. Shears and translations are implemented using phase factors based on the Fourier shift theorem, interleaved with one-dimensional fast Fourier transforms, such that the entire transformation requires only one forward and one inverse three-dimensional Fourier transform. For the scaling operation, we propose two strategies. The first involves cropping or expanding the spectrum, achieving high accuracy when the initial array size is appropriately chosen to match the scaling factors. The second employs chirp-z transforms in place of inverse Fourier transforms, enabling arbitrary scaling factors at the expense of being about four times slower. In addition, we introduce an unwrapping method that corrects wrap-around effects after the transformation rather than preventing them through sufficient zero-padding. This makes the computational effort independent of the extent of the transformation and yields speedups of more than two orders of magnitude for strong shears.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV",
+    "cs.GR"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "8f73b3a17ecb5a50",
+  "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
+  "link": "https://arxiv.org/abs/2611.35609",
+  "description": "arXiv:2611.35609v2 Announce Type: replace \nAbstract: World action models (WAMs) typically condition actions on appearance-dominated RGB features, conflating what the action reads with what the world model predicts. We ask whether action needs appearance. Inspired by the what and where pathways of primate vision, we hypothesize that action requires only current and predicted semantics and geometry, with appearance serving as a learning signal. We present SeGo-WAM, which represents appearance, semantics and geometry as RGB, DINOv3 and metric-depth latents in a shared video diffusion transformer with a dense, modality-routed mixture of experts. A visibility mask restricts the action expert to semantic and geometric streams, so appearance prediction serves only for training and is omitted at deployment without changing actions. Initialized from a pretrained video generator, SeGo-WAM is trained in a single stage without embodied action pretraining. Ablations show that exposing appearance to the action or removing appearance prediction degrades randomized-scene success. SeGo-WAM achieves 91.04% Easy and 55.20% Hard success on RoboTwin clean-to-random transfer, outperforming methods with additional pretraining, and reaches 99.3% on LIBERO and 79.70% (trial-weighted) on LIBERO-Plus. These results suggest that action does not need appearance: semantics and geometry suffice.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

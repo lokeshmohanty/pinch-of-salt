@@ -1,0 +1,16 @@
+{
+  "id": "88613804efc6d7ea",
+  "title": "Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems",
+  "link": "https://arxiv.org/abs/2606.28639",
+  "description": "arXiv:2606.28639v5 Announce Type: replace-cross \nAbstract: Existing impossibility results for AI verification concern a fixed system. Self-modifying systems (agents that rewrite their own code, recursive self-improvement loops) raise a different question: whether a safety property that holds now can be certified in advance to keep holding after the system rewrites itself. We formalise one step of self-modification as a total computable transformation $\\Phi$ of code and preservation as the property \"safe now and safe after the step\". If $\\Phi$ depends only on behaviour, preservation is Rice's theorem one level up. If it reads the code, Rice's theorem need not apply: under uniform disruption, available for every non-trivial property, preservation is not a semantic property, yet it is at least as hard as the halting problem, by the same s-m-n reduction inside a class of behaviourally identical programs. One step is never harder than the property; persistence along the whole trajectory can be one level higher in the arithmetical hierarchy. Certification by a total algorithm is possible only for transformations of restricted expressivity; no tower of supervisors lowers the problem, and every total supervisor errs on a set of systems it cannot locate; every faithful scheme that certifies on finite behavioural evidence admits, for properties not settled by finitely many inputs, an evolution trace it certifies at every stage while the property is violated. Statically, on succinct finite environments with polynomially long plays, verifying a policy is coNP-complete and synthesising one is PSPACE-complete. What survives is exact: a monitor detects the first violation of a safety property in the strict sense, and, under a uniformly disruptive rewrite, no sound procedure certifies all systems that preserve it; comparison against a frozen, total reference leaves one moving part, whose discrepancies are detected and whose agreement is never certified.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LO",
+    "cs.AI",
+    "cs.CC",
+    "cs.CL"
+  ]
+}

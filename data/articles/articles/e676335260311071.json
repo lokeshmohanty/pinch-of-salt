@@ -1,0 +1,13 @@
+{
+  "id": "e676335260311071",
+  "title": "Weak Labels Suffice to Read Out Event Response Patterns from Frozen MLLM Neurons",
+  "link": "https://arxiv.org/abs/2611.39456",
+  "description": "arXiv:2611.39456v2 Announce Type: replace \nAbstract: Video event localization usually has only video-level labels, while events occupy a small fraction of each positive video. Existing methods either iterate on clip pseudo-labels, which accumulates errors, or rely on autoregressive MLLM generation, which is slow and often requires fine-tuning. We find that when events occur, the joint activations of frozen MLLM neurons exhibit low-dimensional event response patterns. After whitening with reference statistics, background dilution rescales but does not rotate the event directions, so video-level labels suffice to recover them. We propose NERVE (NEuron Readout of Video Events), which reads neuron activations in a single forward pass and obtains an event subspace in closed form by contrasting pool-level second-order statistics. A linear projection then yields event scores, with no pseudo-labels, tuning, or text generation. With a 2B backbone, NERVE matches or outperforms much larger MLLM-based methods on video anomaly detection, generalizes to four other event localization tasks and multiple MLLM families, and runs in real-time streaming mode. Scoring uses only the current clip, enabling causal inference without accessing future frames and keeping the per-clip readout cost independent of video length.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

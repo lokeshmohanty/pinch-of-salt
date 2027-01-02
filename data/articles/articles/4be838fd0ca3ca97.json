@@ -1,0 +1,15 @@
+{
+  "id": "4be838fd0ca3ca97",
+  "title": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
+  "link": "https://arxiv.org/abs/2609.07276",
+  "description": "arXiv:2609.07276v3 Announce Type: replace-cross \nAbstract: Dense retrieval for retrieval-augmented generation (RAG) faces a memory bottleneck from storing full-precision document vectors at scale. Standard quantizers such as product quantization (PQ) minimize reconstruction error, an imperfect proxy for ranking; under tight byte budgets, model-aware codes trained directly on the retriever's ranking signal use capacity far more effectively.\n  Making a single binary code's prefixes directly searchable across byte budgets lets deployments adjust efficiency-quality trade-offs without re-encoding the corpus. However, we prove under a Gaussian model that sign quantization breaks the rotation invariance that makes real-valued nesting free: prefixes favor variance-concentrated directions whereas full-width binary codes favor balanced coordinates, so no single basis is optimal for both. We introduce Matryoshka Hash Representations (MHR), a two-stage framework that decouples full-width hash learning from prefix organization. MHR first trains a full-width binary code, then freezes the encoder and fits a zero-initialized residual adaptor cascade under a full-width rank-distillation anchor to produce searchable prefixes without degrading full-width accuracy. Pairing binary document codes with continuous query logits aligns training with inference and maps asymmetric scoring onto a fixed four-bit analytic codebook, enabling codebook-free SIMD search on FAISS FastScan and single-code prefix cascading (up to 3.7x faster flat scans at matched quality). Trained on MS MARCO and evaluated zero-shot on seven BEIR datasets, a single MHR code achieves .502 NDCG@10 at 16 bytes and .556 at 32 bytes, versus .404 and .524 for the strongest compact baselines. These gains persist across seeds, all 13 public BEIR datasets, and off-the-shelf binary Matryoshka embeddings on stronger backbones, while strengthening full-precision reranking shortlists and LEANN graph pruning.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.IR",
+    "cs.AI",
+    "cs.LG"
+  ]
+}

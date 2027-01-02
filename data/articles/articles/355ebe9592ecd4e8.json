@@ -1,0 +1,13 @@
+{
+  "id": "355ebe9592ecd4e8",
+  "title": "Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data",
+  "link": "https://arxiv.org/abs/2612.06591",
+  "description": "arXiv:2612.06591v1 Announce Type: new \nAbstract: Feed-forward 3D reconstruction increasingly exploits depth and camera information, yet real-world sensor streams often contain missing observations, noisy measurements, and inconsistent geometric priors. We introduce Robust3R, a recurrent feed-forward model for reconstruction from unreliable multimodal sequences. Robust3R treats depth as both an alternative observation source when RGB is unavailable and auxiliary geometric guidance when RGB is present. An interleaved evidence-to-prior feedback mechanism conditions geometric-prior features on the evolving observation and persistent scene state before decoder injection. We introduce a robustness benchmark across 7Scenes, NeuralRGBD, TUM, ScanNet, and Bonn, systematically varying modality availability, prior reliability, and sequence length from 25 to 500 frames. Robust3R remains competitive with clean inputs while exhibiting only 6% Chamfer degradation under strong joint corruption of depth and camera priors on NeuralRGBD, compared with 326% and 815% for MapAnything and Pow3R, respectively. During sustained RGB dropout on ScanNet, Robust3R achieves up to 90% lower Chamfer distance than competing methods. Beyond synthetic corruptions, Robust3R effectively integrates estimated geometric priors, reducing the input depth estimation error by up to 67%. Its fixed-size recurrent state enables causal reconstruction of long sequences without per-scene optimization or global alignment during inference. Code, benchmark, and additional results are available at https://smileyenot983.github.io/robust3r/.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

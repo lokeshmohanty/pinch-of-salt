@@ -1,0 +1,13 @@
+{
+  "id": "b6d7002500a23e55",
+  "title": "WordPin: Putting Words Back on the Page for VLM-Based Document OCR",
+  "link": "https://arxiv.org/abs/2612.16237",
+  "description": "arXiv:2612.16237v1 Announce Type: new \nAbstract: VLM-based OCR systems transcribe documents into clean, layout-aware text, but the resulting transcript is unanchored, as word locations are discarded during generation. Many uses of a transcript, including verification, redaction, and evidence highlighting, require the position of every word on the page. We formulate the recovery of these positions as text-as-query grounding, in which each transcript word serves as a query that localizes its own box. The central difficulty of this formulation is repetition, as a document repeats many words and identical words share both their text and their glyphs, so their scores are nearly tied. We present WordPin, a single VLM-agnostic model that grounds a whole page in one forward pass and breaks these ties by exploiting each word's surrounding context at three widening scopes. Local context lets each query absorb its transcript neighbors, a page-adjacency walk (PAW) propagates placements between neighboring words along a learned reading-order map, and a training-free adjacency-guided assignment (AGA) settles each remaining duplicate by preferring one-to-one assignments in which consecutive words land on adjacent boxes. Across five document domains, WordPin attains 98.2% word accuracy, remains within half a point of that on repeated words, and grounds a page 320x faster than prompting the VLM directly.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

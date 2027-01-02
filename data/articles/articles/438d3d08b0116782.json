@@ -1,0 +1,14 @@
+{
+  "id": "438d3d08b0116782",
+  "title": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+  "link": "https://arxiv.org/abs/2610.20417",
+  "description": "arXiv:2610.20417v2 Announce Type: replace-cross \nAbstract: Analysts reviewing a vulnerability mentioned in a threat report need to know how it relates to the incident. We evaluated how well confidence scores from three large language models predict agreement with campaign records. The test set covered 93 campaigns linked to 73 distinct texts. A single attack-signature catalog accounted for 80-87% of the vulnerability false positives. Excluding it raised micro precision from 0.047-0.058 to 0.235-0.276. We ranked 3,140 candidates from DeepSeek-V4-Flash and GLM-5.3-Flash by extraction frequency. For actors, vulnerabilities and attack vectors, precision in the top 30% exceeded full-list precision by at least ten percentage points for both models. Excluding the catalog brought the gain for vulnerabilities below that threshold for both models. For each of 45 campaigns, we then inserted a sentence into the source text attributing an unrelated vulnerability to that campaign. DeepSeek and GLM listed the distractor in 43 and 45 cases, respectively. Among outputs that also listed the first reference vulnerability, GLM scored the reference higher in 26 of 32 cases. DeepSeek gave the two identifiers equal scores in 23 of 27. With an instruction to focus on the incident, DeepSeek still listed the distractor in 7 of 44 valid outputs and GLM in 11 of 45. The corresponding mean confidence scores were 96.4 and 79.1 out of 100. These results suggest using confidence to prioritize review and seeking independent evidence before accepting an attribution.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ]
+}

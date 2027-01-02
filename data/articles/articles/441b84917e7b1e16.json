@@ -1,0 +1,13 @@
+{
+  "id": "441b84917e7b1e16",
+  "title": "Cardio4D: a motion-aware 4D foundation model for cine cardiac MRI",
+  "link": "https://arxiv.org/abs/2612.31452",
+  "description": "arXiv:2612.31452v1 Announce Type: new \nAbstract: Cine cardiac MRI encodes cardiac function as motion, yet CMR foundation models either discard time or vary data, architecture and objective together, leaving the contribution of motion to pretrained representations unclear. We introduce Cardio4D, a 4D vision transformer that tokenises the short-axis stack into space-time tubelets (5 frames x 1 slice x 16 x 16 pixels), alternating spatial attention with 3D rotary position encoding in millimetres and temporal attention with cyclic cardiac-phase encoding in every block. Cardio4D is pretrained using DINO-iBOT self-distillation with KoLeo regularisation on 100,439 UK Biobank cine scans from 95,509 participants. Under a controlled design, we compare joint space-time attention (Cardio4D-S, 28.7M parameters; Cardio4D-B, 114.2M), late temporal fusion (Late-ViT-S), single frames (3D-ViT-S) and training from scratch. On three external datasets (MMCMR, eight centres, 1.5-5.0 T; M&amp;Ms-1, four vendors; ACDC), with paired bootstrap tests and Holm correction, Cardio4D-S improved classification over 3D-ViT-S on MMCMR (macro AUC 0.796 vs 0.757; difference 0.039, 95% CI 0.015-0.064, Holm P = 0.0036) and on M&amp;Ms-1 with 20-40% of labels (up to +0.125), including with matched optimisation steps. Pretraining the identical encoder without motion reduced MMCMR AUC by 0.031 (Holm P = 0.011), supporting a contribution from motion rather than temporal layers alone. On M&amp;Ms-1, motion-aware encoders reduced LVEF mean absolute error from 12.6 to 8.0 percentage points, improved agreement on guideline EF categories (linear-weighted kappa 0.64-0.72 vs 0.05), and reduced overestimation of reduced EF (40% or less) from 32.0 to 10.2 points; ACDC showed no difference. Motion-aware 4D pretraining is valuable where labels are scarce and ventricular function is abnormal. Code will be released, and pretrained encoder weights will follow after return to UK Biobank.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

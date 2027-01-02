@@ -1,0 +1,13 @@
+{
+  "id": "576ad422ffe98651",
+  "title": "Asking Earns Nothing: Scoring the Decision to Act in BFCL Multi-Turn",
+  "link": "https://arxiv.org/abs/2610.04429",
+  "description": "arXiv:2610.04429v2 Announce Type: replace \nAbstract: An agent that lacks the information it needs should ask before it acts, and BFCL's task definitions say so. Two of BFCL's four multi-turn categories require the model to request missing information. The official scorer skips that turn because the reference trajectory contains no call there. Asking earns no credit on that turn, a guess affects the verdict only through the state it leaves behind, and asking a second time can fail the item. BFCL creates each incomplete item by removing information from one turn of a complete item. This gives us a matched control. From stored trajectories, we check whether the model attempted a call that changes the environment on that turn, with no LLM judge. Decision accuracy averages the rates of acting on complete turns and holding back on incomplete ones. Always acting and never acting both score 50. On 223 certified pairs, gpt-5.4 leads seven models with 80.7% decision accuracy yet ranks sixth by official score on the same items. The official leader, Qwen3.6-27B, ranks fifth on decision accuracy. We prompt three models toward action or caution with one sentence. In five of six conditions, behavior on the incomplete turn shifts significantly in the prompted direction. In three, the two scores diverge. Prompting gpt-5.4 to act raises official scores by 13.5 to 23.5 points with no detectable change in decision accuracy. Prompting gemma-4-31B-it to be cautious improves decision accuracy by 4.5 points with no detectable rise in any official category. Prompting DeepSeek-V4.1-Flash-1017 to act lowers decision accuracy by 9.6 points with no detectable change in official scores. The official score can miss both improvements and declines in the decision to act. We release the pairs, a turn-level scorer that requires no API key, and 31 manually verified defective items.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

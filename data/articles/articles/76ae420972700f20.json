@@ -1,0 +1,13 @@
+{
+  "id": "76ae420972700f20",
+  "title": "Beyond Encoder Tokens: Learning Query Prefixes for Autoregressive Editing",
+  "link": "https://arxiv.org/abs/2612.09421",
+  "description": "arXiv:2612.09421v2 Announce Type: replace \nAbstract: Autoregressive (AR) models have shown strong scalability and promise for unified multimodal generation, yet extending them to image editing remains challenging. Existing methods typically prepend discrete VQ tokens or visual foundation model (VFM) features as conditioning prefixes. Both choices inherit the bidirectional dependency structure of an encoder, while the AR backbone decodes under a fixed causal order. Whether the prefix would also benefit from a causal dependency has rarely been tested directly. Through a controlled comparison under the same token budget, we find that causally ordered learnable queries outperform both an encoder prefix and bidirectional queries in fidelity and consistency. Building on this finding, we propose LePA, a Learnable query Prefix method for Autoregressive image editing. LePA uses learnable queries that read source-image and instruction features under a causal order among themselves, yielding a compact semantic prefix. It then refines the prefix by repeatedly passing it through shared Transformer blocks and aggregates the intermediate query states with adaptive exit weights. LePA can be applied to both next-token and next-set AR paradigms without modifying backbone architectures. Extensive experiments across controllable generation and instruction editing benchmarks show that LePA consistently improves conditional consistency over prior prefilling methods in both paradigms, demonstrating the benefit of our learned query prefixes for autoregressive decoding. All the code will be released.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

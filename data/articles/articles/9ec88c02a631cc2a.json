@@ -1,0 +1,14 @@
+{
+  "id": "9ec88c02a631cc2a",
+  "title": "LobeINR: An Implicit Neural Representation with Explicit Fibers from Sparse Diffusion MRI",
+  "link": "https://arxiv.org/abs/2612.34028",
+  "description": "arXiv:2612.34028v1 Announce Type: cross \nAbstract: Diffusion MRI maps white-matter fibers from signals along many gradient directions, but short scans may have as few as six directions per shell (b-value), too few to separate crossing fibers reliably. We ask how much of a dense scan's crossing-fiber structure a per-subject model can recover from six directions per shell, and what decides it. We propose LobeINR, an implicit neural representation with explicit fibers: one continuous fiber orientation distribution function (fODF) field per subject, fitted without training data, with learned shell weighting and a differentiable lobe layer inside the loss that splits each fODF into one lobe per fiber. We compare it with four baselines on 10 held-out Human Connectome Project subjects, at six fitted directions on three shells. Signals are scored on withheld directions, and fODFs, fixels and tractography through one refit by multi-shell, multi-tissue constrained spherical deconvolution (MSMT-CSD). The main measure is the frontier area of weak second-fiber recall against false fixels (spurious fiber populations), also on a reliable reference of reproducible crossings. LobeINR had a 28% higher frontier area than the closest neural field, INR-MSMT-CSD (10 of 10 subjects; p=0.006), 13% higher for weak 45-60 degree crossings on the reliable reference (p=0.006), and 10% higher than the same model with fixed shell weighting (p=0.006). In an ablation, the lobe layer reduced false fixels and the learned-weighting formulation recovered reliable weak 45-60 degree crossings (10 of 10 subjects). On 192 subjects of the LA5c clinical cohort (one b=1000 shell), LobeINR (fixed weighting) had fewer false fixels than two-tissue CSD and INR-MSMT-CSD in 191 and 192 subjects, at slightly lower matched weak recall than CSD. Explicit fibers reduce false fixels, the learned-weighting formulation recovers weak crossings, and a reliable reference is needed to judge them.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "eess.IV",
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "47cdb373998571e6",
+  "title": "A Peruvian Sentinel-1 Benchmark for Oil-Spill Segmentation: Assessing Model Transfer and Morphology-Guided Synthetic Augmentation",
+  "link": "https://arxiv.org/abs/2512.02290",
+  "description": "arXiv:2512.02290v2 Announce Type: replace-cross \nAbstract: The limited availability of annotated synthetic aperture radar (SAR) imagery remains a challenge for developing and evaluating oil-spill segmentation models in geographically different coastal regions. To address this gap, we introduce a five-class Peruvian Sentinel-1 benchmark comprising 2,013 annotated $512\\times512$ patches from 40 acquisition records collected between October 2014 and January 2025, distributed across 28 study sites along the Peruvian coast. Using this benchmark, we first examine Mediterranean-to-Peru model transfer, revealing substantial performance degradation across the evaluated domains and highlighting the importance of local adaptation. To further explore alternatives for addressing regional data scarcity, we introduce MORP-Synth, a two-stage augmentation framework that modifies oil and look-alike regions in semantic masks and generates corresponding SAR-like imagery through conditional image synthesis. Its modular design separates geometric perturbation from image generation, allowing us to investigate synthetic appearance selection and recursive morphological diversity under full and reduced-label training conditions. Among the evaluated strategies, semantic appearance selection increased validation oil intersection-over-union (IoU) by 10.18 percentage points compared with random selection from the same candidate population. Although these improvements did not translate into superior performance over the real-only baseline on the final test set, the experiments highlight the importance of candidate selection when incorporating synthetic imagery into segmentation training. Together, the Peruvian benchmark and MORP-Synth provide a foundation for investigating regional model adaptation, alternative morphological transformations, and conditional SAR generation approaches.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

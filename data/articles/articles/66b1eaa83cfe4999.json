@@ -1,0 +1,14 @@
+{
+  "id": "66b1eaa83cfe4999",
+  "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+  "link": "https://arxiv.org/abs/2612.15221",
+  "description": "arXiv:2612.15221v2 Announce Type: replace \nAbstract: Fine-tuning large language models (LLMs) with backpropagation incurs prohibitive memory cost, limiting its deployment on resource-constrained edge devices. Zeroth-order (ZO) optimization has emerged as a memory-efficient alternative, as it avoids storing activations and estimates gradients only through forward computation. However, existing ZO methods typically treat all perturbation directions uniformly, despite the fact that different directions can exhibit different optimization reliability under limited query budgets. In this paper, we propose DiZO, a direction reweighting method for ZO optimization. DiZO exploits the persample finite-difference matrix induced by multiple perturbation directions to estimate both sample difficulty and directional inconsistency. It first uses cross-direction variance to identify hard and easy examples. Then, it estimates descent signals from hard examples and directional noise from easy examples to compute a signal-to-noise-ratio (SNR) score for each perturbation direction. These scores are used to reweight randomized ZO gradient estimation, which emphasizes directions with low sample-induced inconsistency. Extensive experiments on RoBERTa, OPT and Llama3 models demonstrate that DiZO improves fine-tuning performance over strong ZO baselines while maintaining the memory efficiency of ZO optimization.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.LG"
+  ]
+}

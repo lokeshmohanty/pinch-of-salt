@@ -1,0 +1,13 @@
+{
+  "id": "02aa3321e58fb4fa",
+  "title": "CouCE: A Unified Causal Framework for Debiased Deep Metric Learning",
+  "link": "https://arxiv.org/abs/2606.30365",
+  "description": "arXiv:2606.30365v2 Announce Type: replace \nAbstract: Proxy-based deep metric learning (DML) efficiently learns embeddings for zero-shot retrieval, but can encode class-correlated scenes and label-preserving foreground variation under distribution shift. Existing remedies typically address the pathways separately through task-specific objectives or data-level augmentation, without jointly matching pathway-specific corrections to proxy-relative retrieval geometry. We model both pathways with a structural causal model (SCM) and propose Counterfactual Causal Embedding (CouCE), a unified causal framework for debiased DML. Designed for proxy-based objectives, CouCE comprises two complementary, pathway-specific training modules. Orthogonal Dictionary-Based Backdoor Adjustment (ODBA) uses a semantic-protection gate and a FIFO dictionary to retrieve recurrent background directions, then realizes backdoor adjustment through soft orthogonalization. Multi-Scale Randomized Causal Intervention (MSRCI) intervenes on multi-scale Fourier amplitude in feature space and preserves class-proxy rankings with cross-stop-gradient symmetric KL. Both modules are annotation-free and training-only. On CUB-200-2011, Cars-196, and Stanford Online Products, CouCE consistently improves strong proxy baselines and recent methods; with ResNet-50, it gains $+2.09\\%/+2.67\\%$ R@1 over Proxy-AN on CUB/Cars. Controlled background, foreground, and coupled cross-scene shifts, together with dictionary and representation diagnostics, show pathway-selective gains. Ablations, three-seed tests, and transfer across Proxy-AN, Proxy-NCA, and SoftTriple further support the design. CouCE adds 15.4\\% training time and 17.2\\% peak memory while leaving the inference architecture and retrieval computation unchanged.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

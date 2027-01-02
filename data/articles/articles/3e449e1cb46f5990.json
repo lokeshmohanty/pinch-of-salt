@@ -1,0 +1,14 @@
+{
+  "id": "3e449e1cb46f5990",
+  "title": "Empowering Vision-Language-Action Models to Respond to Visual Evidence",
+  "link": "https://arxiv.org/abs/2601.16667",
+  "description": "arXiv:2601.16667v4 Announce Type: replace-cross \nAbstract: Although VLAs have emerged as promising manipulation policies and foundational primitives in agentic systems, they may still act according to presumed task progress despite conflicting visual evidence, revealing a breakdown in the perception-action loop. We term this failure false completion. Existing approaches rely on external VLMs or agents for recovery, leaving the underlying policy's limited responsiveness to visual evidence unresolved while incurring substantial deployment costs. In this work, we investigate the internal limitations driving false completion and advance VLAs toward efficient, visually grounded action revision. First, we introduce the False-Completion Benchmark Suite with three controlled settings: Object Drop, Distractor Swap, and Relayout. Our data-to-model diagnostics suggest a state-dominant bias in progress estimation, where imitation-based policies may favor execution-state cues over conflicting visual evidence. Second, we propose ReViP, a closed-loop visual-progress rebalancing framework that internalizes visual stage verification into action generation. Specifically, Visual-Progress Grounding verifies task-stage conditions against visual evidence and integrates the resulting cues into policy representations via lightweight feature modulation. Stage-Aware Attention Rebalancing combines these cues with execution context to adaptively rebalance action-generating attention through group-wise dual calibration. We further develop ReViP-Flash, which distills the external observer into an in-policy module for end-to-end, VLM-free inference with comparable performance. Extensive simulation and real-world experiments demonstrate that ReViP consistently mitigates false completion and achieves state-of-the-art task success, outperforming strong VLA and VLA+VLM baselines while remaining plug-and-play across heterogeneous backbones with under 0.4% trainable parameters.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

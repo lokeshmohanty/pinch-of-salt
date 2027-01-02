@@ -1,0 +1,15 @@
+{
+  "id": "1b18227574a55b2b",
+  "title": "One Domain, Many Tongues: Composing Domain and Language LoRAs for Cross-Lingual Remote-Sensing MLLMs without Paired Data",
+  "link": "https://arxiv.org/abs/2609.26097",
+  "description": "arXiv:2609.26097v2 Announce Type: replace-cross \nAbstract: Remote-sensing (RS) multimodal large language models (MLLMs) are predominantly trained and evaluated in English, while text-only instruction data covers over 100 languages. We propose MODL (Mutually Orthogonal Domain-Language composition) for cross-lingual RS transfer using English RS image-text data and target-language text instructions. A domain LoRA and a language LoRA are co-trained with a symmetric regularizer that penalizes overlap between their factors at shared layers. Separating task accuracy from language fidelity shows that matched joint training often names the correct RS class but answers in English. We test five target languages. Across three seeds, MODL raises Spanish/Vietnamese correct-and-in-language accuracy from 6.26/0.52% to 59.51/59.09% on LLaVA-1.5-7B. Matched three-seed Qwen2.5-VL-7B comparisons support these gains; both backbones also show improved multilingual text retention. Effective-update measurements show reduced overlap; constraining only the LoRA B factors achieves comparable mean Spanish/Vietnamese accuracy to full MODL on LLaVA. These findings support transfer to these languages through existing multilingual competence, without target-language RS image-text training pairs. Deployment adds the two updates to the backbone, with no routing or additional model calls.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.CV",
+    "cs.LG"
+  ]
+}

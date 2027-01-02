@@ -1,0 +1,14 @@
+{
+  "id": "40b4efd483a859e6",
+  "title": "Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding",
+  "link": "https://arxiv.org/abs/2611.30320",
+  "description": "arXiv:2611.30320v2 Announce Type: replace \nAbstract: In video temporal grounding, a correct interval can come from finding the event, answering blind or fitting one annotation style, and accuracy scores them alike. We measure evidence dependence, how much a correct answer rests on the event's frames. Our audit scores the annotated answer while editing either the frames inside the annotated interval or, as a placebo, as many frames elsewhere in the same video, and compares the two drops in likelihood. Post-training for accuracy, by supervised fine-tuning, IoU-reward reinforcement learning and in four released checkpoints, raises accuracy by 9 to 20 points and leaves this dependence within the variation between two seeds of one recipe. Because the comparison is a difference of the model's own likelihoods, we can train on it. Rewarding the evidence drop alone teaches a model to react to any edit, and a placebo contrast with a bound on the placebo drop prevents this. With them, evidence dependence rises in all five base models we train, and added to IoU-reward training the objective keeps the accuracy gain. The trained models lose correct answers when the event is masked but not when other frames are, and their dependence moves with the query.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "e6869f5fb4bdda8e",
+  "title": "Logo Is All You Need? Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators",
+  "link": "https://arxiv.org/abs/2612.33148",
+  "description": "arXiv:2612.33148v1 Announce Type: new \nAbstract: The evaluation of generative video models has shifted toward using Vision-Language Models (VLMs) as judges, fine-tuned on human preferences to approximate human perception. We identify a vulnerability in this protocol for the family of judges that dominates today's video leaderboards. Through an audit of 390 matched video pairs across five generators, we show that injecting a task-irrelevant, low-entropy visual patch inflates the visual quality score of VideoScorev1.1, overriding the actual temporal and physical fidelity of the generated video. A semi-transparent Sora watermark raises it by +1.07 for Sora videos on a 1-4 scale, and a neutral gray box yields a similar inflation. We then move from mere correlation to establishing direct cause. Auditing the VideoScore training corpus reveals that its watermarked source videos carry near-maximal human labels, and a controlled fine-tuning experiment on VideoScore's own backbone, holding data, labels, and recipe fixed while varying only whether the watermark is correlated with quality, reproduces the inflation when the correlation is present and eliminates it when the correlation is broken. An independently trained judge with clean preference data penalizes the same patches, so the shortcut is not universal but is localized to judges trained on watermark-correlated supervision. Occlusion-based influence analysis shows that the patch behaves as an attention sink, and human studies confirm that raters penalize the patches as occlusions. Our findings expose a fixable but consequential blind spot in preference-tuned video judges, and our Patch-Invariant Fine-Tuning removes the vulnerability at no accuracy cost.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

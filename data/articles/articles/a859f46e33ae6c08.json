@@ -1,0 +1,14 @@
+{
+  "id": "a859f46e33ae6c08",
+  "title": "WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF Correction after Loop Closure",
+  "link": "https://arxiv.org/abs/2612.16897",
+  "description": "arXiv:2612.16897v1 Announce Type: cross \nAbstract: Loop closure retroactively changes sensor poses after their range observations have been fused, leaving a truncated signed distance field (TSDF) inconsistent with the corrected trajectory. Full reintegration restores consistency by replaying the complete measurement history, at a prohibitive runtime cost that grows with the session length and is paid again at every correction. WarpVox instead corrects the active map without volumetric replay: projecting the current surface into keyframes re-establishes measurement-surface correspondences; corrected poses re-express the matched samples as surface targets, a single deformation propagates the targets, and the TSDF is rebuilt around the deformed surface. The result is a native Voxblox TSDF whose zero set follows the corrected surface and whose volumetric support, sign, and weights primarily follow the source volume; it replaces the active map, allowing fusion and subsequent loop-closure corrections to continue from the updated state. Across 51 loop closures on Kimera-Multi and KITTI, WarpVox stays within 0.32 percentage points of full reintegration in dataset-mean F@25 while achieving a 48x mean update-time speedup on the RGB-D sequences. Compared with Kimera-PGMO, a deformation-graph mesh optimization method, WarpVox corrects the surface more accurately at F@25/F@50 and in Chamfer distance, in less than half the time. A case study extends the same targets to Gaussian centres.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

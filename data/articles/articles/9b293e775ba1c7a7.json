@@ -1,0 +1,13 @@
+{
+  "id": "9b293e775ba1c7a7",
+  "title": "Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation",
+  "link": "https://arxiv.org/abs/2612.29278",
+  "description": "arXiv:2612.29278v1 Announce Type: new \nAbstract: Segmentation models updated across hospitals or scanner vendors must learn each new labeled domain after earlier training images are no longer accessible. Replay-free continual learning preserves parameter importance, gradient subspaces or outputs, but none of these bounds how many previous segmentation decisions an update can change. We preserve the decision itself, at anatomical boundaries where small logit changes move a contour. For a frozen feature extractor with an affine head, BOUND-CL keeps a Frequent Directions sketch of pairwise margin-normalized sensitivities from ground-truth boundary bands, which bounds the fraction of stored reference predictions that an update can change. We show that such a bound must be invariant to transformations that change no prediction, namely positive rescaling and common shifts of the class logits, and derive a closed-form invariant certificate that keeps adaptation a convex second-order cone program, remains feasible at every stage and excludes degenerate heads. On two vendor orders of M&amp;Ms cardiac MRI, BOUND-CL lowers the previous-vendor boundary negative-flip rate from 4.2% to 3.3% relative to a matched boundary Jacobian memory at equal new-vendor Dice, using 76 KB; the reverse order is not statistically resolved. Over six prostate MRI sites in three orders, it reduces average forgetting from 8.5 Dice points under fine-tuning to 2.6, against 3.9 for the boundary Jacobian, while replay of stored patients remains stronger. Realized disagreement followed the requested allowance, and held-out violations of the certificate were rare and small.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

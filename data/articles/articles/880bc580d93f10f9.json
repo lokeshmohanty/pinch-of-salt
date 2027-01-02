@@ -1,0 +1,13 @@
+{
+  "id": "880bc580d93f10f9",
+  "title": "LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection",
+  "link": "https://arxiv.org/abs/2612.35470",
+  "description": "arXiv:2612.35470v1 Announce Type: new \nAbstract: Few-shot industrial inspection must localize defects from a handful of normal images, yet frozen-feature detectors such as AnomalyDINO resize the whole image to a fixed input, so a pinhole or broken trace can occupy less than one patch. Upscaling the whole image restores resolution but still encodes each patch in the context of the entire object. We find that local framing matters: nearest-neighbor retrieval separates defects best when query and normal patches are encoded from the same local windows. LoupeAD encodes four overlapping corner windows of each query and reference with a frozen DINOv3-B/16, retrieves cosine nearest neighbors from a shared bank, and refines the stitched map with RGB-guided filtering; one additional crop refines the image score. At comparable encoder FLOPs, the windows raise four-shot pixel average precision (AP) over $896^2$ whole-image retrieval from 59.77% to 62.55% on VisA and cover more defects under 200 pixels on both VisA and MVTec AD. Averaged over 1-8 shots and without training, LoupeAD reaches 61.02% pixel AP and 95.95% image AUROC on VisA-12 and 71.04% and 97.65% on MVTec AD-15. Code, splits, and demo are available at https://github.com/kaigeliang/LoupeAD.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

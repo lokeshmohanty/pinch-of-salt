@@ -1,0 +1,14 @@
+{
+  "id": "186b1ba5010b77f5",
+  "title": "Does One Model Rule Them All? Energy vs. Quality in Image Generation Models",
+  "link": "https://arxiv.org/abs/2612.31924",
+  "description": "arXiv:2612.31924v1 Announce Type: new \nAbstract: Image generation models are usually chosen for their output quality, while their energy consumption is rarely reported and often approximated by proxies such as floating-point operations (FLOPs). Even measured values depend on how they are obtained. It therefore remains unclear whether such proxies reflect energy, how energy trades off against quality across models, and whether these comparisons hold under different measurement choices. In this paper, we conduct a controlled experiment on five image generation models from three families (AE, VAE, DCGAN, WGAN-GP, and DDPM), measuring training and inference energy with two tools under two training budgets (a fixed number of epochs and a quality target), and compare the models by quality per joule (QpJ). We find that energy differs most between networks, while the training paradigm adjusts it within a shared network. Parameter counts fail to rank the models by energy, and FLOPs rank them correctly but overstate the differences, whereas training time tracks energy on the same hardware. DCGAN achieves the highest QpJ in every setting, whereas DDPM, despite the best output quality, has up to 18$\\times$ lower QpJ. The order of the others depends on the training budget and on which phases are counted. We recommend reporting energy with its measurement tool, the phases it covers, and the training budget, and choosing the least energy-intensive model that meets the required quality.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.SE"
+  ]
+}

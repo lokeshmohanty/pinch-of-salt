@@ -1,0 +1,13 @@
+{
+  "id": "c94f9c24063f86f0",
+  "title": "VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos",
+  "link": "https://arxiv.org/abs/2612.07183",
+  "description": "arXiv:2612.07183v1 Announce Type: new \nAbstract: Learning polyp segmentation from recording-level labels involves temporal ambiguity regarding lesion presence and spatial ambiguity regarding lesion location and extent. We propose VLPolypSeg, a weakly supervised framework that learns spatiotemporal lesion evidence from frozen MedSAM2 features through top-$k$ multiple-instance learning. Class-agnostic object proposals and polyp-free recordings provide auxiliary spatial supervision, while proposal-derived teacher masks guide mask decoder adaptation. During inference, evidence-guided seed selection, bidirectional temporal propagation, and evidence gating generate segmentation masks. Task-specific spatial annotations are excluded from parameter optimization but are used for checkpoint selection and evaluation, with some design choices informed by evaluation results. VLPolypSeg achieves Dice scores of 78.76\\% on the combined SUN-SEG validation and test sets, 68.68\\% on the test partition alone, and 83.03\\% on CVC-ClinicDB. Ablation studies examine component contributions and the trade-off introduced by evidence gating. These results support the feasibility of video polyp segmentation using recording-level supervision during training.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

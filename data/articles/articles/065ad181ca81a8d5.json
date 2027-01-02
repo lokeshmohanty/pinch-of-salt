@@ -1,0 +1,14 @@
+{
+  "id": "065ad181ca81a8d5",
+  "title": "Where Preference Signals Vanish: A Difficulty-Aware Diagnosis of Visual Preference Evaluation",
+  "link": "https://arxiv.org/abs/2612.32481",
+  "description": "arXiv:2612.32481v1 Announce Type: cross \nAbstract: Visual preference evaluation is a key component in aligning text-to-image models with human preferences. However, dataset-level aggregate scores can conceal performance differences across image-pair difficulty levels and the availability of definite reference preferences. To address this limitation, we propose VisPrefDiag, an instance-level, difficulty-aware diagnostic framework that analyzes visual preference evaluation in terms of instance difficulty, evaluator performance, and challenging cases. It comprises three components: (1) VisPrefDiag-Stratify, which first defines operational Hard/Mid/Easy regions using benchmark rank gaps and then examines difficulty under explicit annotations in two source subsets, retaining their respective difficulty criteria; (2) VisPrefDiag-Eval, which compares evaluators, judging strategies, and model scales across difficulty levels, while reporting the coverage of resolved reference preferences; and (3) VisPrefDiag-Probe, which examines annotator-reported reasons for unresolved judgments and how evaluator output margins and held-out probability prediction quality vary with difficulty.We analyze 6,399 ImageReward pairs, 4,453 human-annotated units, and 1,500 Pick-a-Pic pairs. HPSv2 accuracy drops from 76.96% (Easy) to 60.56% (Hard). Easy exceeds Hard across all 15 human-subset and 11 Pick-a-Pic VLM configurations. Resolved A/B coverage falls from 87.2% (Easy) to 30.1% (Hard) in the human subset. Among raw unresolved judgments, 89.2% report visible differences without a clear winner, comparable flaws, or cross-dimensional trade-offs. One evaluator shows higher Brier score and log loss on Hard than Easy pairs. These results support reporting stratified performance, reference coverage, and probability prediction quality.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

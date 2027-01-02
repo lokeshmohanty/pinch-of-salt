@@ -1,0 +1,16 @@
+{
+  "id": "d25b48cfa5d7ed79",
+  "title": "Agents Don't Need a New Index: A Scientific Knowledge Layer over Lexical Search",
+  "link": "https://arxiv.org/abs/2607.28229",
+  "description": "arXiv:2607.28229v2 Announce Type: replace-cross \nAbstract: The web is increasingly accessed by AI agents rather than humans. Every agent needs knowledge, and nowhere more so than in science, where agentic pipelines are proliferating. Large scientific corpora are already reachable through mature lexical search engines, but these interfaces are not built for AI agents: they expect keywords and complex syntax and return whole papers, so every agent must learn the query syntax, issue several searches, and read entire articles to find the evidence it needs. We introduce EMBL AI LIBRARIAN, a knowledge layer that upgrades lexical search interfaces for AI agents: an agent asks in natural language and receives evidence that answers it. A single LLM orchestrates the whole knowledge retrieval process: it plans complementary subqueries executed by the search engine, then reads the selected papers and locates the relevant evidence. We instantiate LIBRARIAN on Europe PMC, an open lexical search engine that provides comprehensive access to scientific literature, and we evaluate multiple AI agents across three scientific tasks: literature synthesis, claim verification, and open-form question answering, with biology workflow tasks whose answers are not in the literature as a control. On ScholarQABench, with the corpus and Synthesis Agent fixed, LIBRARIAN improves Citation F1 over BM25 by 6.0 and 8.7 points and matches OpenScholar's dense retriever and reranker without an embedding index. As the retriever of a claim-verification agent, it raises agreement with expert consensus by 15 points over PubMed and Semantic Scholar search, and on LitQA2 a GPT-5.4 agent scores 28.6 points higher with LIBRARIAN than when it calls the Europe PMC API itself. Our results show that existing knowledge infrastructure can be reused in AI pipelines without reindexing corpora or sacrificing performance. We release EMBL AI Librarian openly at https://github.com/petroni-lab/librarian .",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.IR",
+    "cs.LG"
+  ]
+}

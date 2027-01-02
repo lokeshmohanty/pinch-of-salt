@@ -1,0 +1,13 @@
+{
+  "id": "fe5c55460f597063",
+  "title": "ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization",
+  "link": "https://arxiv.org/abs/2611.03382",
+  "description": "arXiv:2611.03382v2 Announce Type: replace \nAbstract: Source-only domain generalization (DG) for remote sensing semantic segmentation aims to achieve reliable predictions in unseen domains without accessing target-domain data during training. Although vision foundation models offer transferable knowledge, category recognition remains vulnerable to source-specific visual cues, while task-specific adaptation may weaken pretrained transferability. We propose ASCoR, an asymmetric semantic-spatial learning framework built on SAM3. Its text-conditioned semantic branch exploits concept-aware segmentation priors through class-name prompts to provide explicit category guidance. Probe-Once Dynamic Adaptive LoRA allocates a constrained adaptation budget across encoder blocks to control source-specific specialization. A complementary task-specific dense branch learns multi-scale spatial representations upon a separate frozen SAM3 image encoder. The two branches are integrated by BiXDED, a spatial router trained through bidirectional cross-expert disagreement distillation to combine their complementary predictions. The entire framework requires only source-domain supervision. Experiments on ISPRS, LoveDA, and OpenEarthMap cover nine cross-domain transfers. ASCoR achieves an average mIoU of 68.72% across six ISPRS transfers, exceeding the strongest compared mean by 2.80 percentage points. It further achieves the best performance on all three LoveDA/OpenEarthMap transfers, reaching 59.11%, 48.04%, and 49.40% mIoU on Rural-to-Urban, Urban-to-Rural, and Urban-to-OpenEarthMap, respectively. Ablation studies, feature-space visualizations, and spatial reliability analyses demonstrate the effectiveness and complementarity of the proposed components. Code: https://github.com/WangZitong42/ASCoR.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

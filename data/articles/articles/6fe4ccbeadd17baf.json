@@ -1,0 +1,13 @@
+{
+  "id": "6fe4ccbeadd17baf",
+  "title": "Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery",
+  "link": "https://arxiv.org/abs/2612.24485",
+  "description": "arXiv:2612.24485v1 Announce Type: new \nAbstract: Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footprint computationally expensive, particularly when using modern learned matchers. Processing products as a dense collection of smaller crops makes individual matching problems tractable, but still requires correspondence extraction throughout the image footprint. Moreover, inaccurate initial RPCs and challenging viewing geometries can result in poor overlap between corresponding crops, further complicating local matching. In this work, we propose a spatially sparse RPC refinement framework that recovers a single corrected RPC model for each satellite product without requiring exhaustive correspondence extraction. We first estimate a global shift-and-scale correction to improve cross-product alignment and ensure sufficient overlap between local regions. Bundle adjustment is then performed independently at a sparse set of spatial locations. We reconcile the gauge ambiguity between the resulting local solutions to obtain spatially consistent geometric corrections, providing a single refined RPC model for each product. Experiments demonstrate that our method handles inaccurate initial RPCs and challenging viewing geometries while achieving accuracy comparable to dense crop-based refinement with a $2.5\\times$ reduction in runtime. Our code is available at \\textcolor{blue}{\\hyperlink{https://github.com/AMIAD-Research/sat-bundleadjust/} {https://github.com/AMIAD-Research/sat-bundleadjust/}}.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

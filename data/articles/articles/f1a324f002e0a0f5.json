@@ -1,0 +1,13 @@
+{
+  "id": "f1a324f002e0a0f5",
+  "title": "OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers",
+  "link": "https://arxiv.org/abs/2612.28420",
+  "description": "arXiv:2612.28420v1 Announce Type: new \nAbstract: Looped diffusion transformers repeat shared blocks at each denoising step, so acceleration can either skip steps via velocity reuse or reduce loop counts. Profiling Looped-DiT shows that fixed overhead outside the loop and straight middle trajectories make skipping incur far less error per millisecond than truncating loops at moderate budgets. Mixed loop counts help when tight budgets leave few active steps. We introduce OptLoop, a training-free offline scheduler guided by a discrete ODE error bound. Specifically, it profiles latencies and velocity errors from 12 unlabeled prompts and solves an exact Markov dynamic program over skipping and trained loop counts, producing a static $O(1)$ lookup table without online computation. On Looped-DiT, OptLoop matches full depth on GenEval at $4.1\\times$ speedup and outperforms uniform, analytic, and caching baselines up to $10\\times$. The same schedule transfers zero-shot to DPG-Bench and unseen guidance scales, and OptLoop extends to Surjo-Image and SDXSv3.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "f80cd471d5252ce2",
+  "title": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
+  "link": "https://arxiv.org/abs/2603.13344",
+  "description": "arXiv:2603.13344v2 Announce Type: replace \nAbstract: Perturbative search is non-stationary as population dynamics and local landscape geometry drift, leaving a frozen operator or static set suited to only part of a run. Yet existing language-model-based methods remain offline generative hyper-heuristics that freeze code before solving. The proposed framework instantiates an online generative hyper-heuristic as a bi-level receding-horizon process co-evolving the solution population and executable operator pool. Each stage executes iso-state look-ahead rollouts from the current population, aligning operator evaluation and extracting trajectory features grounded in fitness landscape analysis. Decoupled diagnosis-then-coding uses a large language model to identify bottlenecks in natural language before synthesizing stage-specific operator code. Elitist selection with re-evaluation evolves the operator pool to mitigate outdated fitness; the selected operator runs for a short receding horizon before re-observation. Across job shop scheduling, traveling salesman, and capacitated vehicle routing under a unified budget of 300 candidate-operator evaluations, the framework outperforms offline generative baselines in paired Wilcoxon and Friedman tests, lowering the Taillard job shop average optimality gap from 19.58\\% (strongest offline baseline) to 15.30\\%. Ablations and a trajectory case study support execution-grounded online code revision.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

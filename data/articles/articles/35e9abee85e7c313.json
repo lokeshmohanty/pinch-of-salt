@@ -1,0 +1,14 @@
+{
+  "id": "35e9abee85e7c313",
+  "title": "Decomposing and Quantifying Asymmetric Coupling Between Constraint Compliance and Semantic Accuracy Under Prompt Compression",
+  "link": "https://arxiv.org/abs/2512.17920",
+  "description": "arXiv:2512.17920v2 Announce Type: replace-cross \nAbstract: Large language models (LLMs) exhibit degraded performance under prompt compression, yet prior evaluations conflate constraint violations with semantic errors. We introduce the Compression-Decay Comprehension Test (CDCT), a benchmark that independently measures constraint compliance (CC), semantic accuracy (SA), and functional completeness (FC) across five compression levels ($c \\in \\{0.0, 0.25, 0.5, 0.75, 1.0\\}$; mean context lengths 2.4 to 136.4 words). We evaluate 14 frontier and open LLMs across 8 concepts (112 model-concept conditions) plus a matched 112-condition ablation using a three-judge LLM jury (Qwen4-35B-A3B-Tinker, GPT-6.2, Grok-4.7) alongside deterministic word- and sentence-count audits.\n  Under the baseline compression_aware strategy, CC shows a universal U-curve (112/112 conditions) with a sharp trough at $c=0.5$ (mean CC 0.254 vs. 0.957 at $c=0.0$ and 0.956 at $c=1.0$). Between $c=0.25$ and $c=0.5$ (identical 2-3 sentence template), mean response length jumps 13.6x (18.7 to 254.5 words) and sentence compliance ($\\le 3$) drops from 1.000 to 0.036. At $c=0.5$, CC and SA are strongly coupled ($r=0.808$, $p=4.71\\times 10^{-27}$), while the CC drop from $c=1.0$ to $c=0.5$ (0.702) is 3.5x the SA drop (0.199). Removing the test-frame preamble at $c=0.5$ raises CC by +0.729 (95% CI [0.693, 0.764], 112/112 gains) alongside SA (+0.290) and FC (+0.094). Under a constant 2-3 sentence template across all levels, the $c=0.5$ trough vanishes (CC=0.982), while lower $c=0.75/1.0$ CC (0.737/0.660) alongside high sentence compliance (0.946/0.964) and SA (0.992/0.987) reflects rubric-template sensitivity. Leave-own-family-out rankings yield Spearman $\\rho=1.00$, and Krippendorff's $\\alpha$ is 0.967 (CC) and 0.775 (SA).",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ]
+}

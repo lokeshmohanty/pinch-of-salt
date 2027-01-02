@@ -1,0 +1,13 @@
+{
+  "id": "cb54997f0375bbc6",
+  "title": "Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion",
+  "link": "https://arxiv.org/abs/2612.34419",
+  "description": "arXiv:2612.34419v1 Announce Type: new \nAbstract: Text-to-video (T2V) diffusion models exhibit large seed-dependent quality variation, and the standard best-of-\n  workflow draws many seeds per prompt only to discard most of them after full generation. We ask whether the model's own early cross-attention already reveals which candidate seeds are worth continuing. Our key finding is that early cross-attention contains a sparse, localized signal: a small number of \\emph{(analysis level, branch, step, layer)} hotspots in the first denoising steps expose attention entropy and dispersion patterns that correlate with final seed quality. We turn this observation into a lightweight seed-selection method. Given a pool of seeds for the same prompt, we run only an early two-step probe, extract scalar statistics from the four discovered hotspots, and use a ridge readout to decide which seeds should continue to full generation. On Wan2.1-T2V-1.3B, evaluated on 91 unseen prompts of the VBench overall-consistency suite with 20 seeds per prompt, the readout consistently separates selected from rejected seeds, yielding positive gaps in our per-clip embedding-distance target on both held-out prompts and the full VBench-scale evaluation ( , 95% CI at top-1 keep). Under an identical two-step probe budget, seed-selection rules transferred from four published mechanisms all land below a permutation-based random reference. Coupled with Wan2.1's native \\texttt{stop_after_step} hook, the method saves 79.7% wall-clock time in a two-GPU deployment while operating as a population-level soft pruner. These results suggest that early internal attention can serve as a practical pre-generation signal for reducing wasted compute in video generation.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "53be5218565438b7",
+  "title": "AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains",
+  "link": "https://arxiv.org/abs/2611.36016",
+  "description": "arXiv:2611.36016v2 Announce Type: replace \nAbstract: When a reasoning model encounters a problem with a missing premise, its chain of thought often diagnoses the missing information explicitly---yet overrides that diagnosis, invents a convenient assumption, and commits to a fabricated answer. Prompting the model to abstain helps only partially at inference time, while conventional post-training assumes that calibrating abstention in weights requires curated datasets of answerable and unanswerable queries. We challenge this assumption with AbstentionOPSD, on-policy reverse-KL self-distillation from a frozen, abstention-prompted copy of the model itself on a single unlabeled unanswerable example. Across the Qwen3 reasoning family, ten gradient updates on one arithmetic problem with zero ground-truth labels unlock calibrated abstention across seven benchmarks spanning mathematics, history, and graduate-level science, cutting unanswerable reasoning length roughly in half and outperforming full-dataset training over more than a thousand examples across all three Qwen3 scales. Controlled ablations, mechanistic diagnostics, and causal spectral interventions reveal why: the single-example update concentrates into a low-rank subspace nearly orthogonal to deduction and safety refusal---whose leading initial gradient direction alone suffices for rank-one optimization---leaving latent premise detection intact while collapsing override unfaithfulness more than sevenfold.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

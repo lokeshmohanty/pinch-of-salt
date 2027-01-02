@@ -1,0 +1,13 @@
+{
+  "id": "0fed0588048cdd43",
+  "title": "Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3",
+  "link": "https://arxiv.org/abs/2612.34499",
+  "description": "arXiv:2612.34499v1 Announce Type: new \nAbstract: Comprehensive underwater scene understanding requires perceiving targets at both instance and semantic levels. While the recent Segment Anything Model 3 (SAM3) offers a promising foundation for training-free underwater open-vocabulary segmentation (TF-UOVS), directly applying it to complex aquatic environments yields suboptimal results. Our analysis reveals that evaluating text prompts in isolation induces target-level category misidentification and redundant masks alongside scene-level pixel assignment conflicts. To bridge this gap, we propose UOVSAM, a unified training-free framework that turns isolated SAM3 proposals into consistent predictions. Specifically, Vocabulary-Wide Regional Calibration leverages frozen SigLIP2 to re-evaluate candidate regions across the full vocabulary, coupling semantic likelihood with geometric objectness. Building on this, Collaborative Instance Arbitration eliminates duplicate masks via category-aligned priority decay, while Collaborative Semantic Aggregation fuses regional distributions with local crop completion and contextual responses to resolve pixel ownership across overlapping targets and background boundaries. Extensive experiments on MARIS and UOVSBench demonstrate that UOVSAM significantly outperforms existing methods across both instance and semantic segmentation tasks without extra training. Our code will be available at https://github.com/1upsteam1/UOVSAM.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

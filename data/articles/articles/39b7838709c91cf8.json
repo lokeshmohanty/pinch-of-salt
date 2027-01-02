@@ -1,0 +1,17 @@
+{
+  "id": "39b7838709c91cf8",
+  "title": "Learning to Defer in Congested Systems: The Speed-Accuracy Interplay",
+  "link": "https://arxiv.org/abs/2402.12237",
+  "description": "arXiv:2402.12237v5 Announce Type: replace-cross \nAbstract: Applications with high job volumes and limited resources frequently use two-stage decision pipelines to balance speed and accuracy. A fast but less accurate decision maker screens each job, and when needed, defers it to a slower, more accurate decision maker. Such pipelines are especially common in high-stakes settings where artificial intelligence (AI) tools are deployed alongside human experts. For example, social media platforms combine AI and humans to promptly remove policy violations while protecting legitimate content.\n  Motivated by these pipelines, we propose a model that captures the interplay between a fast decision maker (FastDM) and an accurate decision maker (AccDM). In this model, FastDM observes contextual information for incoming jobs, makes classification and admission decisions, and schedules admitted jobs for review. Upon review, AccDM observes jobs' ground truth and corrects initial misclassifications. These reviews also serve as new data for FastDM, with feedback delayed by review congestion. The objective is to minimize losses in misclassifications and delays. While classical learning to defer frameworks assume fixed-cost and immediate feedback, our model captures how review congestion incurs delay loss and postpones feedback. Moreover, unlike learning with delayed feedback models that assume exogenous delays, feedback delays in our model are endogenous to both admission and scheduling decisions.\n  Our results reveal that ignoring congestion or selective sampling (AccDM reviews only jobs selected by FastDM) leads to suboptimal algorithm design. We then propose a near-optimal learning algorithm that balances the classification loss under selective sampling, the idiosyncratic loss of non-reviewed jobs, and the delay loss of having review congestion. To the best of our knowledge, this is the first regret analysis for learning in contextual queueing systems.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.GT",
+    "cs.HC",
+    "cs.PF"
+  ]
+}

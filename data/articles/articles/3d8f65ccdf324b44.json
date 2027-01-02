@@ -1,0 +1,13 @@
+{
+  "id": "3d8f65ccdf324b44",
+  "title": "Prompts When You Need Them: Failure-Aware Prompting for Automatic Video Segmentation in the Wild",
+  "link": "https://arxiv.org/abs/2612.06839",
+  "description": "arXiv:2612.06839v1 Announce Type: new \nAbstract: Automatic video segmentation with promptable foundation models such as SAM 2 has no user in the loop, so the system must decide on its own when to add or refresh prompts and what to inject. Existing methods update on fixed schedules or through learned queries, without checking whether propagation has failed, leading to missed objects, duplicate tracks, and degraded masks. We propose ReCue, a failure-aware prompting framework for automatic video segmentation that requires no video-level training. ReCue pairs a promptable video propagator, instantiated with SAM 2, with an off-the-shelf image segmenter, and decides when and what to re-cue (re-prompt). To decide when, it intervenes only on detected failure events, starting a new track when an entity is missing from the propagated masks and refreshing a track when its occlusion score drops. To decide what, it validates each proposal against the mask of a promptable image predictor and starts new tracks only from proposals that pass. To stress-test ReCue, we introduce FaceParse-Video, a synthetic video face parsing benchmark with 22 classes and rapid pose transitions that reveal unseen facial regions, and evaluate on it alongside six standard benchmarks. With the image segmenter and the propagator held fixed, proposal validation raises the VEQ of periodic updates from 49.7 to 53.9 on VIPEntitySeg and from 43.4 to 53.8 on FaceParse-Video. Replacing periodic updates with failure-aware prompting raises it further to 56.1 and 66.4. On occlusion-heavy OVIS, ReCue improves AP by 10.1 points over EntitySAM and by 3.6 points over DEVA with the same image segmenter and propagator. On FaceParse-Video, it improves fine-grained facial mIoU by 13.9 points over the strongest baseline.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "eb4271765669339a",
+  "title": "PA-Net: Aligning Periocular Probes to Full-Face Galleries under Severe Occlusion",
+  "link": "https://arxiv.org/abs/2612.35353",
+  "description": "arXiv:2612.35353v1 Announce Type: new \nAbstract: Modern face recognition systems are optimized to perform strongly on full-face benchmarks but degrade under severe intentional occlusion, where only the periocular region remains visible. Existing masked-face recognition methods mainly address moderate occlusions, such as surgical masks, and often retain substantial facial context. This paper studies a stricter partial-to-full recognition setting in which zero-padded eye-region probes are matched against a gallery of full-face images. We introduce the Periocular Alignment Network (PA-Net), a cross-architecture teacher-student framework that aligns partial-face embeddings with a full-face identity space. A frozen iResNet full-face teacher defines the target embedding distribution, while a Swin-Transformer student encodes zero-padded periocular inputs across progressively reduced ROI ratios. The student is trained using a symmetric cross-domain InfoNCE objective, to match corresponding partial/full-face pairs while separating in-batch non-matching identities. Experiments on large-scale face-recognition data and standard benchmarks demonstrate that PA-Net achieves robust partial-to-full recognition under severe occlusion, reaching 99.6% verification accuracy on LFW using a zero-padded periocular ROI ratio of 0.15. Additional ROI-sweep, demographic, architecture-ablation, alignment-loss, and open-set analyses further support the effectiveness and robustness of the proposed cross-domain alignment framework.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

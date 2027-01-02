@@ -1,0 +1,14 @@
+{
+  "id": "51f078e78bc0661d",
+  "title": "Distractor-Aware Truncation: Disentangling Context-Length Effects from Signal Loss in Long-Context LLM Benchmarks",
+  "link": "https://arxiv.org/abs/2608.03297",
+  "description": "arXiv:2608.03297v2 Announce Type: replace \nAbstract: One way to study context length is to shorten a prompt and re-score it. If the shortening removes the middle of the prompt, it deletes distractors and answer-bearing content together, and the score change cannot be attributed to either. We make this confound measurable. For four long-context benchmarks we define the answer-bearing signal of each sample, verify it against the dataset's own gold, and run every sample at four retention levels under two protocols: naive middle-removal, and a distractor-aware protocol that removes only non-signal content. Across Claude Haiku 4.5, Sonnet 4.6, Opus 4.7 and GPT-5.5, naive truncation to 25% significantly harms all eight BABILong and GraphWalks cells (paired Wilcoxon, Holm-corrected). At the same nominal retention the distractor-aware protocol detects no harm in any of them, and gains for Haiku and Sonnet on BABILong. The difference is signal loss: at 25% retention, naive truncation keeps every bAbI fact in under 1% of BABILong samples and keeps the answer recoverable in 26% of GraphWalks and MRCR v2 samples. Our contribution is the confound and a way to measure it, not evidence that shorter context helps. We release all 13,120 per-sample records and the code that re-derives every table.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ]
+}

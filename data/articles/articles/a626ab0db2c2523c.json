@@ -1,0 +1,13 @@
+{
+  "id": "a626ab0db2c2523c",
+  "title": "FATE-GCD: Auditing How Re-Clustering Changes Method Comparisons in Generalized Category Discovery",
+  "link": "https://arxiv.org/abs/2612.24202",
+  "description": "arXiv:2612.24202v1 Announce Type: new \nAbstract: Re-clustering is often treated as a neutral scoring step in generalized category discovery (GCD). However, even with the clustering algorithm held fixed, fitting it on different views can yield different assignment rules and alter the reported performance gap between methods. In a prespecified comparison on PASCAL VOC, changing only the view used to fit the evaluator shifts the DINO--CLIP gap by 5.89 adjusted Rand index (ARI) percentage points and reverses the observed lead on the same target representations. We introduce FATE-GCD, a Four-Cell Audit of Transported Evaluators for GCD, which fits an evaluator on each view and applies both evaluators to both views within each method. We separate the effect of changing the scored view from that of refitting the evaluator and quantify their interaction. Under Lloyd $K$-means and ARI, refitting narrows the DINO--CLIP gap on COCO and changes the observed lead on VOC. It widens the SimGCD--SelEx gap on Aircraft but narrows it on Cars by less than the prespecified threshold of 2 percentage points. On COCO the same assignments yield a wider gap under normalized mutual information and clustering accuracy. On all five benchmarks for learned models, Lloyd and semi-supervised $K$-means agree on the sign of the mean ARI gap change. A subsequent four-cell analysis shows that the scored view can change which method refitting favors. GCD method comparisons can therefore depend on both the fitting view and the scoring metric.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

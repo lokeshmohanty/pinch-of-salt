@@ -1,0 +1,13 @@
+{
+  "id": "9604978c5550bcc8",
+  "title": "DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation",
+  "link": "https://arxiv.org/abs/2612.02849",
+  "description": "arXiv:2612.02849v1 Announce Type: new \nAbstract: Reliable tumor segmentation in digital pathology demands not only high pixel-wise accuracy on target tissue, but also rigorous detection of out-of-distribution (OOD) failure modes. We present DUET, a framework that flags two distinct failure modes of a deployed segmentation model from its own encoder embeddings. We evaluate DUET on annotated whole-slide images of oral squamous cell carcinoma and assess its generalization across multiple unseen cohorts using three encoders: an ImageNet-pretrained ResNet34, a general-purpose foundation model DINOv2 ViT-L, and the pathology foundation model UNI2-h. Even with foundation-model encoders, segmentation performance degrades under unmodeled biological shifts and on rare morphologies underrepresented in the training data. To address this, we distinguish OOD inputs, that range from stain and scanner shifts to different tumor morphologies and different organs, from in-distribution errors on rare morphologies of the same cancer type, and propose a complementary two-branch detector. First, we characterize the training distribution in the segmentation encoder's embedding space with a Gaussian Mixture Model and score each patch by its negative log-likelihood under it, outperforming an MC-dropout uncertainty baseline across encoders. Second, since rare morphological variants lie within the training distribution yet induce localized segmentation failure, we learn to predict per-patch false-positive and false-negative fractions directly from the same embeddings. Across the three encoders, we observe that the gain from domain-specific pretraining (UNI2-h) is far more pronounced in OOD detection than in segmentation accuracy. Together, our segmentation model and the two detectors form a pipeline that segments tumor, while also indicating when its output should not be trusted. Our work thus serves as a step toward uncertainty-aware computational pathology.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

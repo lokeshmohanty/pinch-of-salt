@@ -1,0 +1,14 @@
+{
+  "id": "d11a60e8975ca505",
+  "title": "Temperature-Controlled Verdict Aggregation: Adjusting the Strictness of LLM-Based Faithfulness Evaluation without Re-Judging",
+  "link": "https://arxiv.org/abs/2604.08595",
+  "description": "arXiv:2604.08595v2 Announce Type: replace-cross \nAbstract: Claim-level evaluation with a large language model (LLM) as judge is the dominant way to measure whether a generated answer is faithful to its source. Existing methods aggregate the per-claim verdicts with a fixed rule, so the same evaluator is equally strict for a medical assistant and for a casual chatbot. We study Temperature-Controlled Verdict Aggregation (TCVA): per-statement verdicts on a five-level scale are aggregated with a generalized power mean whose exponent is set by a temperature parameter $T \\in [0.1, 1.0]$; changing $T$ requires no further LLM calls. We evaluate TCVA with five judge models on SummEval and on the PubMedQA, RAGTruth and FinanceBench subsets of HaluBench. Three findings hold for every judge. First, $T$ does not improve ranking quality (Spearman's $\\rho$ stays between 0.64 and 0.71 on SummEval). Second, $T$ moves the accept/reject operating point, and the effect grows with the number of statements: at a fixed threshold, raising $T$ from 0.1 to 1.0 raises the share of hallucinated answers that pass from 11-17% to 31-39% on PubMedQA and from 11-27% to 75-92% on RAGTruth, while the share of faithful answers that fail falls from 26-45% to 5-11%; on single-statement answers $T$ has no effect. Third, the temperature that maximizes balanced accuracy on held-out data differs between datasets and can be selected from a few dozen labelled examples, although the gain is small for strong judges. With the same judge, TCVA ranks answers better than RAGAS on PubMedQA and FinanceBench and worse on RAGTruth. In a case study on a deployed clinical-trial screening agent, three of five judges flag 94-98% of the agent's unsupported statements, yet at default settings 63-80% of the affected answers pass; with a stricter threshold, a low temperature reduces this to 2-7%. Temperature is a calibrated strictness control, not a way to increase agreement with human rankings.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ]
+}

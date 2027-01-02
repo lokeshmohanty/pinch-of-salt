@@ -1,0 +1,14 @@
+{
+  "id": "d0d7c9d21ac317f7",
+  "title": "Support Vector Boosting Machine Revisited: Does Boosting Improve a Tuned Support Vector Machine?",
+  "link": "https://arxiv.org/abs/2410.06957",
+  "description": "arXiv:2410.06957v2 Announce Type: replace-cross \nAbstract: Boosting with support vector machine (SVM) learners continues to be proposed and applied, usually with accuracy gains reported against a single SVM. We revisit the Support Vector Boosting Machine (SVBM), which trains each RBF-SVM learner on half of the training points, chosen from the ranking of the sample weights, and averages the reweighted distribution with the previous one. We prove two properties of its weight updates. The averaging step equals SAMME reweighting with a smaller exponent and coincides with AveBoost. The rank-based subsample places every group of equally weighted points in one of two complementary halves. We then compare SVBM, AdaBoost with SVM learners, AdaBoostSVM, and bagged SVMs with an RBF-SVM tuned over the same grid on the 34 OpenML-CC18 tasks with at most 2000 instances, using the official 10-fold splits and nested cross-validation for every hyperparameter. None of the ensembles is more accurate than the tuned SVM on average. Cross-validation keeps a single learner in 73% of the AdaBoost runs, and SVBM is 0.30 percentage points less accurate on average. Averaging slows the concentration of weight on flipped training labels, but with up to 30% of the labels flipped, no ensemble is significantly more accurate than the tuned SVM. We then test redesigns: boosting with out-of-sample errors and residuals, other kernels, metrics learned from gradients, JEPA embeddings, kernels on the row embeddings of a tabular foundation model, and SVMs fitted on partitions of the data. The designs selected on 26 development tasks are within 0.16 points of the tuned SVM on the benchmark tasks, whereas the pretrained in-context model TabICL is 1.51 points more accurate. The code and the fold-level results reproduce every table and figure.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

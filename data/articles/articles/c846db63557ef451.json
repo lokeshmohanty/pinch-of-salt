@@ -1,0 +1,13 @@
+{
+  "id": "c846db63557ef451",
+  "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
+  "link": "https://arxiv.org/abs/2612.15740",
+  "description": "arXiv:2612.15740v1 Announce Type: new \nAbstract: Autoregressive video generation relies on a growing key-value (KV) cache to retain information from previous frames, which raises a memory challenge as video length increases. However, retaining the full KV cache at high precision becomes impractical under limited GPU memory. Discarding past states or reducing their precision saves memory but can compromise consistency in appearance, structure, and motion over time. To address this challenge, we introduce SuBitKV, a training-free KV cache compression framework that supports storage below one bit per original KV element. Its key idea is to preserve a low-memory approximation of the retained KV cache as a persistent base, then allocate additional bits across the KV cache within the memory budget to improve reconstruction fidelity. We construct this persistent base using residual vector quantization, which jointly represents the elements of each key or value vector with a small set of compact indices rather than storing each element separately. As the cache grows, SuBitKV reduces these extra bits to stay within budget while retaining the persistent base. Experiments on three video-generation and world-model backbones show a strong memory-quality trade-off. On WorldPlay AR-distilled Wan2.2-5B, SuBitKV achieves $21.42\\times$ compression with near-BF16 VBench scores and reaches $30.09\\times$ under tighter memory budgets. Code: https://github.com/linbowen0719-beep/SuBitKV",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

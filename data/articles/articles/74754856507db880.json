@@ -1,0 +1,13 @@
+{
+  "id": "74754856507db880",
+  "title": "Grid2Lane: Cells Estimate Geometry, Queries Decide Lanes for Monocular 3D Lane Detection",
+  "link": "https://arxiv.org/abs/2612.23065",
+  "description": "arXiv:2612.23065v1 Announce Type: new \nAbstract: Monocular 3D lane detection must deliver whole lanes in real time on the embedded processor of a car. Dense methods estimate the lateral position and height of a lane from the local evidence in each cell of the BEV grid, but they form lanes after the network by clustering or graph search, in which score thresholds decide whether a group of cells is a lane and where the lane ends. We find that 84% of the false positives of clustering on a strong dense baseline are errors in these two per-lane decisions. We therefore propose Grid2Lane (G2L), which retains the per-cell geometry in a dense head and assigns the per-lane decisions to a fixed set of queries. The dense head predicts objectness, lateral position and height for each cell over a road-profile prior that maintains IPM alignment on slopes. Each query predicts a membership for each cell, is matched one-to-one to a ground-truth lane and is supervised on the whole lane. Decoding applies two thresholds and takes a membership-weighted average of the dense geometry, so that the detector and its decoding form one static graph. On identical dense outputs, G2L improves the whole precision-recall curve over clustering, row linking and learned adjacency with graph search. Its precision at equal recall is 3.7 points higher than that of clustering. When the queries of G2L replace the clustering in BEV-LaneDet without any other architectural change, F1 improves by 1.4. On OpenLane, G2L achieves the highest F1 with all three backbones. With ResNet-18, it reaches 67.5 F1, outperforming every published method with a ResNet backbone, including those that use LiDAR, multiple frames or map priors. With ResNet-50 and a frozen DINOv3 ViT-B, it reaches 68.3 and 69.1, respectively, outperforming all published methods. G2L-S runs in 12.1 ms on a Jetson Orin Nano Super, and its latency grows by 0.3 ms from zero to more than ten lanes.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

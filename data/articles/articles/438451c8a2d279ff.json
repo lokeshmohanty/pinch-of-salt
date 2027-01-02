@@ -1,0 +1,13 @@
+{
+  "id": "438451c8a2d279ff",
+  "title": "How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence",
+  "link": "https://arxiv.org/abs/2612.33896",
+  "description": "arXiv:2612.33896v1 Announce Type: new \nAbstract: Why do open-weight language models that are transparent in offline notebooks become sealed black boxes on production inference servers? Four walls enforce this divide: separate research processes duplicate weights and force multi-second restarts; per-request steering pollutes shared prefix key--value (KV) caches; static CUDA graphs strip dynamic Python hooks from replay; and layer looping naively clones entire engine KV pools while taxing plain requests. We resolve these walls by decoupling white-box serving into two tiers around a two-exit residual-branch tap and content-addressed Salted-KV isolation: unified-memory prototyping and idle-slot micro-adaptation in mlxcel (Rust/MLX), paired with livectl, a zero-patch plug-in that compiles fixed-buffer operators into vLLM and SGLang CUDA graphs and runs graph-mode layer loops via post-graph sub-batching and an on-demand LoopPool.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

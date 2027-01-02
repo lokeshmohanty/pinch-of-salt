@@ -1,0 +1,14 @@
+{
+  "id": "ec4f846bcae82ed5",
+  "title": "AdaHSS: Learning What to Measure for Hyperspectral Segmentation",
+  "link": "https://arxiv.org/abs/2612.24348",
+  "description": "arXiv:2612.24348v1 Announce Type: new \nAbstract: Hyperspectral imaging (HSI) records material differences that RGB cameras miss and improves downstream tasks such as camouflaged and salient object segmentation. However, this benefit comes with a high time cost due to HSI acquisition. We ask how much of this improvement can be harvested with a few scene-selected spectral measurements. To address this question, we introduce AdaHSS, an adaptive hyperspectral segmentation method that learns to actively select the next band to acquire for a given scene, starting from an RGB preview. It reduces the acquisition cost while retaining most of the segmentation gain of dense HSI input. AdaHSS consists of a predictor and a policy. The former encodes each spectral image together with its residual from a per-scene RGB fit and injects the resulting spectral evidence into a frozen RGB segmentation model. The latter reads the RGB image, the acquired images and the current prediction, and then selects the next measurement action. The predictor raises intersection over union (IoU) from 60.56% with RGB to 68.75% with all bands and retains 93.5% of the full-spectrum gain with 16 random bands. Over budgets from 0 to 16 captures, the policy improves Structure-measure (S-measure) area and IoU-area by 0.65 and 0.76 points over uniform sampling and by 0.32 and 0.47 points over the best scene-independent band order. With 61 simulated Gaussian filters modeled on liquid-crystal tunable filters, the policy improves IoU by 2.59 points over uniform settings at two captures. These results show that task-directed spectral acquisition obtains much of the segmentation benefit of dense hyperspectral input from sparse measurements.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "physics.optics"
+  ]
+}

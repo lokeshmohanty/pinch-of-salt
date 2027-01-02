@@ -1,0 +1,13 @@
+{
+  "id": "c6ba6f66e62d7eb4",
+  "title": "Multi-Source Adaptive Fusion for Improving the Explainability of Object Detection Models: A Multi-Criteria Framework for YOLOv8",
+  "link": "https://arxiv.org/abs/2612.23862",
+  "description": "arXiv:2612.23862v1 Announce Type: new \nAbstract: Post-hoc explanations of object detectors face trade-offs among spatial localization, background suppression, and causal faithfulness in multi-object scenes. This study presents an instance-aware explainability framework for YOLOv8, adapting seven classification-oriented methods and integrating five detection-specific explainers across gradient-, activation-, perturbation-, and relevance-propagation paradigms. Two refinements are introduced: Modified FullGrad-CAM++, using a weighted multi-detection objective, and Modified Local Concept Relevance Propagation (L-CRP), using a CRP-guided non-negative post-processing filter. A pixel-wise Adaptive Soft Gate is proposed to fuse Modified FullGrad-CAM++, Modified L-CRP, and Detection-Morphological Fragmental Perturbation Pyramid (DMFPP) after power normalization; it is compared with six baseline fusion strategies. Experiments use YOLOv8s on 100 multi-object images of the person class from Microsoft COCO 2017. Eight metrics assess localization, causal faithfulness, and detection-specific behavior at per-image and per-object levels, with qualitative and runtime analyses. Modified FullGrad-CAM++ improves per-image EBPG from 0.9331 to 0.9836 and Insertion from 0.6046 to 0.6321, while reducing per-object Deletion from 0.1163 to 0.0922. Modified L-CRP improves all eight metrics over standard L-CRP, raising per-image PG from 0.9683 to 0.9970 and EBPG from 0.7475 to 0.8136, while reducing Confidence Drop from 0.1383 to 0.1169. With power normalization, Adaptive Soft Gate achieves the lowest per-object inter-metric variance (0.0363) and per-image d-Min-Subset (0.1372) among evaluated fusion strategies. These findings indicate a more balanced trade-off between localization and causal faithfulness, although evaluation across more classes, datasets, and detector architectures is needed to establish generalizability.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "b8188e2d996ca4dd",
+  "title": "SmallVoro: Allocating Angular Detail in Power Foam",
+  "link": "https://arxiv.org/abs/2612.23892",
+  "description": "arXiv:2612.23892v1 Announce Type: new \nAbstract: In the Power Foam models we study, a surface cell stores directional color at eight detail sites. Even when nearby sites see almost constant color, a fixed-width dictionary representation stores direction and color indices for every lobe. SmallVoro allocates angular resolution once per cell according to the visible error from reducing its support. Each site keeps its own response around a shared parent color, and a one-lobe site needs no direction index. A tile rasterizer reads the packed labels, evaluates site colors and blends them at the surface hit. On 11 trained Power Foam scenes, the standalone models are 20.05-21.94 times smaller than the original checkpoints at a mean held-out PSNR cost of 0.31 dB. With fixed geometry and a common 5% file-size cap, SmallVoro gains 3.33 dB over eight-lobe product quantization and 0.66 dB over a uniform two-lobe quantizer. When each SmallVoro file must fit within its two-lobe counterpart's actual bytes, it gains 0.32 dB on average. Median savings are 10.0% in live tensors and 1.6% in resident process memory. A separate comparison matches eight-lobe quantization to SmallVoro within 0.1 dB on both validation and test views for four scenes. On those four, eight-lobe quantization uses 1.65-2.00 times the live model memory and 1.09-1.19 times the resident process memory. Across all scenes, median rendering throughput reaches 93% of the original Power Foam viewer.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

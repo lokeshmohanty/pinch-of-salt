@@ -1,0 +1,13 @@
+{
+  "id": "9d72cf67f37ff89e",
+  "title": "Motion Planning Before Pixel Synthesis in Image-to-Video Generation",
+  "link": "https://arxiv.org/abs/2612.34189",
+  "description": "arXiv:2612.34189v1 Announce Type: new \nAbstract: Video diffusion models can render strikingly realistic collisions yet send objects flying, make them vanish, or stop a collision chain early. Existing methods guide denoising with physical supervision or supply external motion controls. We identify motion-state leakage as a shortcut in standard diffusion training, which couples motion reasoning with pixel synthesis. At most noise levels, noisy target frames reveal which objects move, allowing the denoiser to recover part of the collision outcome without inferring it from the initial scene. Motivated by this finding, we present Augur, an image-to-video model that plans motion before it paints the pixels. Given the first frame and prompt, a physicist pass groups pixels into objects and predicts their motion, and a painter pass of the same model renders the video along that plan. To supply object-level physics supervision at scale and evaluate collisions beyond visual fidelity, we introduce ChainReaction-52K, with 52K videos of 13.7K simulated scenes spanning 420 mechanisms. Within the same mechanism, a small change in release height can determine whether a ball reaches the next object. Per-object 3D trajectories supervise the plan and let us score which objects move and in what direction. On held-out scenes, Augur achieves 18% to 54% higher direction-aware balanced accuracy than four physics-aware methods and standard fine-tuning. It scores 83.2% on Cosmos3-Edge and 84.7% on Wan2.2-TI2V-5B while maintaining comparable visual quality.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

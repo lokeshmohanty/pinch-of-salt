@@ -1,0 +1,15 @@
+{
+  "id": "7ece99f15a431caa",
+  "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+  "link": "https://arxiv.org/abs/2612.17996",
+  "description": "arXiv:2612.17996v2 Announce Type: replace \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents. The agent applying a write policy may lack the evidence it needs. Using MedAgentBench, we evaluate a pipeline with Claude Haiku 5.5 on 60 duplicate-medication, 60 duplicate-HbA1c, and 150 benchmark write tasks. We vary which agents receive the policy and what evidence the writer and verifier receive. In all 165 traced runs that placed a duplicate medication order, no agent retrieved the prior order. When the writer or verifier received the medication order history, the pipeline stopped all duplicates and placed all valid orders at $0.0013-0.0021 per task. A verifier without the history prompted searches that often used nearly all actions, leaving about 12 of 30 valid orders unplaced per run. This configuration cost about 13 times as much as the same pipeline without a verifier. For HbA1c, the pipeline stopped all duplicates and placed nearly all valid orders even when the verifier lacked the result list. Claude Sonnet 5.5 replicated the findings for both lists. On benchmark write tasks, adding final-answer review raised the pipeline's score from 81.7 to 91.3 of 150. A single agent with an auditor scored 95.3, with Claude Opus 5.5 reviewing in both systems. In replay, giving reviewers the benchmark's write definitions reduced incorrect blocks for five of six models. End to end with a Haiku auditor, the definitions alone changed the score little; adding the required patient-reference format raised it from 74.7 to 88.7. A code-based gate scored 90.7.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.MA"
+  ]
+}

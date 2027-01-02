@@ -1,0 +1,13 @@
+{
+  "id": "b8fa0ec16c152eb9",
+  "title": "PRISMA: A Schema-Coordinated Multi-Agent Framework for Open-Domain Multi-Hop Question Answering",
+  "link": "https://arxiv.org/abs/2601.05465",
+  "description": "arXiv:2601.05465v3 Announce Type: replace \nAbstract: Constructing reliable evidence chains across massive corpora is a core challenge in open-domain multi-hop question answering. Single-pass retrieval struggles to locate the bridge passages required for chained reasoning. In multi-step pipelines, early retrieval errors can cascade across hops, and trajectory-level training makes it hard to attribute errors to specific stages. We propose PRISMA, a multi-agent framework with a Plan-Retrieve-Inspect-Solve-Memoize Architecture that reflects expert information seeking behavior. PRISMA uses structured generation as an inter-agent communication schema. Each agent's output constrains its reasoning and defines the input interface for downstream agents. An Inspector audits the evidence chain at each hop and triggers targeted recovery. We adopt a decoupled training strategy with agent-specific rewards. Stage I specializes the Planner and Solver as task experts. Stage II freezes the trained pipeline and trains the Inspector on trajectory-conditioned verification. A recovery-gain analysis quantifies the net contribution of verification. Across all ten benchmarks, PRISMA consistently outperforms all trained baselines and delivers overall performance competitive with larger closed-source API models, supporting efficient real-world deployment. The code is available at https://github.com/prisma-research/PRISMA.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

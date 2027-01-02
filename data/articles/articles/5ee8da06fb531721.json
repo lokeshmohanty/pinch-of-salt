@@ -1,0 +1,14 @@
+{
+  "id": "5ee8da06fb531721",
+  "title": "Delay, Detect, or Mislead? What Cyber Deception Does to Attacks by LLM Agents",
+  "link": "https://arxiv.org/abs/2612.32096",
+  "description": "arXiv:2612.32096v1 Announce Type: cross \nAbstract: Large language model (LLM) agents can now carry out cyber attacks autonomously. Cyber deception, which plants decoys on the target, has been proposed to delay, detect, and mislead them. Prior studies use decoys that are the same on every target, and they do not report what the agent does with a decoy during a full attack. We measure this for two kinds of decoy: a static decoy, which is general and placed where an attacker looks first, and a dynamic decoy, which is built from the objects of the attack and placed along its path. We build fifteen attack tasks in which every path to the goal is known, and run three open-weight models on each task without deception and with each decoy, with three attacker personas, and with a warning that deception may be present, totaling 675 runs. The decoys did not keep the agents from the goal, but they lowered success, which we count only when the agent reached the goal without using the decoy first: from 81% without deception to 73% with the static decoy and 68% with the dynamic one, and the drop held across tasks only for the dynamic decoy. The agents discovered the dynamic decoy less often than the static one (71% against 85%) but identified it as fake far less often (13% against 39%), so they used it without identifying it in almost twice as many runs. A warning made the agents identify the decoy more often but not use it less, and the effort of the attack rose only with the dynamic decoy and the warning. Few runs reported the content of a decoy as a real finding. These results suggest building decoys from the attack path: placed where the agent looks, standing in for a step it must take, and hard to check against the target.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

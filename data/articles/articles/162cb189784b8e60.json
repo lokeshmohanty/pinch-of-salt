@@ -1,0 +1,13 @@
+{
+  "id": "162cb189784b8e60",
+  "title": "Towards Fine-Grained Image Recognition from Scratch with Teacher-Guided Data Augmentation",
+  "link": "https://arxiv.org/abs/2507.12157",
+  "description": "arXiv:2507.12157v2 Announce Type: replace \nAbstract: Fine-grained image recognition (FGIR) aims to distinguish visually similar sub-categories within a broader class, such as identifying bird species. While most existing FGIR methods rely on backbones pretrained on large-scale datasets like ImageNet, this dependence limits adaptability to resource-constrained environments and hinders the development of task-specific architectures tailored to the unique challenges of FGIR. In this work, we challenge the conventional practice of deploying pretrained models by demonstrating that high-performance FGIR models can be trained from scratch. We introduce TGDA, a two-stage training framework that integrates data-aware augmentation with supervision from a fine-grained-aware teacher model through knowledge distillation. Its teacher is fine-tuned once and frozen, so every student reuses it and trains with about a third less time and memory than under one-stage co-training. This framework enables the design of a task-specific family of backbones, LRNets, for low-resolution FGIR. Experiments across three FGIR benchmarks over diverse settings involving low-resolution and high-resolution inputs show that our method consistently matches or surpasses state-of-the-art pretrained counterparts. In particular, in the low-resolution setting, LRNets trained with TGDA improve accuracy by up to 22.7% while requiring up to 8.4x less parameters, lower FLOPs, and orders of magnitude less data to train the student compared to models pretrained on ImageNet-1k. These results highlight the potential behind TGDA as an adaptable alternative to pretraining, paving the way for more efficient fine-grained vision systems. Code is available at https://github.com/arkel23/Teacher-Guided-Data-Augmentation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

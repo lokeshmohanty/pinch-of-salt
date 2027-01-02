@@ -1,0 +1,15 @@
+{
+  "id": "f4e46e761ca9ec6b",
+  "title": "Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior",
+  "link": "https://arxiv.org/abs/2612.03353",
+  "description": "arXiv:2612.03353v1 Announce Type: new \nAbstract: Attention maps are widely used as indicators of visual grounding in vision-language models (VLMs), but it remains unclear whether better-localized attention corresponds to better use of visual evidence. We ask whether improving attention localization itself improves visual grounding, using a controlled post-training intervention on LLaVA-1.5-7B: an auxiliary objective that supervises text-to-image attention with dense grounding annotations, while the rest of training is held fixed. The objective increases chance-normalized attention mass on referenced objects by up to $12\\times$ over the base model, with similarly large gains in complementary localization metrics, whereas a matched fine-tuning-only control remains near the base model. However, across a wide set of grounding-sensitive benchmarks, the aligned models show no consistent performance improvement over this control. Similarly, steering attention toward wrong regions moves it off the referenced objects but leaves performance unchanged. Together with mechanistic analyses of where the supervision is absorbed, our results show that attention localization can be substantially improved without any gain in grounded behavior. Thus, better-localized attention maps are not sufficient evidence of greater grounding competence.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.CL",
+    "cs.LG"
+  ]
+}

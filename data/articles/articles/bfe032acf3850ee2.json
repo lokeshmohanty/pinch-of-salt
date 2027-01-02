@@ -1,0 +1,13 @@
+{
+  "id": "bfe032acf3850ee2",
+  "title": "How Robust Are Activation Probes for LLM Monitors? Deployment Shifts and Adaptive Evasion",
+  "link": "https://arxiv.org/abs/2612.33942",
+  "description": "arXiv:2612.33942v1 Announce Type: new \nAbstract: Activation probes that monitor LLMs are usually fitted on benchmark data, but deployment brings rephrased requests, longer conversations, and new model versions. We use a checklist of such shifts to study whether linear probes still detect factual errors and deception. Probes often generalize across paraphrases and conversational framing, but long contexts expose two weaknesses: probes lose accuracy on factual claims buried in unrelated text, and a deception probe that still separates deceptive from honest answers also flags much of the surrounding text as deceptive. Because the checklist covers only shifts we can anticipate, and models may be trained against their monitors, we also use minimax training to search for adversarial model updates that preserve untruthful answering while making it harder to detect. On TruthfulQA and FalseQA, the updated models keep giving untruthful answers, and even retrained probes detect them less reliably than before. Median probe AUROC approaches chance at selected FalseQA checkpoints. Placing the same answers in new contexts can weaken detection further. Robustness to common shifts therefore does not imply robustness to adversarial ones, and probes, even retrained ones, should be tested under the contexts, scoring spans, and alarm thresholds of their actual deployment.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

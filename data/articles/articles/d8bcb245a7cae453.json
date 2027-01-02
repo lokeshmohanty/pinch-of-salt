@@ -1,0 +1,13 @@
+{
+  "id": "d8bcb245a7cae453",
+  "title": "Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation",
+  "link": "https://arxiv.org/abs/2609.15800",
+  "description": "arXiv:2609.15800v2 Announce Type: replace \nAbstract: Visual Retrieval-Augmented Generation (VRAG) enables models to answer queries about visually rich documents by retrieving relevant page images and reasoning over their content. However, the retrieved visual evidence is often insufficiently utilized for answering, owing to two challenges. First, answer-relevant evidence is sparse, concentrated in a small region of one page or dispersed across multiple pages. Second, existing agentic methods generate answers from raw exploration trajectories or compressed textual memories rather than an explicitly organized set of supporting images, making answers susceptible to exploration noise and obscuring the reasoning trace. Thus, beyond discovering evidence, an agent must also fully utilize it when answering. We propose SCORE (Selection and COnsolidation for Robust Evidence), a unified agent loop for explicit evidence selection and consolidation. During exploration, SCORE retains only query-relevant observations and their source pointers in a textual ledger, preserving earlier evidence while keeping the visual context bounded. At termination, it reloads the referenced original images and consolidates them into a logical sequence for answering, decoupling final reasoning from exploratory trial-and-error while supporting visual grounding via indexed claim-to-image links. To optimize this rollout end-to-end, we combine filtered cold-start trajectory distillation with evidence-aware reinforcement learning, whose reward promotes evidence coverage, consolidation compactness, and answer correctness. Experiments on three VRAG benchmarks show that SCORE achieves state-of-the-art accuracy across backbone scales, with further gains from both training stages.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

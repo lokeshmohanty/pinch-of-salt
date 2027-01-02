@@ -1,0 +1,14 @@
+{
+  "id": "6cd344002cb45dae",
+  "title": "Encrypted Top-p Sampling: An Output-Distribution Audit and a CKKS Threshold Sampler",
+  "link": "https://arxiv.org/abs/2612.29811",
+  "description": "arXiv:2612.29811v1 Announce Type: cross \nAbstract: An encrypted language-model service that returns only a sampled token must choose it without decrypting the logits. A published encrypted decoder claims to reproduce top-p. We show that inputindependent noise followed by argmax cannot do so for V >= 3 tokens and 1/V < p < 1. With exact argmax, the printed noise law confines the output to a fixed one-logit window. On full-vocabulary teacher-forced logits from eight models and six datasets, its mean total variation distance from top-p at p = 0.9 ranges from 0.199 to 0.508. In generation it resembles greedy decoding, reducing writing diversity and pass@k. We present a CKKS threshold sampler and give conditions under which its decisions agree with exact arithmetic. The original scored run completed 19 of 20 positions. After repair, the sparse-secret circuit completed 30 held-out positions without an out-of-nucleus draw. In the uniform-secret scored run, 638 of 640 draws were clean and inside the nucleus. Under sparse secrets, the first sample cost 2.4 times as much as our softmax-only comparator.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

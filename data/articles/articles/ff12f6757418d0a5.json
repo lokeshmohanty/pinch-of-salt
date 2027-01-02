@@ -1,0 +1,14 @@
+{
+  "id": "ff12f6757418d0a5",
+  "title": "CR-PFN: In-Context Prediction of Cumulative Incidence under Competing Risks",
+  "link": "https://arxiv.org/abs/2612.36398",
+  "description": "arXiv:2612.36398v2 Announce Type: replace-cross \nAbstract: When a subject can fail from one of several mutually exclusive causes, the quantity of interest is the cumulative incidence function (CIF) of each cause, but current competing-risk models are fitted to every dataset separately and are unreliable on small cohorts. We present CR-PFN, a prior-data fitted network that is trained on synthetic tasks only, reads the censored training rows of a new dataset as context, and returns coherent CIFs of two to six causes in one forward pass. It combines a synthetic prior that draws all cause-specific hazards of a task from one formula with shared structure between causes, an output that places time and cause on one probability simplex, and exact closed-form training targets. On 12 held-out datasets, CR-PFN lowers the integrated Brier score of cause-specific Cox regression by 3.2\\% (better on 10 of 12), and it is better than the single-event SurvivalPFN applied once per cause on all six metrics; the gain over Cox is concentrated on datasets with fewer than 1{,}600 training rows. On single-event survival, the task of SurvivalPFN and SurvPFN, CR-PFN has a lower integrated Brier score than these models on 39 and 38 of 44 datasets, and a 4.4M-parameter version, the size of SurvPFN, keeps this advantage.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

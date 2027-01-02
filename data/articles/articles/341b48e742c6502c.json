@@ -1,0 +1,13 @@
+{
+  "id": "341b48e742c6502c",
+  "title": "Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction",
+  "link": "https://arxiv.org/abs/2612.34701",
+  "description": "arXiv:2612.34701v1 Announce Type: new \nAbstract: FER models for affective human--robot interaction (HRI) are typically large, resolution-hungry, and demographically unaudited. We answer affirmatively with EmoGraphNet. Its building blocks are a landmark-graph GATv2 backbone, dataset bias metrics (ENS, SEI, Cram\\'er's $V$, Ducher's $Z$), and group-balanced resampling, each build on prior work; our contribution is their \\emph{integration} into one deployable system that closes the measure$\\rightarrow$mitigate loop, and the experimental finding that this integration improves fairness and accuracy \\emph{together}. A face becomes a 68-node Delaunay landmark graph processed by GATv2 blocks and a multi-scale fusion readout; at \\textbf{0.19}--\\textbf{0.73}\\,M parameters and \\textbf{37.7}\\,M FLOPs it runs end-to-end in \\textbf{12}--\\textbf{16}\\,ms ($>$60\\,fps), an $8$--$230\\times$ parameter reduction over CNN/Transformer baselines. A demographic bias audit is embedded in training and reported as a per-group reliability artifact. Feeding it back into an intersectional group-balanced sampler is our key result: on FERPlus (EmoGraphNet-L, reweighting exponent $\\alpha{=}0.25$) overall accuracy \\emph{rises} from \\textbf{72.12}\\% to \\textbf{74.39}\\% while the apparent-age accuracy gap is halved (\\textbf{21.98}$\\rightarrow$\\textbf{10.78} points) and apparent gender reaches near-parity, gaining accuracy and fairness together, at a measured cost in macro (balanced) accuracy (\\textbf{64.22}$\\rightarrow$\\textbf{58.95}\\%). The deployed class-balanced model attains \\textbf{57.5}\\%, \\textbf{71.9}\\%, and \\textbf{58.1}\\% overall accuracy on FER2013, FERPlus, and AffectNet-7, and is integrated in an affective robotic-arm case study a complete, auditable, fairness-aware affective HRI system. The code is available at https://github.com/Alamnoor/EmoGraphNet",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

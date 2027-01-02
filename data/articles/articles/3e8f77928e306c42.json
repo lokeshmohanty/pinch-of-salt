@@ -1,0 +1,14 @@
+{
+  "id": "3e8f77928e306c42",
+  "title": "GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy Prediction",
+  "link": "https://arxiv.org/abs/2610.15522",
+  "description": "arXiv:2610.15522v2 Announce Type: replace-cross \nAbstract: Camera-based occupancy prediction estimates scene geometry and semantics from images for robotic perception. Yet dense 3D voxel grids used as intermediate network representations incur substantial computational and memory costs with increasing spatial coverage and resolution. Gaussian primitives offer a promising alternative as each can cover multiple voxels. However, weak training objectives may leave some primitives in empty space, and Gaussian functions alone struggle to model complex boundaries. To address these limitations, we propose Gaussian Neural Field (GNF), a 3D representation jointly parameterized by Gaussians and a coordinate-conditioned neural decoder. Gaussian responses define local feature support rather than analytically determining occupancy. Within this support, the decoder predicts semantic occupancy from query coordinates and aggregated Gaussian features, enabling complex boundaries to be modeled with fewer primitives. Restricting neural decoding to this support reduces unnecessary computation in empty space. We further develop the Gaussian Neural Field Transformer (GNFormer), a streamlined architecture that predicts GNF from camera images and can be trained separately for different scene domains and camera configurations. On Occ-ScanNet, SSCBench-KITTI-360, and nuScenes-SurroundOcc, GNFormer achieves state-of-the-art accuracy and the highest inference speed among single-frame methods while remaining competitive with recent streaming methods.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

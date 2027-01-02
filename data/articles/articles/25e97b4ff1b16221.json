@@ -1,0 +1,14 @@
+{
+  "id": "25e97b4ff1b16221",
+  "title": "NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks",
+  "link": "https://arxiv.org/abs/2612.33253",
+  "description": "arXiv:2612.33253v1 Announce Type: new \nAbstract: Most vision-language-action (VLA) models rely solely on the current observation, failing to capture the non-Markovian nature of long-horizon tasks where identical instructions and current observations demand different actions. Existing representations struggle to unify fidelity, efficiency, and interpretability, because semantic abstractions discard granular recent dynamics, full histories incur prohibitive overhead, and continuous latents remain opaque. In this work, we introduce \\method, a framework that enables VLAs to actively ``take notes'' over long horizons by decoupling memory across timescales and modalities. For short-term memory, we track task-relevant objects online from RGB and annotate their trajectories over only the last action chunk directly on the current image. Grounded in this visual evidence, \\method\\ then progressively updates a three-level structured language memory from recording object motions (Action), checklist progress (Subtask) to termination status (Task). Moreover, because subtask transitions are formulated as explicit text edits, an off-the-shelf external VLM agent can verify completion claims against before-and-after images and rectify errors at test time without retraining the policy. Experimental results demonstrate substantial gains, compared with baseline, improving average success rates from 21.5\\% to 58.5\\% (64.6\\% with external agent verification) across 26 tasks on \\bench, from 65.2\\% to 93.0\\% across 10 tasks on LIBERO-Mem, and from 0\\%--25\\% to 65\\%--90\\% across three memory-dependent tasks on a physical Dobot arm. Project website: https://notevla-proj.github.io/",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

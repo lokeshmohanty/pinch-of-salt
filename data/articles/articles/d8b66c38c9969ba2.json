@@ -1,0 +1,15 @@
+{
+  "id": "d8b66c38c9969ba2",
+  "title": "Why and When Do Transformers Fail to Forecast Time Series In-Context?",
+  "link": "https://arxiv.org/abs/2510.09776",
+  "description": "arXiv:2510.09776v2 Announce Type: replace-cross \nAbstract: Time series forecasting (TSF) remains challenging despite recent efforts to adapt Transformer-based large language models to it. Empirical studies show that even powerful Transformers often fail to outperform simpler linear models, and the theoretical reasons for this gap remain poorly understood. We identify a mismatch in how forecasts respond to the scale of the data: doubling every past value doubles the optimal forecast but multiplies the forecast of one layer of linear attention in our model by eight. To approximate the optimal forecast, attention must estimate and compensate for the scale from the window. For Gaussian data, the resulting excess risk is of order $1/n$ for a single layer with context length $n$ and is bounded below by a term of order $n^{-(3^L-1)/2}$ for $L$ layers. A random scale can make the excess risk a positive fraction of the predictable variance even as $n$ grows. With bounded parameters, one softmax layer without positional encoding has the same first-order lower bound as linear attention. At any fixed depth, the excess risk of softmax attention can stay bounded away from zero when the scale is random. Instance normalization, a token-wise multilayer perceptron (MLP), and softmax attention to fixed positions can mitigate the scale obstruction. For multi-step forecasts produced by Chain-of-Thought rollout, the largest possible improvement over forecasting the mean decays exponentially with the horizon. In experiments on synthetic and real data, attention alone falls behind linear regression, and adding positional encoding or an MLP narrows the gap.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ML"
+  ]
+}

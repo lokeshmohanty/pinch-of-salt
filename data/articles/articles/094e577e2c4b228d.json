@@ -1,0 +1,13 @@
+{
+  "id": "094e577e2c4b228d",
+  "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+  "link": "https://arxiv.org/abs/2612.38997",
+  "description": "arXiv:2612.38997v1 Announce Type: new \nAbstract: Recent advances in multimodal agents have demonstrated strong performance on complex visual reasoning tasks through external tools. However, these tools continuously evolve after deployment, while how agents cope with changes in tool behavior remains underexplored. We study silent tool drift, where interface-preserving behavior changes produce misleading observations without explicit tool warning. To systematically study this problem, we introduce an automated framework that generates and verifies silent drifts from composable primitives grounded in real-world tool conventions. We find that existing agents rarely take corrective actions under drift, even with explicit repair guidance. We propose MMHealAgent, trained with drift-gated Context-Contrastive Self-Distillation (CCSD). We construct privileged context from the base agent's successful recovery trajectories, enabling a frozen self-teacher to provide recovery-oriented guidance to the student. CCSD preserves the original policy's trajectory until recovery is needed, then amplifies the teacher's demonstration-induced preference for corrective actions to promote self-recovery. Across four datasets, MMHealAgent significantly improves the base model under drift while preserving clean-tool performance, without additional inference-time guidance.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

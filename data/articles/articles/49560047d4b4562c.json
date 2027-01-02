@@ -1,0 +1,14 @@
+{
+  "id": "49560047d4b4562c",
+  "title": "LEVEL: Calibrating the LiDAR Elevation Offset to Suppress Vertical Drift in LiDAR Odometry",
+  "link": "https://arxiv.org/abs/2612.34621",
+  "description": "arXiv:2612.34621v1 Announce Type: cross \nAbstract: Vertical drift, the growth of pitch and height errors with travelled distance, is a well-known weakness of LiDAR odometry on road vehicles. Several open-source pipelines rotate the KITTI beams upward by a hard-coded 0.205 deg, but how this intrinsic calibration constant is obtained, how it affects the odometry and whether other sensors require one have not been explained. For spinning multi-beam LiDARs, we show that it compensates an effective elevation offset common to all beams. An offset of 0.05 deg to 0.2 deg bends flat ground into a shallow cone in every scan, which scan-to-map registration converts into a pitch drift of 17 to 35 deg/km per degree of offset. We present LEVEL, a plug-in that removes the offset from the input of an unmodified odometry and determines it at two levels: a sensor value, estimated from the ground cone without poses, inertial data or ground truth, together with tests that detect when it cannot be estimated or is unreliable, and a host value, which refines the sensor value for a given odometry with two runs on one reference sequence. Calibrated on one sequence per sensor, LEVEL recovers the KITTI constant to within 0.006 deg and reduces the mean pitch drift of KISS-ICP and GenZ-ICP from 5.31 and 5.39 to 0.21 and 0.27 deg/km. On 26 test sequences of the Odyssey dataset (128-beam Ouster), for which no correction had been published, the drift falls from 3.10 and 3.33 to 0.26 and 0.38 deg/km and the height error by factors of 9.0 and 13.3; on a Boreas-RT test drive (128-beam Velodyne) the height error falls by factors of 10.8 and 2.0. Four further scan-to-map pipelines follow the same drift law on KITTI. The route dependence of the drift-free value, about 0.01 deg, bounds the accuracy of a constant correction.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.RO",
+    "cs.CV"
+  ]
+}

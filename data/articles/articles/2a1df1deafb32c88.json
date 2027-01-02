@@ -1,0 +1,13 @@
+{
+  "id": "2a1df1deafb32c88",
+  "title": "Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation",
+  "link": "https://arxiv.org/abs/2612.23069",
+  "description": "arXiv:2612.23069v1 Announce Type: new \nAbstract: Generating structured knowledge images, including graphs, charts, and tables in which every node, edge, and axis must be correct, requires hop-level structural grounding that one-shot text-to-image (T2I) models and fixed agentic workflows do not reliably provide. The agentic setting further asks a system to accumulate reusable experience across test-time episodes and to allocate its multi-round inference budget in proportion to task difficulty, yet existing benchmarks evaluate only one-shot quality, and similarity-only skill retrieval tends to collapse to redundant patterns under long-horizon reuse. We propose EvoCanvas, a planner-executor framework whose planner dynamically constructs and refines an image-generation workflow from the query, a retrieved reference skill, and verifier feedback, while the executor carries out the resulting generation and editing steps. At its core, Pareto-aware Reference Skill Retrieval selects non-dominated skills along novelty and utility-induced local competitiveness, and then ranks them by task similarity, which reduces redundant retrieval and retrieval collapse as the skill pool grows across episodes. To evaluate this setting, we introduce VisHop, which spans three structure types, seven subject domains, and multi-hop difficulty, and we assess systems along four complementary axes: hop-level Accuracy, PickScore, episodic AUC (E-AUC) for test-time improvement, and normalized inference cost (NIC). Among open-source and agentic baselines, EvoCanvas reaches the best average Accuracy of 0.59 and E-AUC of 0.61 on VisHop while sitting on the cost-performance Pareto front.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

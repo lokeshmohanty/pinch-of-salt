@@ -1,0 +1,13 @@
+{
+  "id": "17ecf02f538f0e9f",
+  "title": "Zoom Breaks Metric Depth: Zero-Shot Depth Models Read Scale from Content, Not from the Camera",
+  "link": "https://arxiv.org/abs/2612.32398",
+  "description": "arXiv:2612.32398v1 Announce Type: new \nAbstract: Zero-shot metric depth models such as Depth Pro, MoGe and UniDepthV2 are designed to infer the camera from the image itself. We test this with digital zoom, the simplest change of camera, which multiplies the focal length but leaves every distance in the scene unchanged. On NYUv2 a 2x zoom makes these models place the scene closer and raises their depth error by up to 136\\%, and the effect replicates on DIODE, TUM RGB-D and KITTI. We account for the failures with a decomposition in which predicted depth scales with the model's own focal estimate divided by the zoom, times a content term. The camera term explains 73% of the change in depth scale across 20 model-dataset pairs and predicts the behaviour of Depth Anything 3, which we added afterwards. It also separates failures that need different remedies: Depth Pro's focal estimate lags the zoom, and the true focal length largely repairs it; UniDepthV2's depth does not follow its own focal estimate; and MoGe tracks the zoom on standard NYUv2 images but not on other image sources. Neither un-zooming the input nor a geometric calibrator is a general training-free fix. The issue is not hypothetical, since 7-32\\% of 5,000 phone photos we examined are digitally zoomed, and Google Pixel phones store the focal length of the unzoomed image, which the reference loaders of Depth Pro and COLMAP then read. We study the crop-and-resize zoom that phones apply, on four public datasets from six cameras; we have no zoomed photos with measured depth.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

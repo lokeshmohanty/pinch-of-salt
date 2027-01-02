@@ -1,0 +1,14 @@
+{
+  "id": "4d893ccbef0683ed",
+  "title": "Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait",
+  "link": "https://arxiv.org/abs/2612.32483",
+  "description": "arXiv:2612.32483v1 Announce Type: new \nAbstract: Clickbait detection is well studied for text headlines and, more recently, for static thumbnail article pairs. Yet no earlier work asks whether a video's own progression over time gives away a lie, and no one has directly weighed a visual timeline signal against a speech based one for a low resource language. We close this gap with two matched architecture systems for Bangla YouTube clickbait detection. VTCF pairs a title encoder (BanglaBERT) with a Vision Transformer that reads three frames sampled over time, hook, context, and delivery, fusing them through cross modal attention and training in part on a new Temporal Divergence Score (TDS) that captures how much the hook and delivery frames differ. SemanticVTCF, on the other hand, compares the title against an LLM generated summary of the full spoken transcript, guided by an analogous Semantic Divergence Score (SDS). The results make a clear case for looking at video, not just text: VTCF reaches F1=0.9963 on our held out test set, matching a vision only version and comfortably beating a text only baseline (F1=0.9851). The gap widens on a small, deliberately hard subset of videos where the text only model is confidently wrong: VTCF recovers 100% of the cases it can evaluate, while SemanticVTCF manages only 64%. A manual read of the failures traces this gap to one root cause: LLM summarization flattens speech into a neutral register, washing out exactly the production style cues, banners, B roll editing, and channel branding, that visual modeling picks up on directly. This paper presents a comprehensive verification pass, including leakage screening, an isolated title only control, and manual inspection of model inputs. The code is available at: https://github.com/KraKEn-bit/Multi-Modal-Clickbait-Analysis.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CV"
+  ]
+}

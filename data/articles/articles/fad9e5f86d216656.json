@@ -1,0 +1,13 @@
+{
+  "id": "fad9e5f86d216656",
+  "title": "DirectCrowd: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting",
+  "link": "https://arxiv.org/abs/2612.16686",
+  "description": "arXiv:2612.16686v1 Announce Type: new \nAbstract: Anticipating crowd dynamics from historical density maps is challenging due to imperfect observations and uncertain future evolution. Existing deterministic forecasting methods often suffer from over-smoothed density maps with attenuated local density peaks. To overcome this limitation, we propose DirectCrowd, a conditional diffusion framework that reformulates crowd density forecasting as a generative prediction problem, producing future density maps with sharper spatial details and faithful crowd counts. Specifically, we develop DirectDiT, a patch-level conditional diffusion transformer that performs denoising directly in the original high-dimensional density space while predicting clean density maps instead of intermediate noise-related targets. To provide reliable conditions for diffusion, we develop an Adaptive Spatio-Temporal Transformer to jointly model spatial structures and temporal dynamics from visible tokens, followed by a Condition Construction Layer that transforms the resulting sparse representations into dense conditioning signals. Furthermore, we introduce a patch-wise count-aware loss that explicitly enforces local count consistency during diffusion training, complementing the velocity-space training objective for count-faithful density prediction. Extensive experiments on seven large-scale datasets demonstrate that DirectCrowd consistently achieves state-of-the-art performance, reducing the average Jensen-Shannon divergence by approximately 21% compared with the strongest prior method.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

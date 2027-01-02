@@ -1,0 +1,13 @@
+{
+  "id": "e57526b6770c441e",
+  "title": "Vision at the Edge of Compression",
+  "link": "https://arxiv.org/abs/2612.33490",
+  "description": "arXiv:2612.33490v1 Announce Type: new \nAbstract: We show that a compact 2- to 16-byte code per image, obtained from a frozen image embedding via residual k-means, is enough both to search large image collections and to serve as the sole visual input to a vision-language model (VLM). Rather than storing a 1.5 KB embedding or re-running a vision encoder on the raw image for every query, each image is encoded once into a code up to 768x smaller; after that, the language model answers questions directly from those bytes without ever seeing the pixels again. At 2.5 bytes (614x compression), a single large first codebook still preserves the high-level concept of an image, reaching 59.5% ImageNet zero-shot accuracy (78% of the uncompressed embedding) whereas product and additive quantizers at the same size reach at most 22.8%. Below 2 bytes, performance drops sharply, losing about 22 points per half byte removed. Additional residual codebooks progressively refine the representation, and every prefix remains a valid code, so a single stored value supports both coarse category search and finding a specific image. When a LLaVA-style model is conditioned solely on this code, 8 bytes retain 85% of the uncompressed embedding's visual gain over a wrong-image control. Information survives compression in a clear order: scene type emerges at 2 bytes and object identity around 4 bytes, while attributes and counting remain partly lost even at 16 bytes. At web scale, a billion images fit in 2.5 GB plus a shared 1.6 GB codebook instead of 1.5 TB, and a text query can be scored against all of them in seconds.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

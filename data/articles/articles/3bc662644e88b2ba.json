@@ -1,0 +1,14 @@
+{
+  "id": "3bc662644e88b2ba",
+  "title": "A Place to Think: The Reasoning Workspace of Video Generators",
+  "link": "https://arxiv.org/abs/2612.32314",
+  "description": "arXiv:2612.32314v1 Announce Type: cross \nAbstract: Video generators can solve mazes, fill in Sudoku grids and continue physical scenes, but nobody tells them where to think. Between the first frame, which presents the problem, and the last, which shows its answer, the network is free to compute whatever it needs. Our hypothesis is that a pretrained video generator grows a reasoning workspace: a band of blocks that works out what the first frame does not show, a route or a future, and passes the rest of the network a plan to draw. We track how well we can decode a plan across blocks, denoising steps and latent frames. We see it form in a band of middle blocks at the first denoising step. Utilizing a Jacobian lens, we find that the workspace decodes into textual concepts describing the dynamics of the scene. It infers what no frame shows, and the generator follows it: write another plan into the workspace, and another video comes out. We augment the workspace with more compute, by looping it or by giving it more tokens, and we distill an algorithm into it: looping increases task solving, more tokens help more modestly, and teaching every pass one stage of an algorithm helps further. Video generators carry a place to think, and it can be given more compute and a method.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

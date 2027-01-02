@@ -1,0 +1,14 @@
+{
+  "id": "9ae802e8ef1ac3c2",
+  "title": "Padong: Continuous-Time Wave Sequence Architecture for Asynchronous Trajectories and Oscillatory Systems",
+  "link": "https://arxiv.org/abs/2612.38462",
+  "description": "arXiv:2612.38462v1 Announce Type: cross \nAbstract: Real-world continuous trajectories and oscillatory signals unfold over asynchronous physical time, yet prevailing sequence architectures either assume a rigid discrete clock or incur heavy sequential latency from iterative numerical differential equation solvers. To attack these conceptual limitations, we introduce Padong (pronounced pah-dohng), a solver-free continuous-time wave sequence architecture for asynchronous trajectories and oscillatory systems. Within each layer, non-local damped wave interference (PadongInterference) propagates phase-resonant signals across arbitrary elapsed gaps $\\Delta\\tau_{ij} = \\tau_i - \\tau_j$, while consecutive associative wave integration (DAWINLinear) advances local quadrature states in $\\mathcal{O}(\\log L)$ parallel depth. Theoretically, we prove that standard rotary position embedding (RoPE) attention logits emerge identically as the frictionless, uniform-grid boundary limit ($\\gamma_h \\to 0^+$, $\\tau_i = i$) of Stage 1 damped wave interference, and we establish strict continuous-time causality and bounded wave-state stability under positive minimum sampling intervals. Across 12 parameter-matched benchmark tasks (10 seeds) against nine comparators and ablations---Padong-Linear, Padong-Undamped, DAWIN-Transformer, Time-Transformer, RoPE-Transformer, ContiFormer, GRU-D, Mamba, and S5---Padong achieves the lowest error on real-world pedestrian motion forecasting (0.1710 ADE, 10/10 seed wins over all 7 external comparators, $p < 0.001$) and out-of-range damped oscillator extrapolation (0.4028 NRMSE), preserves long-horizon ($L = 512$) wave recall (0.1378--0.1525 NRMSE), exhibits strong $\\Delta t$-intervention sensitivity (+529.98% error shift vs. +0.13% on a $\\Delta t$-irrelevant control), and accelerates $L = 4,096$ forward inference by 2.98x over ContiFormer (with 66.6% lower peak VRAM) and 9.43x--30.04x over reference PyTorch recurrences.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

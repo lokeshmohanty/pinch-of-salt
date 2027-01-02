@@ -1,0 +1,13 @@
+{
+  "id": "a5121d986d0c44f8",
+  "title": "A Capability-Context View of Joint LLM Selection and Retrieval",
+  "link": "https://arxiv.org/abs/2612.00339",
+  "description": "arXiv:2612.00339v2 Announce Type: replace \nAbstract: Large language models (LLMs) increasingly power agentic workflows that adapt to specialized tasks on the fly by retrieving reusable skills, repository guides, and domain procedures. Because calling a frontier model at every step makes sustained execution prohibitively expensive, modern deployments route requests across cheaper and frontier LLMs while loading context. Most existing systems decouple these decisions by selecting the LLM from the request alone before loading top-ranked context. Yet capability and context interact non-monotonically: the same skill or formula that unlocks a cheap LLM can mislead a stronger one, reversing which model is cost-optimal. Meanwhile, training a joint policy breaks down on evolving libraries where new skills arrive with zero execution history. To bridge this gap, we propose Knowcap, a joint decision framework coupling LLM selection and retrieval around any unmodified router and retriever with documents intact. By capturing model-specific sensitivity and characterizing unseen documents, Knowcap converges toward the cost-optimal pair without per-document retraining. Across single-step tasks and unseen multi-step agent workflows, Knowcap preserves 98% of frontier quality in most pools at 1.2 to 4.2 times lower cost. At matched cost, it gains up to 17.5 points over a router library's top query-only router and outperforms document-aware routing across budgets on most procedure tasks.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

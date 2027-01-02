@@ -1,0 +1,13 @@
+{
+  "id": "a889efb3201c5f1c",
+  "title": "eTransUNet: Enhancing Encoder-Decoder Segmentation with Progressive Transformers and Adaptive Attention Mechanism",
+  "link": "https://arxiv.org/abs/2612.32910",
+  "description": "arXiv:2612.32910v1 Announce Type: new \nAbstract: Medical image segmentation remains challenging when target structures exhibit large variability in shape, size, and texture. Pure convolutional architectures struggle to model long-range spatial dependencies, while Transformer-based methods incur substantial computational overhead and often discard fine local detail. Existing hybrid designs such as TransUNet confine self-attention to a single bottleneck stage, limiting global context integration throughout the network. We propose eTransUNet, a hybrid CNN-Transformer encoder-decoder architecture that progressively integrates Transformer layers at deeper encoder stages where spatial resolution is reduced, while preserving efficient convolutional processing at early high-resolution stages. In the encoder, we introduce the enhanced inverted residual (e-iRes) block, which employs multi-kernel depthwise convolution with a novel Content-Adaptive Kernel Selection (CAKS) mechanism that dynamically weights different receptive-field branches based on input content. In the decoder, we propose the Content-Adaptive Residual Attention (CARA) block, combining efficient linear attention with channel-spatial recalibration on learned e-iRes features, complemented by Residual Attention Gates for selective skip-connection gating. Experiments on six public datasets show that eTransUNet consistently outperforms the selected baselines under a unified evaluation setting.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

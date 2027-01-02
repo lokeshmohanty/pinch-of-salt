@@ -1,0 +1,14 @@
+{
+  "id": "0c3833c3ec03df02",
+  "title": "Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding",
+  "link": "https://arxiv.org/abs/2612.30611",
+  "description": "arXiv:2612.30611v1 Announce Type: cross \nAbstract: LLM unlearning aims to remove sensitive or copyrighted knowledge introduced during pretraining without full retraining. However, prior work shows that limited post-unlearning updates may recover supposedly forgotten content. We investigate the mechanism behind this reversibility by tracing target-related signals across layers during generation. Our analysis reveals a clear rise-and-fall pattern in late layers: the target signal builds through late-intermediate layers and peaks just before the final layer, only to be sharply suppressed at the final decoding step. This superficial unlearning effect exposes an inference-time recovery channel. Motivated by this abrupt reversal, we introduce Inter-Layer Guidance Decoding (IGD), which recovers target information by reusing pre-suppression evidence at inference time without parameter updates. We further observe a central-concept recall pattern, with shared target-related concepts emerging in intermediate layers. Building on this observation, we introduce IGD with Concept Injection (IGD-CI) to amplify the intermediate signal and further improve recovery. Experiments across three benchmarks and diverse unlearning paradigms show gains of up to 13.6 percentage points for IGD-base and a further 27.3 points for IGD-CI on Harry Potter. Strong results on TOFU and WMDP support layer-wise inference-time recovery as a practical attack surface for LLM unlearning.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-21T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

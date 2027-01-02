@@ -1,0 +1,14 @@
+{
+  "id": "61e0fc63a04c050c",
+  "title": "Challenges and Limitations of GANs and Diffusion Models in Wearable Physiological Time Series Generation",
+  "link": "https://arxiv.org/abs/2505.14206",
+  "description": "arXiv:2505.14206v3 Announce Type: replace-cross \nAbstract: Wearable physiological time-series (TS) data are increasingly used in AI-powered human sensing for continuous health and well-being monitoring. However, privacy, ethical, and practical constraints limit data availability. Synthetic TS generation offers a promising solution to data scarcity, yet existing models are often evaluated under narrow settings that fail to capture real-world complexity. This study critically analyzes state-of-the-art generative TS models, focusing on multimodality, long-range temporal dependencies, and class-based conditioning. We investigate Generative Adversarial Networks (GANs) and Denoising Diffusion Probabilistic Models (DDPMs), introducing a modality-agnostic evaluation framework covering distributional fidelity, temporal coherence, diversity, and downstream utility. Experiments use three wearable affective computing datasets for joint synthesis of two heterogeneous signals: ECG and EDA. DDPMs achieve the best overall performance, with BioDiffusion ranking first across almost all quality metrics in 5 of 6 dataset-signal pairs, while Transformer-based GANs remain competitive in selected cases. Synthetic ECG is consistently less realistic than EDA, with differences in maximum mean discrepancy and discriminative scores reaching 23-50 percentage points (pp) and 11-23 pp, respectively. Training exclusively on synthetic data reduces AUC by up to 22.4 pp relative to real-data training, whereas BioDiffusion limits degradation to 6.2 pp. Data augmentation yields marginal gains (+3 pp at best), with no statistically significant improvements over conventional baselines. These findings highlight challenges in wearable physiological TS synthesis and motivate advances in multi-scale temporal modeling, multimodal learning, TS-aware optimization, and richer semantic conditioning.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

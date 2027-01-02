@@ -1,0 +1,13 @@
+{
+  "id": "fe957596956f5388",
+  "title": "SplatShot: Replacing People in 3D Gaussian Splatting Scenes from a Single Photo",
+  "link": "https://arxiv.org/abs/2606.01493",
+  "description": "arXiv:2606.01493v3 Announce Type: replace \nAbstract: Editing a person in a captured 3D scene from a single reference image must transfer the reference person's appearance while preserving the original pose, the surrounding scene, and cross-view consistency. Text-guided 3D Gaussian Splatting (3DGS) editors struggle to reproduce a specific identity, and image-guided 2D editors produce inconsistent results across views. We present SplatShot, a training-free framework that couples 2D editing and 3D fitting throughout diffusion denoising. At each denoising step, we fit the person's Gaussians to predicted clean views, then use photometric feedback from their re-renderings to guide subsequent denoising. A forward-noise-aware blending strategy combines predicted noise with the noise added at initialization to provide cleaner supervision for early-step 3DGS fitting. The same pipeline handles head and whole-person replacements. On real captured scenes, SplatShot improves reference-identity similarity from 0.078 for the strongest baseline to 0.658, while substantially reducing similarity to the original identity. On studio head captures with 100 reference identities, it achieves the highest cross-view identity consistency, lowest landmark error and best image-quality scores among the evaluated methods. Code is available at https://github.com/hliang2/SplatShot",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

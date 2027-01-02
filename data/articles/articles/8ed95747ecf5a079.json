@@ -1,0 +1,15 @@
+{
+  "id": "8ed95747ecf5a079",
+  "title": "Person Detection from a GenX320 Event Camera on a Cortex-M7: In-Sensor Processing and Event-Driven Execution",
+  "link": "https://arxiv.org/abs/2612.32794",
+  "description": "arXiv:2612.32794v1 Announce Type: cross \nAbstract: Always-on person detection requires a sensor and a low-power processor. An event camera reports only the pixels that change brightness, and a microcontroller can read the Prophesee GenX320 directly. We used the GenX320 sensor and an STM32F746 (Cortex-M7, 216 MHz) to detect people in real time and update its results 3.5 times per second. No dataset existed for this sensor. We therefore showed annotated videos on a monitor in front of the sensor and mapped their boxes onto the recorded events. The resulting dataset, N-People, has 172k labeled event images. Using event-driven execution with trained thresholds, a run took 26% less time while maintaining the same accuracy. We compared accuracy against the runtime and energy for input sizes from 96 to 224 pixels. When nothing moved, the sleeping core and the sensor's activity map lowered the measured power of the whole board from 1.65W to 1.26W. The dataset, the firmware, and all tools are public.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "eess.IV"
+  ]
+}

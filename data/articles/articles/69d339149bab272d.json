@@ -1,0 +1,13 @@
+{
+  "id": "69d339149bab272d",
+  "title": "Beyond Spatial Smoothing: Aligning Transcriptomic Heterogeneity for Gene Expression Prediction from Histopathology",
+  "link": "https://arxiv.org/abs/2612.23156",
+  "description": "arXiv:2612.23156v1 Announce Type: new \nAbstract: Predicting spatial gene expression from histopathology offers an accessible alternative to spatial transcriptomics, yet preserving transcriptomic heterogeneity remains challenging. Recent methods combine pathology foundation model (PFM) features with contextual modeling to improve expression prediction. However, pretrained features may underrepresent transcriptomic differences between spots, while aggregation of overlapping neighborhood context can further weaken these differences. We introduce FRECKLE, which integrates regionally pooled patch tokens with global CLS embeddings from a frozen PFM to capture fine-grained morphology. Before global contextual aggregation, a KL-divergence objective aligns inter-spot feature similarity distributions with targets derived from measured expression correlations, encouraging transcriptionally meaningful representations. Distance-aware global attention and a regression head then predict the spatial gene expression. Experiments on ST-Net, HER2ST, and SCC demonstrate state-of-the-art gene expression prediction and improved preservation of inter-spot transcriptomic heterogeneity. Experiments across multiple PFMs further support the applicability of FRECKLE beyond a single encoder. Our code is available at https://github.com/MAGIC-AI4Med/FRECKLE.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

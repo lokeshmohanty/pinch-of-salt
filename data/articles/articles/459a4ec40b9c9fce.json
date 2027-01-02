@@ -1,0 +1,13 @@
+{
+  "id": "459a4ec40b9c9fce",
+  "title": "Evaluating ImageNet Xception and Radial Fourier Features alongside Frozen CLIP for Deepfake Detection",
+  "link": "https://arxiv.org/abs/2612.12587",
+  "description": "arXiv:2612.12587v1 Announce Type: new \nAbstract: Frozen pretrained features support deepfake detection, but evaluating additional descriptors requires separating their contribution from changes in the classifier. We examine ImageNet Xception features and radial Fourier power spectra alongside frozen Contrastive Language-Image Pre-training (CLIP) features. Multi-Domain Feature Fusion (MDFF) trains a classification head over cached descriptors, including CLIP ViT-B/32 features. Comparisons with single-descriptor and concatenation baselines use 191,876 frames from the FaceForensics++ group, Celeb-DF, Deepfake Detection Challenge and Human-Indistinguishable Deepfake datasets, with one split by video or still image and three training seeds. Input-suppression diagnostics use one seed; leave-one-dataset-out tests use three seeds to examine transfer. Macro area under the receiver operating characteristic curve (AUC), averaged equally across dataset groups, is $0.882\\pm0.006$ for MDFF and $0.876\\pm0.001$ for CLIP-only; $\\pm$ denotes population seed standard deviation. The ordering reverses in one seed; MDFF has lower frame-weighted accuracy and pooled F1. On seed 42, supplying only CLIP features to the larger MDFF head yields macro AUC $0.018$ above the dedicated CLIP-only head. CLIP-containing configurations score lower in macro AUC with Xception supplied and higher with the radial spectrum. Mean excluded-dataset AUC is $0.669$ for MDFF and $0.659$ for CLIP-only. The small full-model margin does not establish a benefit from adding descriptors. The findings remain exploratory because some final test videos had already informed preliminary tuning, sampling was selected after test inspection, and input conditions differed in dropout exposure.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

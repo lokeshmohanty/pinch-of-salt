@@ -1,0 +1,14 @@
+{
+  "id": "15c47af0f7bdad3d",
+  "title": "Geometry-Gated Selective Curation at the Edge: A Deployed Multi-Camera Pipeline for Smart Road-Infrastructure Surveys",
+  "link": "https://arxiv.org/abs/2612.24454",
+  "description": "arXiv:2612.24454v1 Announce Type: new \nAbstract: Smart-city road-infrastructure monitoring depends on imagery gathered by survey vehicles, yet a rig that records continuously yields terabytes per day of which almost nothing is useful. A conventional NVIDIA DeepStream pipeline compounds this: it batches every sensor through continuous inference, writes every detection to disk, and reads frames only after the on-screen display has burned bounding boxes into the buffer. We instead move selection into the acquisition loop at the edge. A foveated cross-camera trigger uses a wide field-of-view detector to fire a co-mounted narrow-view 4K camera only when a target is fully framed and large enough, decoding it on 1.2 percent of frames rather than saturating the GPU. A four-stage curation cascade stores 35.5 percent fewer images than per-detection saving. A dual-branch graph tapped before the overlay yields clean, geotagged pixels. Deployed on a Jetson AGX Orin, the system curated 2,714 anomaly records into 1,750 images at 43- 58 W.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

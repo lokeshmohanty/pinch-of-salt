@@ -1,0 +1,13 @@
+{
+  "id": "d16e239109855d7c",
+  "title": "PathoPrime: Priming a compact encoder with pathology features for semi-supervised colorectal gland instance segmentation",
+  "link": "https://arxiv.org/abs/2612.32765",
+  "description": "arXiv:2612.32765v1 Announce Type: new \nAbstract: Gland instance segmentation in haematoxylin and eosin (H\\&amp;E) histology makes the architecture of colorectal adenocarcinoma measurable, but annotating every gland is slow, and semi-supervised segmenters still initialise their encoders with natural-image (ImageNet) weights. Pathology foundation models offer richer tissue representations, but using them as backbones or as training-time teachers adds a large network at inference or at every training step. We propose \\Method{}, a label-free method that transfers the knowledge of a frozen pathology foundation model into the encoder of a compact semi-supervised segmenter once, before segmentation training. A ResNet34 encoder learns to predict frozen Phikon-v2 features of unlabelled tissue crops from block-masked views at its two deepest stages. The primed encoder initialises an unchanged semi-supervised learner, so the deployed context-encoder network (CE-Net) keeps its original size and inference cost. On the public GlaS and CRAG datasets, priming raised the gland-interior intersection over union (IoU) of a linear probe on the frozen encoder from \\ProbeCRAGIN\\% to \\ProbeCRAGOurs\\% on CRAG before any annotation was used. With one eighth of the images labelled, it improved the test object-level F1 score of bidirectional copy-paste (BCP) by \\TestDMeanAbs{} points over 16 paired runs (95\\% confidence interval 0.28 to 1.54), with the gain concentrated on CRAG (\\TestDCRAGMeanAbs{} points; 0.56 to 2.07) and not significant on GlaS. Priming also improved other semi-supervised learners and stabilised their training. Training-dynamics and error analyses suggest that the benefit acts mainly through cleaner early pseudo-labels, and instance post-processing affected benchmark results far more than initialisation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

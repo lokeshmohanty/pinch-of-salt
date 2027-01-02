@@ -1,0 +1,14 @@
+{
+  "id": "9f7ff827b110b2aa",
+  "title": "Counting photographs, not images: Duplicate-aware evaluation of deep learning for skin disease classification",
+  "link": "https://arxiv.org/abs/2612.33891",
+  "description": "arXiv:2612.33891v1 Announce Type: cross \nAbstract: Skin disease classifiers often do worse on new images than their reported accuracy suggests, and a common reason is copies of the same image on both sides of the train-test split. We audited a public five-class dataset of acne, hyperpigmentation, nail psoriasis, Stevens-Johnson syndrome/toxic epidermal necrolysis and vitiligo (9,548 images) and found that it holds only 341 photographs, each stored with 27 augmented copies. None of the eight published studies and reports that train classifiers on it reports this. Every study that describes its split divided images, not photographs, and six report 95-99.9% accuracy. We grouped images by source photograph and scored original photographs only. Scored against the filenames, neither perceptual hashes nor pretrained or copy-detection embeddings kept any photograph together with all its copies. Trained on an image-level split, three models scored 99.5% on their own test photographs but 86.4% on unseen photographs; split by photograph, the two agreed within a few points, and the overstatement grew with the share of test photographs whose copies were in training. We then compared a compact convolutional network, seven frozen ImageNet backbones and a three-model ensemble with five-fold grouped cross-validation. On 45 held-out test photographs, the best model in cross-validation (ResNet50) reached 86.7% accuracy (95% CI 75.6-95.6) and the ensemble 88.9% (80.0-97.8). No architecture was significantly better than another, though a test set this small detects only large differences. Referring the 20% most uncertain cases by the ensemble's softmax entropy raised its accuracy on the rest from 88.9% to 94.4%, and adding Monte Carlo dropout made no detectable difference. Accuracies from image-level splits of this dataset are likely to be inflated by recognition of photographs seen in training, and datasets released in pre-augmented form should say so.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

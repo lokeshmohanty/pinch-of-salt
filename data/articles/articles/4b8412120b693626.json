@@ -1,0 +1,13 @@
+{
+  "id": "4b8412120b693626",
+  "title": "DentUnity: One Deduplicated Dataset to Train and Evaluate Dental Classification, Detection and Segmentation",
+  "link": "https://arxiv.org/abs/2612.03671",
+  "description": "arXiv:2612.03671v1 Announce Type: new \nAbstract: Dental AI has no clean, multi-task dataset that can both train and evaluate models. Public data are scattered over single-task releases, and their splits leak copies of test images into training. We introduce DentUnity, a unified dataset for training and evaluating dental classification, detection and instance segmentation models on intraoral photographs and panoramic radiographs. DentUnity holds 10,456 distinct images with 64,226 annotations in four tasks, mapped to one taxonomy of 36 clinical concepts, with ready-to-train splits in standard formats. To our knowledge, it is the first dental dataset with one harmonised taxonomy across tasks and modalities, and the first whose splits are drawn over copy lineages jointly for every task, so no test image of any task has a detected copy in any task's training data. We contribute (i) a unified multi-task training set and taxonomy, (ii) copy-lineage-clean evaluation splits, (iii) a leakage audit of the source releases, and (iv) reference models for every task, trained only on copy-lineage-disjoint splits. The audit shows why clean splits matter: 96.1% of the official panoramic test images are copies of training images, 28.5-91.0% of the test images of a hash-deduplicated intraoral split still have a copy in training, depending on how strictly copies are linked, and leaked splits inflate classification macro-AP by 9.4 points and detection mAP slightly (+0.8). Our reference models reach 83.3 macro-AP on classification, significantly above fine-tuned networks alone, 14.8 and 14.1 mAP on intraoral and panoramic detection, and 8.7 mask mAP on segmentation. As training data, DentUnity points to a +2.6 mAP gain on the external DENTEX benchmark over standard pretraining (two seeds, 50 images). We release the build kit, splits, code and baselines.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

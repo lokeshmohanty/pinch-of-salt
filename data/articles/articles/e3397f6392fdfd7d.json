@@ -1,0 +1,15 @@
+{
+  "id": "e3397f6392fdfd7d",
+  "title": "Who Writes the License? Tool Defaults Obscure Model Use Restrictions on Hugging Face",
+  "link": "https://arxiv.org/abs/2605.24383",
+  "description": "arXiv:2605.24383v2 Announce Type: replace \nAbstract: Developers share fine-tuned, quantized, and merged models on Hugging Face. Licenses such as Llama's impose use restrictions that derivatives must pass downstream. Yet many derivatives list a different license or none, hiding the restrictions from downstream users and compliance tools. Prior studies attribute these licenses to developers' choices, not to the tools that write model cards. We investigate how these tools affect whether derivatives disclose their parent models' licenses. We analyze 2.1 million Hugging Face models, trace card-writing tools for derivatives with explicit parent references, audit 16 tools, study a TRL template change as a natural experiment, and test four license-reporting tools. Four widely used tools---Unsloth, PEFT, TRL, and mergekit---ignore parent licenses, and most models retain their defaults. These tools account for three quarters of derivatives that fail to disclose their parents' use-restrictive licenses and one quarter of those derivatives' downloads. After TRL stopped copying parent licenses, disclosure among models from its affected trainers fell from 94.3% to 12.2%, compared with 95.9% to 88.8% for models using an unchanged template. None of the license-reporting tools tested checks parent licenses. To conclude, the tools used to create derivative models strongly influence whether downstream users can see the original license restrictions, and targeted fixes could preserve use restrictions across large numbers of derivatives. We derive implications for tool maintainers, platforms, licensors, developers, and researchers.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CY",
+    "cs.SE"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "334b0b8f58ac1b8a",
+  "title": "Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation",
+  "link": "https://arxiv.org/abs/2612.16780",
+  "description": "arXiv:2612.16780v1 Announce Type: new \nAbstract: Image geolocation infers an image's geographic location via visual and semantic scene cues. Recent large vision-language model (LVLM) advances have enabled generative geolocation through multimodal understanding and textual reasoning. However, existing LVLM-based methods only optimize location predictions at the output level, with no explicit mechanism to align latent representations with geographic space's continuous, hierarchical structure. This leads to geographically inconsistent feature distributions: spatially adjacent locations may not be proximate in latent space. To address this, we propose GeoSACRL, a spatially-aware contrastive representation learning framework that aligns LVLM latent representations with real-world geography for image geolocation. GeoSACRL has two core components: a geographic contrastive learning module and a topology-aware GRPO optimization strategy. The former explicitly structures LVLM representations via distance-aware soft supervision and reward-aware representation weighting, preserving real-world geographic relations in latent space. The latter further optimizes structured localization outputs using a composite reward function integrating format consistency, administrative hierarchy, and continuous spatial distance feedback, providing coarse-to-fine geographic prediction supervision. The two components jointly enhance latent geographic consistency and output-level localization accuracy. Extensive experiments on three benchmarks (IM2GPS3K, YFCC4K, MP16-Reason-Test) show GeoSACRL consistently outperforms retrieval-free and SFT-based baselines. Further analysis verifies learned latent representations align better with real-world geographic distances, confirming the value of explicitly embedding spatial topology into LVLM-based geolocation.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

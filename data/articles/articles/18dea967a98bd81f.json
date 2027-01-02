@@ -1,0 +1,14 @@
+{
+  "id": "18dea967a98bd81f",
+  "title": "Phantom Robustness: Gradient Evaluations Give False Assurance for Motion-Vector Detectors of AI-Generated Video",
+  "link": "https://arxiv.org/abs/2612.06432",
+  "description": "arXiv:2612.06432v1 Announce Type: cross \nAbstract: Platforms screen uploads with detectors of AI-generated video, which adversaries evade by altering clips. Detectors that read a video codec's motion vectors are cheap enough to screen every upload. Their robustness is measured with gradient attacks through a differentiable proxy of the codec. We show that this evidence gives false assurance. On the motion-vector branch of a recent detector, the standard evaluation reports that 50% of flagged clips stay flagged when each pixel may change by one gray level. A search that reads only the scores leaves 14% with 1,000 uploads per clip, and all our attacks leave 0%. The cause is the proxy's direction. On this detector, every proxy that we built lowers the score about as much as its negation, so each checked clip is a lottery ticket. The gap follows the proxy, not the codec. It appears on a differentiable detector given an equally poor proxy, and it vanishes on a quantizing detector with an accurate proxy. If a platform parses uploads instead of re-encoding them, choosing the encoder's settings evades 48% to 100% of flagged clips without optimization. Our odds test measures a proxy's direction before any attack, with about 330 queries per clip. Its verdicts, frozen in advance, held on two detectors. A robustness number measured through a proxy is only as trustworthy as the proxy's direction. Code and weights: https://github.com/KurbanIntelligenceLab/phantom",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.CV"
+  ]
+}

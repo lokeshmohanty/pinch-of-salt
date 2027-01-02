@@ -1,0 +1,15 @@
+{
+  "id": "162e361bcc6b9e24",
+  "title": "MetaphorStar: Image Metaphor Understanding and Reasoning with End-to-End Visual Reinforcement Learning",
+  "link": "https://arxiv.org/abs/2602.10575",
+  "description": "arXiv:2602.10575v2 Announce Type: replace-cross \nAbstract: Visual metaphors admit many valid explanations, making it difficult to verify a model's interpretation during reinforcement learning. We introduce MetaphorStar, an end-to-end visual reinforcement learning framework that decomposes a reference interpretation into true-false propositions about what an image depicts and what it implies. Each training example pairs one image with one proposition. Our method, MetaphorGRPO, rewards answer correctness and format without a learned reward model or an online judge. We construct the MetaphorQA training sets and the image-disjoint MetaphorBench test set from II-Bench. On MetaphorBench, an item counts as correct only if the model answers every proposition correctly. Training on 984 propositions from 100 images raises Qwen2.5-VL-7B's strict accuracy from 28% to 70%. On a separate pool of 1,236 held-out entries, accuracy rises from 39.4% to 71.9%. The gains extend to multiple-choice and open-style questions unseen in training, as well as to GoFigure and the Chinese benchmark CII-Bench. In a comparison with 32 baselines, MetaphorStar-32B ties for the highest strict accuracy and achieves the highest observed open-style score, while the strongest proprietary models remain ahead on multiple-choice questions. In our experiments, supervised warmup on distilled rationales reduces policy entropy and lowers accuracy relative to direct reinforcement learning. Model weights, datasets, and code are available at https://metaphorstar.github.io/.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CY"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "e5a0076f1e43f2ce",
+  "title": "Small Generative Models Learn Better in Latent Coordinates Shaped by Large Ones",
+  "link": "https://arxiv.org/abs/2612.34467",
+  "description": "arXiv:2612.34467v1 Announce Type: new \nAbstract: A frozen visual tokenizer often serves generative models of different sizes. We adapt its latent coordinates without changing reconstruction. During joint training, a model's prediction errors shape an invertible linear interface with 295K degrees of freedom. On class-conditional ImageNet $256\\times256$ with RAE-DINOv2 latents, DiT-B spends one eighth of its budget shaping the interface and continues training on the frozen coordinates. Under velocity prediction, its FID-50K falls from 22.94 to 20.81 at equal total training compute. Should each model then shape its own coordinates? For DiT-S, whose width is half the token dimension, self-shaping gives an FID-50K of 55.65, compared with 56.84 without an interface. With the same training budget, DiT-S reaches 43.34 in coordinates shaped by DiT-B. We therefore propose CALI (Capacity-Aware Latent Interface), which transfers a frozen interface from a wide model to a narrow one. With clean-latent prediction, DiT-S scores 27.32 without an interface, 25.36 with self-shaping and 22.82 with CALI. Under velocity prediction, errors in the directions DiT-S cannot output account for about two thirds of its loss but matter little for its samples. Yet its own interface stretches low-variance directions where these errors are large. Among the remaining directions, DiT-S errs most along high-variance ones, as does DiT-B. The interface shaped by DiT-B stretches these directions, helping DiT-S capture more of their variation and reduce its average prediction error there. A narrow model's own errors can thus mislead the adaptation of its coordinates, while a wider model's errors reveal which directions it benefits from stretching.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

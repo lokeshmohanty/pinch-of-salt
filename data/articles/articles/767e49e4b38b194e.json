@@ -1,0 +1,13 @@
+{
+  "id": "767e49e4b38b194e",
+  "title": "SPAN: Salient Point-Guided Supervision for Zero-Shot Video Moment Retrieval",
+  "link": "https://arxiv.org/abs/2612.12777",
+  "description": "arXiv:2612.12777v1 Announce Type: new \nAbstract: Zero-Shot Video Moment Retrieval (ZSVMR) aims to localize query-relevant moments in raw videos without manual temporal annotations for training. Existing approaches typically exploit vision-language models (VLMs) to generate pseudo temporal boundaries for training or to perform dense frame-level similarity matching at inference. Both paradigms require fine-grained temporal signals from VLMs despite their limited ability to model inter-frame relations, yielding noisy supervision or inefficient matching. In this work, we revisit what VLMs can reliably contribute to ZSVMR and propose the Salient Point-guided Alignment Network (SPAN). Our key insight is that, while VLMs struggle to infer complete moment boundaries from temporal transitions, they are better suited to identifying representative timestamps and capturing their visual semantics. SPAN therefore shifts the supervisory interface from noisy pseudo intervals to more reliable point-caption pairs. Specifically, its Salience-Aware Point Miner identifies salient timestamps and captions them to form point-caption pairs; its Temporal-Semantic Point Refiner refines these pairs through semantics-preserving linguistic alignment and intra-video temporal consolidation; and its Point-Guided Localization Module transfers the refined pairs as temporal and semantic priors to a weakly supervised localizer, which predicts complete intervals. Experiments on Charades-STA and ActivityNet Captions demonstrate the effectiveness of SPAN and validate the benefit of pseudo-point supervision for ZSVMR. Codes are available at https://github.com/ticatt/SPAN",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

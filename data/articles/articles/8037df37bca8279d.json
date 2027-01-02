@@ -1,0 +1,13 @@
+{
+  "id": "8037df37bca8279d",
+  "title": "MSS-Trans-Net: Multitask semi-supervised learning with transformer-based network for breast cancer diagnosis in ultrasound scans",
+  "link": "https://arxiv.org/abs/2612.33036",
+  "description": "arXiv:2612.33036v1 Announce Type: new \nAbstract: Breast ultrasound lesion analysis is complicated by speckle, low contrast, and variable lesion morphology, and most deep learning methods treat lesion segmentation and diagnostic classification as separate problems. We propose MSS-Trans-Net, a segmentation-prioritized multitask framework that couples label-free appearance learning with lesion-level and image-level supervision. A shared hybrid CNN-transformer encoder feeds four branches: masked-image reconstruction, lesion segmentation, diagnostic classification, and auxiliary relative-area regression. Self-supervised learning (SSL) first adapts ImageNet-initialized features by reconstructing masked patches of training images with annotations withheld, including normal images. Semi-supervised multitask learning (SML) then optimizes all four branches jointly, with segmentation as the primary objective and reconstruction retained as an auxiliary signal. The framework is compared with 15 locally trained segmentation baselines and an adapted SSMT-Net on the Breast Ultrasound Images (BUSI) dataset under five-fold evaluation with shared test partitions, supported by component ablation and an unmasked-reconstruction control. Cross-dataset behavior is examined on a patient-disjoint BUS-BRA test set under direct transfer, limited-target fine-tuning, and full target training. MSS-Trans-Net achieves the highest mean overlap among the compared methods on BUSI and under full BUS-BRA training, reaching 86.42% and 92.59% Dice similarity coefficient, respectively, alongside 97.44% three-class accuracy on BUSI. Each ablation step improves segmentation, masked reconstruction outperforms its unmasked control, and BUSI-trained models achieve the strongest overlap without target training. These results suggest that coordinating appearance, extent, and diagnostic learning can improve breast ultrasound lesion delineation and cross-dataset generalization.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

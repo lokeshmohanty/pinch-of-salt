@@ -1,0 +1,13 @@
+{
+  "id": "582ef6c4d8aff3f9",
+  "title": "VoxLQ: Longitudinal Brain MRI Interpolation with Actual Follow-Up Intervals and Native 3D Quadratic Deformation",
+  "link": "https://arxiv.org/abs/2612.02957",
+  "description": "arXiv:2612.02957v1 Announce Type: new \nAbstract: Missing scans in longitudinal MRI follow-up studies of Alzheimer's disease disrupt the continuous observation of subject-specific brain structural evolution. Accurately reconstructing these scans poses two key mismatches. At the temporal level, conventional frame interpolation assumes uniformly spaced observations, whereas longitudinal MRI is acquired at irregular follow-up intervals, creating a mismatch between the assumed and actual temporal coordinates. At the spatial level, slice-wise motion modeling introduces a mismatch between two-dimensional motion representations and three-dimensional anatomical evolution. To address these challenges, VoxLQ is introduced as a native 3D quadratic deformation interpolation framework driven by actual follow-up intervals. It formulates motion estimation from four observed scans as 3D anatomical trajectory estimation on a continuous time axis. The two scans outside the target interval provide evidence of local second-order changes. Using the actual follow-up intervals, Lagrange interpolation constructs bidirectional deformation priors for the target time. A temporally conditioned native 3D refinement network then adaptively corrects these priors, followed by voxel-wise fusion to synthesize the target image. Under a unified evaluation protocol on a subject-disjoint ADNI test set, VoxLQ achieves the best reconstruction performance among the evaluated methods, reducing MSE by 10.69% and improving PSNR by 0.46 dB compared with other methods. Ablation studies further demonstrate the effectiveness of quadratic deformation modeling driven by actual follow-up intervals and the native 3D geometric design.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-03T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

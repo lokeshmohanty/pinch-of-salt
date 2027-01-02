@@ -1,0 +1,13 @@
+{
+  "id": "a6c76a9c34b59ac8",
+  "title": "SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection",
+  "link": "https://arxiv.org/abs/2612.34213",
+  "description": "arXiv:2612.34213v1 Announce Type: new \nAbstract: An object query in a LiDAR detector has an estimated position. How much does it gain by reading features far from that position? We test this question in a reimplementation of Pil- larDETR, replacing dense decoder attention with a window that follows each predicted box and extending encoder attention to finer reso- lutions. On the KITTI grid, a radius of three cells cuts the number of spatial keys per query from 70,308 to 147. Yet median inference time on an NVIDIA A10G rises from 41.7 to 72.1 ms under FP16 autocast. Both attention stages take longer; the encoder accounts for most of the difference. In FP32 the ordering re- verses. Across five window radii, KITTI Mod- erate mAP ranges from 32.5 to 34.6 without a monotonic trend. Learned deformable sam- pling reaches 37.3 mAP at 68.3 ms. Our dense control did not converge under the shared train- ing schedule, so it cannot establish the accuracy cost of restricting attention. The spatial pair count predicts neither the fastest detector nor the best sampling rule on this setup.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

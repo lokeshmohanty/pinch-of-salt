@@ -1,0 +1,15 @@
+{
+  "id": "22a86c2c70756525",
+  "title": "RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic",
+  "link": "https://arxiv.org/abs/2512.21220",
+  "description": "arXiv:2512.21220v3 Announce Type: replace \nAbstract: Embodied agents powered by vision-language models (VLMs) are increasingly capable of complex real-world tasks, yet remain vulnerable to hazardous instructions that can trigger unsafe behaviors. Runtime safety guardrails mitigate these risks by intercepting hazardous actions in task plans before low-level execution. However, existing defenses often rely on static rule filters or prompt-level control, limiting their ability to address implicit risks in dynamic, temporally dependent, and context-rich environments. To bridge this gap, we propose RoboSafe, a plug-and-play, plan-level hybrid reasoning runtime safeguard based on executable predicate-based safety logic, without modifying the underlying agent architecture. RoboSafe integrates two complementary reasoning processes through a Hybrid Long-Short Safety Memory. First, a Backward Reflective Reasoning module continuously reviews recent trajectories in short-term memory, derives temporal safety predicates, and triggers replanning when violations are detected. Second, a Forward Predictive Reasoning module anticipates hazards by generating context-aware safety predicates from long-term safety memory and the agent's multimodal observations. By combining retrospective detection with prospective risk prediction, RoboSafe produces adaptive, interpretable safety logic that can be executed as code to constrain task plans. Extensive experiments show that RoboSafe outperforms the best baseline, reducing the mean execution rate of contextual hazardous tasks from 7.56% to 4.44% and increasing the mean temporal safe completion rate from 27.33% to 49.33%, while maintaining near-original performance on benign tasks. Real-world evaluations on physical robotic arms further validate its practicality for safely guiding robotic manipulations and its potential as a reliable runtime safeguard for deploying foundation models in complex physical environments.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI",
+    "cs.CV",
+    "cs.RO"
+  ]
+}

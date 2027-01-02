@@ -1,0 +1,14 @@
+{
+  "id": "78afb5eebe3508b9",
+  "title": "FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization",
+  "link": "https://arxiv.org/abs/2612.32703",
+  "description": "arXiv:2612.32703v1 Announce Type: cross \nAbstract: Recent 3D scan-to-floorplan reconstruction methods typically employ structured decoders that jointly infer room instances, polygon topology, and corner geometry. This study examines whether such decoder complexity is necessary when the dense prediction target inherently reveals layout structure. We propose FloorSDF, a novel method that predicts a fixed-scale truncated signed distance field (SDF) from a top-down density map for floorplan reconstruction. The SDF's sign and magnitude provide cues for room support, boundary distance, and interior depth, enabling efficient deterministic field-to-vector operations to recover room instances and polygons. A $0.19$M-parameter graph neural network (GNN) subsequently corrects residual vertex errors. On the Structured3D dataset, the proposed method achieves the highest Angle F1 score among the compared approaches. On the SceneCAD validation split, it matches the highest Room IoU and achieves the best Corner and Angle F1 scores under the same evaluation protocol. These findings demonstrate that an informative field representation can replace much of the structural reasoning typically assigned to learned polygon decoders.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ]
+}

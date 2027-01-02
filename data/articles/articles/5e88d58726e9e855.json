@@ -1,0 +1,14 @@
+{
+  "id": "5e88d58726e9e855",
+  "title": "TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models",
+  "link": "https://arxiv.org/abs/2605.26161",
+  "description": "arXiv:2605.26161v2 Announce Type: replace-cross \nAbstract: Time series foundation models (TSFMs) are increasingly pretrained on large corpora, raising concerns that evaluation datasets may have been exposed during pretraining and thus yield overly optimistic performance estimates. Auditing such contamination is challenging in time series because signals are continuous and heterogeneous, and often lack corpus documentation. We formalize pretraining source-exposure auditing for TSFMs and propose TSFMAudit, a method based on probe adaptation dynamics. Our key hypothesis is that prior exposure can support efficient adaptation: a short fine-tuning probe may achieve faster loss reduction with smaller backbone movement. Candidate-to-reference differences and ratios compare this behavior across heterogeneous forecasters. We evaluate TSFMAudit on six TSFMs and 137 datasets using documented training-source evidence, with a separate evaluation on 50 TIME datasets. Against documentation-derived labels, combining reference-relative and candidate features yields candidate-averaged MCC 0.317, compared with 0.050 for the strongest tested scalar baseline and 0.169 for candidate-only dynamics. We further validate TSFMAudit under ground-truth membership by pretraining Chronos-T5-mini and Moirai-1.0-R-Small from random initialization on controlled dataset manifests, obtaining MCCs of 0.356 and 0.618, respectively.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-26T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "748ca5744971c3d5",
+  "title": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
+  "link": "https://arxiv.org/abs/2612.11823",
+  "description": "arXiv:2612.11823v1 Announce Type: cross \nAbstract: ER, PR, HER2, and Ki-67 are routinely assessed in breast cancer diagnosis. AI models can predict their status from H&amp;E sections, but without showing the cellular morphology of the analyzed tissue. We assembled BC100-MultiSet, a single-center dataset of 100 patients that links 199,839 consensus-annotated nuclei in 1,000 H&amp;E regions to six patient-level targets: ER, PR, HER2, Ki-67, nodal status, and luminal versus non-luminal subtype. We developed HoVer-NeXt-BCmtl, a multi-task extension of HoVer-NeXt that uses a shared encoder for patient-level classification, nuclear segmentation, and nuclear typing, with a flat or a structured classification head. Using four-fold patient-level cross-validation, we benchmarked it against 23 classification-only configurations, four segmentation pipelines, and three alternative multi-task models (CellViT++ MTL and BioGuide-equipped NuLite-H and nnU-Net). Multi-task models generated patient-level predictions alongside maps of individual nuclei and their cell types. Across all targets, the mean AUC was 78.0 for the flat HoVer-NeXt-BCmtl, 78.9 for nnU-Net + BioGuide, 75.7 for NuLite-H + BioGuide, 65.8 for CellViT++ MTL and 81.3 for the leading classification-only configuration. Adding classification lowered bPQ in HoVer-NeXt-BCmtl and CellViT++ MTL, but not with BioGuide. Activation maps of the flat HoVer-NeXt-BCmtl head concentrated on cells, whereas BioGuide maps were diffuse and not preferentially aligned with cells. On BC100-MultiSet, which pairs receptor labels with cell-level annotations, HoVer-NeXt-BCmtl predicted ER, PR, HER2, and subtype with AUC within the range of leading classification-only models while generating H&amp;E-based nuclear instance maps of cellular morphology. The maps give pathologists the cellular context of the analyzed tissue.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "q-bio.QM",
+    "cs.AI",
+    "cs.CV",
+    "eess.IV"
+  ]
+}

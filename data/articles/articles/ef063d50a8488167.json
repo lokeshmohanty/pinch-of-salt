@@ -1,0 +1,13 @@
+{
+  "id": "ef063d50a8488167",
+  "title": "$\\mu$Class: Object-aware Classification with Vision Foundation Models in Biomedical Imaging",
+  "link": "https://arxiv.org/abs/2603.19802",
+  "description": "arXiv:2603.19802v3 Announce Type: replace \nAbstract: Assigning semantic labels to cells and other biological objects is a central task in biomedical image analysis. Although foundation models like $\\mu$SAM and Cellpose-SAM increasingly enable instance segmentation without task-specific retraining, semantic classification still requires task-specific annotations. Interactive tools like ilastik address this need with limited supervision, but their reliance on hand-crafted features can restrict predictive performance. We present $\\mu$Class, a framework for interactive classification that uses embeddings from vision foundation models (VFMs) pooled over instance masks as features for two lightweight classifiers (random forest, logistic regression) and two probes (linear, attentive). We extend $\\mu$Class to pixel-level tissue classification and systematically evaluate feature representations and classifier choices across 10 datasets spanning histopathology, light microscopy, and multiplexed spatial proteomics. Classifying segmented objects directly outperforms pixel-wise classification on most datasets. The best VFM features outperform hand-crafted representations on every dataset; domain-specific models perform best on histopathology and multiplexed data, and general-purpose models on the remaining datasets. We find that the choice of features matters far more than the choice of classifier. Both lightweight classifiers fit in about a second at interactive annotation budgets while matching or exceeding the performance of end-to-end supervised networks on most datasets. Together, these results establish $\\mu$Class as a practical recipe for using VFM features to make semantic predictions from sparse annotations.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

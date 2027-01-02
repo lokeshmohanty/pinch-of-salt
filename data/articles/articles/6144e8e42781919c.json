@@ -1,0 +1,13 @@
+{
+  "id": "6144e8e42781919c",
+  "title": "Auto-Formulating Dynamic Programming Problems with Large Language Models",
+  "link": "https://arxiv.org/abs/2507.11737",
+  "description": "arXiv:2507.11737v3 Announce Type: replace \nAbstract: Dynamic programming (DP) is a fundamental method in operations research, but formulating DP models has traditionally required expert knowledge of both the problem context and DP techniques. Large Language Models (LLMs) offer the potential to automate this process. However, DP problems pose unique challenges due to their potentially stochastic transitions and the limited availability of training data. These challenges make it difficult to apply LLMs developed for linear or integer programming to DP. We introduce DP-Bench, to our knowledge, the first benchmark covering a wide range of textbook-level DP problems to enable systematic evaluation. To address the scarcity of domain-specific training data, we develop DualReflect, a synthetic data generation framework that combines forward generation (creating problems before solving them) for diversity and backward generation (constructing problems from known solutions) for reliability, together with a two-stage training procedure. Applying this framework to an open-source pretrained 7B model produces Dynamic Programming Language Model (DPLM), a specialized model that achieves overall performance comparable to large general-purpose LLMs such as OpenAI's o1 and DeepSeek-R1, and achieves the highest accuracy among evaluated models on hard problems. Our work demonstrates the potential of LLMs for DP auto-formulation and offers a practical roadmap for fine-tuning domain-specific models in data-scarce settings with limited supervision. A new insight from our study is the trade-off between diversity and correctness: backward generation is favored in low-data regimes because it provides better control over correctness, while forward generation becomes increasingly valuable at scale for introducing diverse formulations. This trade-off highlights the complementary strengths of both approaches and the importance of combining them.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "f87386cefb366e17",
+  "title": "CTP-FL: Common-Trajectory Gradient Prediction for Federated Learning",
+  "link": "https://arxiv.org/abs/2609.35130",
+  "description": "arXiv:2609.35130v3 Announce Type: replace-cross \nAbstract: Communication-efficient federated optimization commonly spends several\n  gradient evaluations between server updates. Existing local-update\n  methods use this computation to advance an independent model on each\n  client. Under heterogeneous data, however, these models evaluate\n  gradients at different locations, making the aggregated update\n  difficult to interpret as a gradient of the global objective.\n  We study an alternative use of the same computation budget:\n  \\emph{evaluate the global objective along a shared, predicted path}.\n  We propose Common-Trajectory Predictive Federated Learning\n  (\\texttt{CTP-FL}). At each round, all clients construct the same\n  sequence of query points from the current global model and the\n  previous aggregated direction, evaluate $K$ stochastic gradients\n  along this sequence, and upload their average. The server then\n  performs a single global update. Thus, \\texttt{CTP-FL} uses $K$\n  mini-batch gradients per client and one model-sized vector in each\n  communication direction, matching the per-round computation and\n  communication of full-participation FedAvg-M.\n  Shared query points make the aggregated direction an unbiased\n  estimator of the average \\emph{global} gradient along the predicted\n  path. The remaining discrepancy from the gradient at the current\n  model is controlled by the path length, without assuming bounded\n  client-gradient dissimilarity or bounded gradients. For smooth\n  non-convex objectives, we establish an\n  $\\mathcal{O}\\!\\left(\n  \\sqrt{L\\Delta\\sigma^2/(NKR)}+L\\Delta/R\n  \\right)$\n  average-stationarity bound under full participation. The analysis\n  isolates a testable trade-off: extending the prediction path provides\n  more forward-looking gradient information but increases its\n  displacement bias.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

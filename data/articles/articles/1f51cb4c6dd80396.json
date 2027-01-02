@@ -1,0 +1,15 @@
+{
+  "id": "1f51cb4c6dd80396",
+  "title": "Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights",
+  "link": "https://arxiv.org/abs/2611.28483",
+  "description": "arXiv:2611.28483v2 Announce Type: replace-cross \nAbstract: We show that an AI agent can write the abilities a pretrained language model lacks directly into its weights, as gated attention heads and MLP neurons inside its existing layers, without backpropagation. What it writes behaves like an algorithm. Multiplication written while the agent could run the model only on numbers of up to six digits is exact up to twenty digits in two model families, where a LoRA trained with the same budget is not. For one such module we prove exactness on every input up to twenty digits, given four conditions on its activations that hold on every input we checked, and the same design, recompiled by a program with no agent, is exact in a third family. It scales: eighty-two written modules, one per task, composed in Qwen2.5-1.5B-Instruct behind a router written into the weights, raise its BIG-Bench Hard score from 20 to 83 in the benchmark's format, measured once on items the agent was never shown, while no other benchmark gets significantly worse and real user requests get the released model's exact answers. The modules run on features the host already computes and supply what it lacks, the plan of each task, which its five-times-larger sibling also lacks on tasks such as tracking shuffled objects. Editing weights does not only reveal what a model already has: it can add what the model lacks, as a small program that can be read, proved and carried to another model.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-11T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ]
+}

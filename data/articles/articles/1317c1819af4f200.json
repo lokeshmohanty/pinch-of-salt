@@ -1,0 +1,13 @@
+{
+  "id": "1317c1819af4f200",
+  "title": "Online Continual AI-Generated Image Detection via Residual Expert Adaptation",
+  "link": "https://arxiv.org/abs/2612.23897",
+  "description": "arXiv:2612.23897v1 Announce Type: new \nAbstract: Continual learning is important for AI-generated image detectors as novel generators proliferate. In real-world deployments, detectors should be able to adapt online to a changing mix of images from different generators, yet few continual detectors can do so. To study boundary-free online continual AI-generated image detection, we introduce GenStream, a large-scale benchmark that covers 50 diverse generators and simulates blurry boundaries between successive stages. With only binary labels for supervision, the detector must decide when and how to adapt effectively during a single pass over the stream. We therefore propose RACE (Residual Adaptive Continual Experts), which continuously tracks distribution shifts and incorporates emerging forensic cues through residual expert adaptation. During online learning, RACE compares the forgery-discriminative features from recent images with the active expert's reference distribution. When a persistent shift is detected, RACE automatically creates and trains a lightweight residual expert to correct the predictions of the frozen base detector. At inference, stored expert feature signatures route images to compatible experts without generator identities. Experiments show that RACE improves Final AP over the strongest continual baseline by up to 6.29 points, while retaining only a small replay buffer and incurring minimal parameter overhead.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

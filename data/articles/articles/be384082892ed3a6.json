@@ -1,0 +1,14 @@
+{
+  "id": "be384082892ed3a6",
+  "title": "Uncovering Latent Reasoning Strategies in Language Models",
+  "link": "https://arxiv.org/abs/2607.17674",
+  "description": "arXiv:2607.17674v2 Announce Type: replace-cross \nAbstract: A language model $p_\\theta(y | x)$ trained on reasoning tasks learns to solve problems via multiple distinct strategies, yet these strategies are implicit and entangled within the model's response distribution. We study the problem of decomposing the response distribution of a given pretrained language model into a structured, strategy-conditioned representation. Specifically, we learn a latent-variable factorization $p_\\theta(y| x) \\leadsto (r_\\phi(z | x), g_\\phi(y | x, z))$, where a router $r$ maps each input to a distribution over latent strategies $z$ and a generator $g$ produces the response conditioned on that strategy. A key challenge is that the generator, initialized from the base model, already represents $p_\\theta(y|x)$ without using $z$. Standard variational inference therefore gives the model no incentive to route information through $z$ and can yield a severe form of posterior collapse. To address this, we propose a variational objective that measures fractional information gain relative to the base model's response loss and concentrates reconstruction pressure on tokens with high base model surprisal, encouraging $z$ to encode strategy-relevant response variation. We introduce a benchmark of multi-strategy algorithmic tasks and show that this objective recovers latent codes aligned with distinct reference strategies while preserving the base model's response distribution. On this controlled benchmark, we show that active intervention in the learned latent space enables more efficient exploration of the model's strategy space.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ]
+}

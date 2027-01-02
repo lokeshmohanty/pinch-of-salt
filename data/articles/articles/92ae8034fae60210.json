@@ -1,0 +1,13 @@
+{
+  "id": "92ae8034fae60210",
+  "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+  "link": "https://arxiv.org/abs/2612.31696",
+  "description": "arXiv:2612.31696v1 Announce Type: new \nAbstract: Membership inference attacks on language models detect whether a specific text was included in the training data. Fine-tuning on a domain complicates this task: an increase in a token's log-probability over the pre-trained model, which we call its gain, may reflect domain-level learning rather than memorization of the target sequence itself, inflating false positives in reference-based attacks. We introduce Diana (Distribution-Informed Attacks with Null Adjustment), a plug-and-play calibration that isolates memorization from domain adaptation. Our two key observations are: (i) for non-members, the target model's own next-token distribution approximates the domain distribution. This motivates centering: subtracting the target-weighted mean gain over possible next tokens from the observed gain. (ii) Under our modeling assumptions, the centered gain has zero conditional mean for non-members and positive conditional mean for members. To account for differences in background variability, Diana divides the centered gain by the regularized gain variance to obtain a calibrated gain. Hence, Diana requires only the log-probabilities of the target and pre-trained models--no auxiliary data or additional training--and integrates with any reference-based attacks, which then aggregate the calibrated gains under their original rules. Across six corpora, Ratio+Diana achieves 4.2 times the mean true-positive rate of Ratio at a 0.1% false-positive rate and outperforms all evaluated prior attacks on every corpus.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

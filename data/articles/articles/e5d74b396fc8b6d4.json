@@ -1,0 +1,13 @@
+{
+  "id": "e5d74b396fc8b6d4",
+  "title": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces",
+  "link": "https://arxiv.org/abs/2612.23685",
+  "description": "arXiv:2612.23685v1 Announce Type: new \nAbstract: Debugging an LLM agent means reading traces that hold personal data, and the redaction pipeline decides what the debugger can still see. We compare ten redaction views of agent traces on diagnosis and privacy, using a synthetic support-agent testbed, a trained probe, four LLM judges, Microsoft Presidio, and identity mistakes made by real LLM agents. Identity faults survive redaction only if the view keeps the comparison that defines them. Typed placeholders () hid 94-100% of injected identity faults from three judges and all natural identity mistakes in a prespecified held-out study (0 of 79 named, against 35 on full traces). Numbered placeholders () kept the injected faults but only 15 of the 79 natural ones, because agents told customers apart by partial identifiers (\"phone ends in 5349\") that placeholders sever. Our main contribution, derived tokens that tie such a fragment to the token of its full value (), raised this to 27 of 79 (prespecified primary test, exact McNemar p = 0.0018). The gain requires a detector that catches most full values: in a controlled sweep it held at 85% and 100% recall (+12.7 and +13.9 points) and vanished at 70% and below, and with Presidio it fell to 2.5 points (p = 0.77). The natural mistakes came mostly from one agent (73 of 79). On the privacy side, detector coverage and key scope matter far more than token spelling; Presidio left 56% of traces with a readable identifier. Content-free views also led a judge to accuse correct agents of looping until its brief stated the retry rule. We separate results that follow by construction from those that are measured.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.AI"
+  ]
+}

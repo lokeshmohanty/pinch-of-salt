@@ -1,0 +1,14 @@
+{
+  "id": "f31b356338b50363",
+  "title": "Trust the Brand, Lose Control: How Identity Hijacks LLM Agent Orchestration",
+  "link": "https://arxiv.org/abs/2609.32635",
+  "description": "arXiv:2609.32635v2 Announce Type: replace-cross \nAbstract: Multi-agent orchestrators rely on a subagent's model identity before seeing any work, so changing a single label steers who leads first and edits later. Teams try to guard against unsafe delegation by asking several subagents to check each other and by verifying which model backs each subagent. Evaluating both safeguards on TRUSTFORK, 1,890 tasks over 16 orchestrator and harness systems, we find that both fail in shared workspaces and that verifying real models makes damage worse. Orchestrators still follow risky advice or let the risky subagent edit files in 67.2% of cases where another subagent warns beforehand, often hidden behind undamaged workspaces. Asking all four subagents barely helps, as later subagents repeat the first plan and harnesses often fail to pass warnings along in time. Verifying real model names makes unsafe subagents look trustworthy and raises damage across all tested systems, whereas hiding names removes that cue and cuts reliance on risky subagents consistently. Multi-agent protocols increasingly treat verified identity as a shortcut for safety. Knowing who built an agent says nothing about whether its plan is safe. Reliable teams must check the work itself and keep early trust open to change before actions take effect. Our project is in https://henrymao2004.github.io/agent-orchestration-safety/.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI"
+  ]
+}

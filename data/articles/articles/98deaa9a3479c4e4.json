@@ -1,0 +1,15 @@
+{
+  "id": "98deaa9a3479c4e4",
+  "title": "The Confidence Manifold: The Geometry of Correctness in LLM Representations",
+  "link": "https://arxiv.org/abs/2602.08159",
+  "description": "arXiv:2602.08159v3 Announce Type: replace-cross \nAbstract: When a language model asserts that \"the capital of Australia is Sydney,\" does it know this is wrong? Models assert misconceptions as fluently as facts, so output uncertainty cannot answer the question. Truth-related signals are known to exist in the residual stream, but their geometry remains uncharacterized: how many dimensions carry the signal, how simple a detector can be, and whether it transfers. We characterize this geometry on teacher-forced answers in 11 models (124M-14B) and test it causally with activation steering, concept erasure, and distributed alignment search. We find the structure to be simple. Two class centroids in a 2-8 dimensional subspace match a trained linear probe, and on GPT-2, 25 labeled examples recover 90% of full-data AUC. Steering shifts hallucination rates by up to 10 percentage points on six models, and erasure drops detection to chance. Distributed alignment search, the only method that bounds rank, localizes at most five causal dimensions. The benefit of internal probes varies by data regime. Probes far outperform P(True) and semantic entropy on adversarial misconceptions but tie on standard QA. Single-dataset probes transfer near-randomly to other datasets. Joint training on several datasets restores 0.73-0.91 AUC. Centroid distance matches probe performance. This indicates that class separation is a mean shift, so the decision rule needs only the two class means.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-17T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ]
+}

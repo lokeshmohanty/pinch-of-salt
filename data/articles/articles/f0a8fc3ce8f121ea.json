@@ -1,0 +1,13 @@
+{
+  "id": "f0a8fc3ce8f121ea",
+  "title": "VL-SAM-V3: Memory-Guided Visual Priors for Open-World Object Detection",
+  "link": "https://arxiv.org/abs/2605.03456",
+  "description": "arXiv:2605.03456v4 Announce Type: replace \nAbstract: Open-world object detection aims to localize objects from arbitrary categories in both open-vocabulary and open-ended settings. While recent vision-language detectors achieve promising semantic alignment through text prompts, relying on such prompts alone limits their ability to model intra-class appearance variation and localize objects from rare categories. Existing visually augmented detectors incorporate exemplar images through feature-level fusion, yet still rely on static object queries to search across the entire image. To address these limitations, we present VL-SAM-V3, a unified framework that couples open-world detectors with a scalable, non-parametric Memory Bank and translates stored visual knowledge into explicit spatial priors. First, we construct the Memory Bank by combining mask-guided foreground instance embeddings with adaptive prototype clustering, which captures diverse intra-class appearances and supports training-free query, add, delete, and update operations independently of detector weights. Second, we introduce two complementary priors: a vision-language model category prior that selects image-relevant concepts to suppress false-positive hallucinations, and a memory-derived spatial prior that converts prototype-image similarity maps into anchor points to initialize a dedicated Prior Query branch. Across both LLMDet and SAM3, VL-SAM-V3 achieves state-of-the-art performance, reaching 60.3 AP and 64.2 $\\mathrm{AP}_r$ on LVIS minival alongside 62.1 AP on ODinW13 in open-vocabulary detection, and 43.19 AP in open-ended detection.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

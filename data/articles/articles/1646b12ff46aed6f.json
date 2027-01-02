@@ -1,0 +1,13 @@
+{
+  "id": "1646b12ff46aed6f",
+  "title": "Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes",
+  "link": "https://arxiv.org/abs/2612.28637",
+  "description": "arXiv:2612.28637v1 Announce Type: new \nAbstract: A deep neural network (DNN) for semantic segmentation classifies each pixel of an input image. Typically, this is done by convolutional neural networks or transformers, which assign to each pixel the same amount of computational effort regardless of its position in the image. However, the spatial distribution of errors of such networks is not uniform across the image as most segmentation errors in automotive data occur close to the horizon. This is due to smaller-sized objects (relatively more object contours) and a more uniform class prior close to the horizon. We exploit this fact and propose a horizon-aligned image transformation as novel image pre-processing method for improved efficiency. We aim at significantly decreasing the computational complexity (FLOPs) of DNNs while roughly keeping performance (mIoU) by warping the input image so that high-error regions (close to the horizon) retain high resolution, while low-error regions are spatially downsampled. Our method can be applied to most semantic segmentation DNN architectures, even without training or fine-tuning on the warped representations, although the latter is an option. We evaluate on various automotive benchmarks, such as Cityscapes, KITTI, and A2D2, and also prove applicability to tasks beyond semantic segmentation, which are panoptic segmentation and object detection. On Cityscapes, at about the same mIoU performance, we decrease the FLOPs for a variety of network topologies (CNNs, transformers) by up to 71%, and increase the frames per second (fps) on an NVIDIA A100 GPU hardware by up to 56%. Our proposed region-of-interest warping method for dense prediction tasks turns out to be more effective than current state-of-the-art pruning, while not excluding its combined usage.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-18T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

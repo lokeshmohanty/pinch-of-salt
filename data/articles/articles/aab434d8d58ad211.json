@@ -1,0 +1,13 @@
+{
+  "id": "aab434d8d58ad211",
+  "title": "Birdseye: Full 3D Rally Reconstruction from Monocular Badminton Video",
+  "link": "https://arxiv.org/abs/2612.20641",
+  "description": "arXiv:2612.20641v2 Announce Type: replace \nAbstract: A single broadcast camera can leave the depth of players and the shuttle ambiguous. Birdseye reconstructs badminton rallies in court coordinates from 2D detections in one calibrated view. It estimates player joints, racket head positions, the shuttle trajectory, and hit events. An offline teacher fits geometric and motion constraints to four synchronized views, generating training targets for 1,308 rallies without manual 3D annotation. A 6.6M-parameter student learns from these targets and uses one view at inference.\n  On held-out CCTV matches, Birdseye achieves a point-to-ray error of 8.4\\,cm across twelve body joints and 23.2\\,cm for the shuttle in a second camera. The strongest corresponding baselines reach 16.1\\,cm for players and 232\\,cm for the shuttle. On DroneData, fine-tuning with 2D detections from two views on five separate matches reduces shuttle error from 90.9\\,cm to 36.4\\,cm. Birdseye features achieve 81.5\\% stroke classification accuracy on BFMD, compared with 76.8\\% for RGB video input under the same classifier. On 2,330 FBBench questions, zero-shot Gemini 3.8 Flash reaches 77.1\\% accuracy with Birdseye coordinates supplied as text, compared with 68.7\\% for video and 62.8\\% for 2D detections.\n  Code is available at https://github.com/CiroZhang/Birdseye-v2.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "d4d1159df7f5696f",
+  "title": "PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models",
+  "link": "https://arxiv.org/abs/2612.30310",
+  "description": "arXiv:2612.30310v2 Announce Type: replace \nAbstract: Pathology foundation models have achieved strong transferability in computational pathology, especially for ROI- and WSI-level semantic tasks. However, dense histopathology tasks require more than global semantic abstraction: they depend on fine-grained morphological features that preserve local structures, tissue boundaries, and spatial organization. We identify this mismatch as the dense morphology gap, where strong global representations do not necessarily lead to strong dense morphological transfer. To address this problem, we propose PathDense, a dense-oriented pathology foundation encoder that strengthens fine-grained patch-level representation learning while maintaining global pathology semantics. PathDense uses patch-size-8 tokenization, token-role specialization, and cross-patch-size distillation with patch-size-aware overlap-weighted alignment, a balanced summary loss, and EMA-based spatial consistency. Across 18 histopathology segmentation datasets, PathDense improves average dense transfer over leading pathology foundation models with coarser token grids, and further surpasses existing patch-size-8 baselines, suggesting that its advantage is associated not only with denser tokenization but also with improved dense representation learning. Meanwhile, PathDense remains competitive on ROI-level classification and performs competitively on the evaluated WSI-level prediction tasks. Ablations show that fine tokenization, token-role specialization, spatial alignment, the balanced summary loss, and EMA-based spatial consistency jointly contribute to dense transfer. Overall, our results suggest that dense-oriented pretraining can improve segmentation transfer while retaining competitive performance on conventional pathology representation tasks.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

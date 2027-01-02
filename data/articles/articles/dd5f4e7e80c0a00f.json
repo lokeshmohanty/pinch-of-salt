@@ -1,0 +1,14 @@
+{
+  "id": "dd5f4e7e80c0a00f",
+  "title": "Calibrated Spectral Rendering for Quantitative Underwater Color Restoration",
+  "link": "https://arxiv.org/abs/2612.12895",
+  "description": "arXiv:2612.12895v1 Announce Type: new \nAbstract: Underwater image restoration lacks ground truth: the water-free scene cannot be observed, and the fidelity of synthetic data to real scenes is difficult to establish. A tool to quantitatively establish when algorithms and their assumptions succeed and fail, and why, has been missing. We fitted a 3D spectral renderer to six scenes of diverse optical conditions, with multiple color charts. It predicts held-out real charts in linear camera RGB with 5-18% error, the closest estimate of ground truth now attainable underwater. We asked: What can one image and depth map recover? What should a benchmark score? Which metrics are suitable? An RGBD image determines water-free chromaticity within 1.2%, but not absolute brightness (-1 to +11%). Forward scatter, omitted by current image formation models, makes up 1-57% of the object signal. A benchmark should score chromaticity, not RGB, against a white-balanced raw image. On real charts, 12 restoration algorithms win 11 of 168 comparisons, are significantly worse in 140; a concurrent benchmark's opposite verdict reverses under this baseline. Only Sea-thru beats it, and on renders without forward scatter its error halves. PSNR rankings are unrelated to chromaticity, and no-reference scores select outputs worse in color than no correction. The test can be passed: backscatter subtraction, and a U-Net trained on our renders do well, but not when trained on per-channel synthesis. We release the pipeline and 1,000 rendered scenes.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "eess.IV"
+  ]
+}

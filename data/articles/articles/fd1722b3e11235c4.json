@@ -1,0 +1,13 @@
+{
+  "id": "fd1722b3e11235c4",
+  "title": "Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection",
+  "link": "https://arxiv.org/abs/2612.24651",
+  "description": "arXiv:2612.24651v1 Announce Type: new \nAbstract: RGB-infrared object detection exploits complementary visual and thermal information, yet multimodal joint training may compromise the robustness of individual modalities. In this paper, we observe that RGB and infrared representations learned jointly exhibit greater performance degradation under noise environments than their unimodal counterparts. Although Sharpness-Aware Minimization (SAM) offers a promising route to improved modality robustness, its global and fixed perturbation allocation overlooks modality-specific optimization sensitivity. Therefore, we propose Modality-Sensitive Sharpness-Aware Minimization (MS-SAM), a plug-in optimization strategy for robust RGB-infrared detection. Specifically, Modality-specific Sensitivity Estimation (MSE) uses symmetric parameter probes to quantify the local directional curvature of each modality branch. Sensitivity-guided Perturbation Allocation (SPA) then selectively perturbs the more sensitive modality and adapts the perturbation radius using historical sensitivity estimates, while retaining joint optimization of the entire detector. Experiments on FLIR, LLVIP, and KAIST datasets show consistent gains across diverse fusion architectures, improving detection accuracy and robustness without modifying network architectures.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-16T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

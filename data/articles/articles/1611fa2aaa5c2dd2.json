@@ -1,0 +1,14 @@
+{
+  "id": "1611fa2aaa5c2dd2",
+  "title": "EVIS: Real-Time Event Camera Simulation with Multimodal Supervision in NVIDIA Isaac Sim",
+  "link": "https://arxiv.org/abs/2607.08098",
+  "description": "arXiv:2607.08098v3 Announce Type: replace \nAbstract: Event cameras offer high temporal resolution and dynamic range for fast robotic perception, but training event-based models for robots requires large-scale, action-conditioned data with dense physical annotations that are difficult to collect in the real world. Existing event simulators either rely on pre-recorded videos, which cannot support closed-loop interaction, or require computationally expensive rendering to capture rapid intensity changes during physics-based simulation. We introduce EVIS, an open-source event simulator in NVIDIA Isaac Sim that generates events during closed-loop robot rollouts, along with synchronized geometric and physical annotations. EVIS generates events from scene-linear HDR radiance and synthesizes intermediate frames from the motion vectors and depth maps provided by the renderer, resolving occlusion with depth-ordered bidirectional splatting without using learning-based video interpolation. A robot trained entirely on EVIS events transfers to a real robotic catching task using a single event camera without real training data. A rotational speed estimator trained on simulated events achieves 2.75 rad/s error on real data, while pre-trained perception models work directly on EVIS events without fine-tuning. EVIS also preserves the events in highlights and shadows and supports real-time event synthesis across GPU-parallel environments. Code repository: https://github.com/spikelab-jhu/isaac-sim-event-camera-plugin",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-09T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "cs.RO"
+  ]
+}

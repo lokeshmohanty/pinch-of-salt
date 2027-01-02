@@ -1,0 +1,14 @@
+{
+  "id": "084a3f22100cf831",
+  "title": "Part-Evidence Memory: Causal and Attributable Temporal Accumulation for mmWave Radar Human Mesh Recovery",
+  "link": "https://arxiv.org/abs/2612.32579",
+  "description": "arXiv:2612.32579v1 Announce Type: new \nAbstract: Monitoring how people move at home and in care needs a sensor that works in darkness without recording appearance. Millimeter-wave radar meets these needs, but each window sees only part of the body: limbs seen edge-on or behind the torso return few echoes. Learned recurrent models weight the past implicitly, and classical filters need a physical motion model. Our part-evidence memory for radar human mesh recovery instead runs a fading-memory filter on each learned body-part token, weighting every window by the part's share of radar returns. A part without returns keeps its state, and each state is a closed-form weighted average of past observations, so its supporting windows can be read off. The memory adds 0.43% parameters, a constant 0.6 ms per frame and a 4.6 kB state per person. Under a locked protocol with one opening of each M4Human test set, it lowers the cross-action vertex error by 3.0 mm over the same network trained without memory and by 1.7 mm over a gated recurrent unit, most at the wrists and feet, and on mmBody, from another radar, by 1.1 mm in every scene. In validation tests, memory-free blocks ten times its size do not reproduce the cross-action gain, and when a limb loses its returns the evidence weights cut the error rise of that limb by 0.9 mm, an advantage that largely vanishes with shuffled evidence. The model reaches the lowest vertex errors among published radar-only methods on both benchmarks. Code is available at https://github.com/rtb-1005/Part-Evidence-Memory.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV",
+    "eess.IV"
+  ]
+}

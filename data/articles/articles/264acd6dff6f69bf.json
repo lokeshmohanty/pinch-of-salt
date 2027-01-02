@@ -1,0 +1,13 @@
+{
+  "id": "264acd6dff6f69bf",
+  "title": "RADAR-Fuse: Beyond Ensemble Consensus via Disagreement-Aware Fusion of Pathology Foundation Models",
+  "link": "https://arxiv.org/abs/2612.32954",
+  "description": "arXiv:2612.32954v1 Announce Type: new \nAbstract: Pathology foundation models (PFMs) learn different representations of the same tissue, offering complementary information for whole-slide prediction. Output averaging leaves local differences between expert responses implicit, while heterogeneous feature spaces hinder patch-level feature fusion. We propose Reliability-Aware Disagreement for Aligned Routing and Fusion (RADAR-Fuse), a patch-level multi-PFM fusion framework. Prototype-guided semantic alignment matches cross-model prototypes and uses their intersecting patches as shared semantic anchors, establishing a common space for local feature fusion. A soft router jointly leverages aligned embeddings, local predictive disagreement, and WSI-level expert reliability context to assign patch-specific expert contributions. A unified multiple instance learning predictor then aggregates the fused patch representations into a slide-level prediction. We evaluate RADAR-Fuse on ten TCGA classification tasks, the EBRAINS official split, and six survival prediction tasks. It improves balanced accuracy over output ensembling on eight of ten TCGA tasks, achieves a 1.27-percentage-point gain on EBRAINS, and increases mean C-index from 0.640 to 0.661 across six survival tasks. Matched ablations support the benefits of semantic alignment and the joint use of reliability and disagreement. More broadly, our work highlights a general paradigm in computational pathology: aligning shared semantics while exploiting reliable local disagreement to enable adaptive collaboration among heterogeneous PFMs.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

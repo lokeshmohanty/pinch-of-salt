@@ -1,0 +1,15 @@
+{
+  "id": "b7509715756a64ed",
+  "title": "Interpretable Security Analysis of Agent Skills",
+  "link": "https://arxiv.org/abs/2605.00314",
+  "description": "arXiv:2605.00314v2 Announce Type: replace-cross \nAbstract: Agent skills equip LLM-driven agents with concrete capabilities, such as reading email or signing blockchain transactions. Each skill is a hybrid artifact in which a machine-readable component declares the agent's interfaces and a natural-language policy governs their use at runtime. Because this policy is enforced only by the model, an attacker who controls the agent's input can subvert it and trigger a high-impact action without exploiting a code-level bug. Auditing a skill before deployment therefore requires an interpretable finding backed by evidence tracing how untrusted inputs or missing safeguards reach sensitive actions. Existing tools provide neither interpretability nor evidence, since signature scanners cannot read a natural-language policy and LLM judges are non-deterministic. We present SEMIA, an interpretable static analyzer for agent skills. SEMIA uses an LLM to extract facts in the Skill Description Language (SDL), then constructs a skill behavior graph whose nodes represent actions and calls and whose edges describe control and data flow. A bounded refinement loop checks structural validity and source coverage and revises the extracted facts. Security policies are evaluated as deterministic Datalog queries over this graph. Each finding comes with a derivation witness showing the supporting source facts and any missing safeguards. On a stratified sample of 541 skills from 13,728 real-world skills, SEMIA attains 82.96% precision and 79.40% recall (F1 = 81.14%), outperforming signature-based and LLM baselines. SEMIA uncovered 17 PoC-verified zero-days that registry maintainers confirmed.",
+  "source_name": "arXiv AI",
+  "published": "2026-12-25T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CR",
+    "cs.AI",
+    "cs.PL"
+  ]
+}

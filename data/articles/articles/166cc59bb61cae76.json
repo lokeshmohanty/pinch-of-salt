@@ -1,0 +1,13 @@
+{
+  "id": "166cc59bb61cae76",
+  "title": "CABLE: Calibrating Cascaded Binary Verification for Zero-Shot Image Classification",
+  "link": "https://arxiv.org/abs/2612.07359",
+  "description": "arXiv:2612.07359v1 Announce Type: new \nAbstract: Zero-shot image classification aims to recognize the category label of images without task-specific labeled data. Most of the existing methods directly select the correct category from a large label space, which remains challenging particularly when candidate categories are semantically similar. Even strong vision-language models (VLMs) are prone to inter-class confusion. While some recent methods tend to decompose multi-category classification into per-candidate binary verification, the YES/NO logits elicited by independent queries do not share a common probability space across categories, hindering reliable score aggregation and final classification. To address this challenge, we introduce CABLE, a simple yet effective framework that utilizes calibrated cascaded binary verification without additional model training. This framework first adopts CLIP to narrow the candidate categories, and then queries a VLM to verify each candidate in a cascaded manner, yielding YES and NO probabilities for every category-specific binary decision. Then, CABLE fits category-wise calibration curves to the cascade outputs and adjusts verification probabilities relative to category-specific baselines, thereby aligning scores across binary classification tasks. The calibrated scores are subsequently fused with CLIP matching probabilities to determine the final classification result. Experiments across multiple datasets demonstrate that CABLE achieves higher mean classification accuracy than the compared zero-shot methods and generalizes across visual domains and model combinations.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-07T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}

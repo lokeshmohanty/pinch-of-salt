@@ -1,0 +1,13 @@
+{
+  "id": "6ff5d2260547fbc2",
+  "title": "GateMark: Protection-Aware Hierarchical Verification for Open-World Face-Swap Detection",
+  "link": "https://arxiv.org/abs/2612.33307",
+  "description": "arXiv:2612.33307v1 Announce Type: new \nAbstract: In open-world settings, face images may have unknown protection status and may have been manipulated by unseen face-swapping models. These conditions cause two main problems for existing watermark-based forensic methods: they may misinterpret a missing watermark in unprotected images as malicious removal (yielding false positives), or they may misinterpret an intact watermark in swapped face images as a sign of authenticity (yielding false negatives). In this paper, we propose GateMark, a protection-aware hierarchical framework that checks for valid protection evidence before assessing manipulation. GateMark embeds two interrelated watermarks, which carry provenance information and authentication information bound to the facial identity, respectively. Using only the input image, the framework first verifies whether it is protected and labels images that fail this check as \"unverifiable\" rather than forged. For images that pass protection verification, GateMark combines message consistency checks between the two watermarks with their cross-region spatial complementarity to determine whether the watermark evidence is damaged and provide interpretable spatial evidence. In addition, GateMark checks identity consistency after the input image passes the watermark integrity check. Even if the watermark in a face-swapped image remains intact, GateMark can detect the forgery from a mismatch between the two identities. Experiments demonstrate that GateMark reliably identifies images that it has watermarked. In tests with 11 unseen face-swapping methods, GateMark achieves an overall detection AUC above 99.3% on both CelebA-HQ and FFHQ.",
+  "source_name": "arXiv Computer Vision",
+  "published": "2026-12-22T05:00:00",
+  "geography": "Global",
+  "category": "General",
+  "tags": [
+    "cs.CV"
+  ]
+}
